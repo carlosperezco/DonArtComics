@@ -1,0 +1,12 @@
+{
+ "name": "Relajado", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "brazo_izq", "swing": [4, 4]},
+  {"joint": "brazo_der", "swing": [-6, -4]},
+  {"joint": "antebrazo_izq", "swing": [-14, 0]},
+  {"joint": "antebrazo_der", "swing": [-22, 0]},
+  {"joint": "muslo_der", "swing": [-10, -8]},
+  {"joint": "pantorrilla_der", "swing": [14, 0]},
+  {"joint": "cabeza", "swing": [4, 3], "twist": 8}
+ ]
+}

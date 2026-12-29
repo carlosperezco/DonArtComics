@@ -1,0 +1,14 @@
+{
+ "name": "Cinturón con hebilla",
+ "group": "Complementos",
+ "slot": "cinturon",
+ "layer": 26,
+ "color": "#2a1f1a",
+ "pattern": "cuero",
+ "thick": 0.0165,
+ "cover": [["cadera", 0.165, 0.225], ["torso", 0.165, 0.225]],
+ "paint": [
+  {"bone": "cadera", "pos": [0, -0.17, 0.103], "dims": [0.021, 0.17, 0.015], "color": "#c8a24a"},
+  {"bone": "cadera", "pos": [0, -0.17, 0.103], "dims": [0.011, 0.17, 0.007], "shade": 1.0}
+ ]
+}

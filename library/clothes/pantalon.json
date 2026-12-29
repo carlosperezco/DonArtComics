@@ -1,0 +1,12 @@
+{
+ "name": "Pantalón",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#4a5a78",
+ "pattern": "tela",
+ "thick": 0.0125,
+ "fold": 0.003,
+ "foldSize": 0.09,
+ "cover": [["cadera", -3, 0.16], ["torso", -3, 0.16], ["muslo", -1, 2], ["pantorrilla", -1, 0.93]]
+}

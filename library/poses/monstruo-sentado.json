@@ -1,0 +1,13 @@
+{"name": "Sentado", "rig": "monstruo", "group": "Quieto", "joints": [
+  {"joint": "pecho", "swing": [6.0, 0]}, 
+  {"joint": "cabeza", "swing": [10.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [-62.0, 16]}, 
+  {"joint": "muslo_der", "swing": [-62.0, -16]}, 
+  {"joint": "pierna_izq", "swing": [26.0, 0]}, 
+  {"joint": "pierna_der", "swing": [26.0, 0]}, 
+  {"joint": "pie_izq", "swing": [14.0, 0]}, 
+  {"joint": "pie_der", "swing": [14.0, 0]}, 
+  {"joint": "brazo_izq", "swing": [-18.0, -26]}, 
+  {"joint": "brazo_der", "swing": [-18.0, 26]}, 
+  {"joint": "antebrazo_izq", "swing": [-34.0, 0]}, 
+  {"joint": "antebrazo_der", "swing": [-34.0, 0]}]}

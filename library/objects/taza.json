@@ -1,0 +1,22 @@
+{
+ "name": "Taza",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.036, 0.04, 0.085], "color": "#f2efe6", "shine": 0.4},
+  {"id": 2, "name": "cafe", "pos": [0, 0, 0.0845], "shape": "cylinder", "dims": [0.034, 0.034, 0.002], "color": "#4a2c1c", "joinOutline": true},
+  {
+   "id": 3,
+   "name": "asa",
+   "pos": [0, 0.052, 0.044],
+   "euler": [0, 90, 0],
+   "shape": "torus",
+   "dims": [0.023, 0.0055, 0],
+   "color": "#f2efe6",
+   "shine": 0.4
+  },
+  {"id": 4, "name": "banda", "pos": [0, 0, 0.038], "shape": "cylinder", "dims": [0.0385, 0.0395, 0.014], "color": "#c9403a", "joinOutline": true},
+  {"id": 5, "name": "recto", "pos": [0, 0.05, 0.044], "euler": [0, 0, 90]},
+  {"id": 6, "name": "recto_izq", "pos": [0, 0.05, 0.044], "euler": [0, 0, -90]}
+ ]
+}

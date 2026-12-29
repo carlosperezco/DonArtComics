@@ -1,0 +1,15 @@
+{
+ "name": "Peto de acero",
+ "group": "Armadura y guerreros",
+ "slot": "abrigo",
+ "layer": 44,
+ "thick": 0.024,
+ "color": "#aeb6c2",
+ "shine": 0.93,
+ "cover": [["torso", 0.3, 0.93], ["cadera", 0.3, 0.93]],
+ "add": [{"bone": "torso", "pos": [0, -0.045, 0.24], "dims": [0.18, 0.135, 0.19], "soft": 0.05}],
+ "cut": [
+  {"bone": "torso", "pos": [0.265, 0, 0.395], "dims": [0.115, 0.2, 0.13], "soft": 0.01, "both": true},
+  {"bone": "torso", "pos": [0, -0.02, 0.475], "dims": [0.085, 0.12, 0.05], "soft": 0.01}
+ ]
+}

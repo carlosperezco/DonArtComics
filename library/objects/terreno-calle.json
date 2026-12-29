@@ -1,0 +1,8 @@
+{
+ "name": "Calle recta", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "losa", "items": [
+  {"kind": "zona", "name": "Solares", "material": "hormigon", "points": [-420, 7.5, 420, 7.5, 420, 60, -420, 60]},
+  {"kind": "calle", "name": "Calle", "material": "asfalto", "points": [-40, 0, 40, 0], "width": 8, "walk": 2.5, "lines": true, "endless": true},
+  {"kind": "paso", "name": "Paso de cebra", "points": [0, 0]}
+ ]}}
+}

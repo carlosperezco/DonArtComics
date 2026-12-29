@@ -1,0 +1,17 @@
+{"name": "Lavabo con mueble", "kind": "object", "group": "Interiores / Baño", "nodes": [
+  {"id": 1, "name": "mueble", "pos": [0, 0.02, 0.12], "shape": "box", "dims": [0.7, 0.42, 0.62], "color": "#a5733f", "pattern": "madera"},
+  {"id": 2, "name": "pata 1", "pos": [0.31, 0.18, 0], "shape": "box", "dims": [0.04, 0.04, 0.12], "color": "#6b4528"},
+  {"id": 3, "name": "pata 2", "pos": [0.31, -0.18, 0], "shape": "box", "dims": [0.04, 0.04, 0.12], "color": "#6b4528"},
+  {"id": 4, "name": "pata 3", "pos": [-0.31, 0.18, 0], "shape": "box", "dims": [0.04, 0.04, 0.12], "color": "#6b4528"},
+  {"id": 5, "name": "pata 4", "pos": [-0.31, -0.18, 0], "shape": "box", "dims": [0.04, 0.04, 0.12], "color": "#6b4528"},
+  {"id": 6, "name": "puerta izq", "pos": [0.3375, -0.19, 0.14]},
+  {"id": 7, "name": "puerta izq · hoja", "pos": [-0.1675, -0.01, 0], "shape": "box", "dims": [0.329, 0.02, 0.574], "color": "#a5733f", "parent": 6, "pattern": "madera"},
+  {"id": 8, "name": "puerta izq · panel", "pos": [-0.1675, -0.023, 0.05], "shape": "box", "dims": [0.235, 0.008, 0.48], "color": "#a5733f", "parent": 6, "joinOutline": false, "pattern": "madera"},
+  {"id": 9, "name": "puerta izq · tirador", "pos": [-0.3, -0.038, 0.29], "shape": "sphere", "dims": [0.016, 0.016, 0.016], "color": "#c4c9cf", "parent": 6, "shine": 0.7, "segments": 14},
+  {"id": 10, "name": "puerta der", "pos": [-0.3375, -0.19, 0.14]},
+  {"id": 11, "name": "puerta der · hoja", "pos": [0.1675, -0.01, 0], "shape": "box", "dims": [0.329, 0.02, 0.574], "color": "#a5733f", "parent": 10, "pattern": "madera"},
+  {"id": 12, "name": "puerta der · panel", "pos": [0.1675, -0.023, 0.05], "shape": "box", "dims": [0.235, 0.008, 0.48], "color": "#a5733f", "parent": 10, "joinOutline": false, "pattern": "madera"},
+  {"id": 13, "name": "puerta der · tirador", "pos": [0.3, -0.038, 0.29], "shape": "sphere", "dims": [0.016, 0.016, 0.016], "color": "#c4c9cf", "parent": 10, "shine": 0.7, "segments": 14},
+  {"id": 14, "name": "lavabo", "pos": [0, 0, 0.8], "shape": "sculpt", "dims": [1, 1, 1], "color": "#f6f8f8", "sculpt": {"cell": 0.013, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.38, 0.25, 0.065], "round": 0.6, "soft": 0.02}], "cut": [{"pos": [0, -0.03, 0.09], "dims": [0.27, 0.165, 0.12], "soft": 0.02}]}, "shine": 0.6},
+  {"id": 15, "name": "grifo", "pos": [0, 0.19, 0.86], "shape": "cylinder", "dims": [0.016, 0.014, 0.13], "color": "#c4c9cf", "segments": 28, "shine": 0.9},
+  {"id": 16, "name": "caño", "pos": [0, 0.19, 0.985], "shape": "capsule", "dims": [0.012, 0.011, 0.12], "color": "#c4c9cf", "euler": [100, 0, 0], "shine": 0.9}]}

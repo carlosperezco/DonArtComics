@@ -1,0 +1,22 @@
+{
+ "name": "Guerrero del hacha",
+ "kind": "character", "group": "Aventura",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 192,
+   "edad": 36,
+   "sexo": 0,
+   "imc": 26.5,
+   "musculo": 1,
+   "hombros": 1.1,
+   "mandibula": 1.2,
+   "menton": 1.15,
+   "cejas": 1.5,
+   "nariz": 1.1,
+   "nariz_ancho": 1.15
+  },
+  "colors": {"piel": "#d9a27c", "pelo": "#5a3620", "ojos": "#4a6a7a"},
+  "wear": ["clothes/pelo-largo", "clothes/barba-larga", "clothes/faldon-piel", "clothes/cinturon", "clothes/hebilla", "clothes/brazaletes", "clothes/botas"]
+ }
+}

@@ -1,0 +1,7 @@
+{"name": "De pie", "rig": "tiranosaurio", "group": "Quieto", "joints": [
+  {"joint": "pierna_izq", "swing": [-3.44, 0]}, 
+  {"joint": "pierna_der", "swing": [4.63, 0]}, 
+  {"joint": "pata_izq", "swing": [-3.9, 0]}, 
+  {"joint": "pata_der", "swing": [11.92, 0]}, 
+  {"joint": "dedos_izq", "swing": [7.34, 0]}, 
+  {"joint": "dedos_der", "swing": [-16.56, 0]}]}

@@ -1,0 +1,21 @@
+{
+ "name": "Botas de trabajo",
+ "group": "Calzado",
+ "slot": "pies",
+ "layer": 14,
+ "area": "pies",
+ "color": "#8a6238",
+ "pattern": "cuero",
+ "thick": 0.013,
+ "fold": 0.002,
+ "foldSize": 0.05,
+ "cover": [["pie", -3, 3], ["pantorrilla", 0.62, 2]],
+ "paint": [
+  {"bone": "pie", "pos": [0, 0.08, 0.079], "dims": [0.3, 0.5, 0.022], "color": "#2a2624"},
+  {"bone": "pantorrilla", "from": 0.62, "to": 0.68, "shade": 0.79},
+  {"bone": "pie", "pos": [0, 0.1, 0.03], "dims": [0.022, 0.12, 0.0028], "color": "#e6d7b0", "edge": false},
+  {"bone": "pie", "pos": [0, 0.1, 0.012], "dims": [0.022, 0.12, 0.0028], "color": "#e6d7b0", "edge": false},
+  {"bone": "pie", "pos": [0, 0.1, -0.006], "dims": [0.022, 0.12, 0.0028], "color": "#e6d7b0", "edge": false},
+  {"bone": "pie", "pos": [0, 0.1, -0.024], "dims": [0.022, 0.12, 0.0028], "color": "#e6d7b0", "edge": false}
+ ]
+}

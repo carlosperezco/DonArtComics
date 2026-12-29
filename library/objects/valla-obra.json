@@ -1,0 +1,19 @@
+{"name": "Valla de obra", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "valla"}, 
+  {"id": 2, "parent": 1, "name": "pie 0.8", "pos": [0.8, 0, 0], "shape": "box", "dims": [0.06, 0.6, 0.06], "color": "#3b4247"}, 
+  {"id": 3, "parent": 1, "name": "poste 0.8", "pos": [0.8, 0, 0], "shape": "box", "dims": [0.06, 0.05, 1.0], "color": "#3b4247"}, 
+  {"id": 4, "parent": 1, "name": "pie -0.8", "pos": [-0.8, 0, 0], "shape": "box", "dims": [0.06, 0.6, 0.06], "color": "#3b4247"}, 
+  {"id": 5, "parent": 1, "name": "poste -0.8", "pos": [-0.8, 0, 0], "shape": "box", "dims": [0.06, 0.05, 1.0], "color": "#3b4247"}, 
+  {"id": 6, "parent": 1, "name": "tabla 0.35", "pos": [0, -0.04, 0.35], "shape": "box", "dims": [1.9, 0.03, 0.2], "color": "#f1efe6"}, 
+  {"id": 7, "parent": 1, "name": "raya 0.35 0", "pos": [-0.76, -0.058, 0.35], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}, 
+  {"id": 8, "parent": 1, "name": "raya 0.35 1", "pos": [-0.38, -0.058, 0.35], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}, 
+  {"id": 9, "parent": 1, "name": "raya 0.35 2", "pos": [0.0, -0.058, 0.35], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}, 
+  {"id": 10, "parent": 1, "name": "raya 0.35 3", "pos": [0.3800000000000001, -0.058, 0.35], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}, 
+  {"id": 11, "parent": 1, "name": "raya 0.35 4", "pos": [0.76, -0.058, 0.35], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}, 
+  {"id": 12, "parent": 1, "name": "tabla 0.75", "pos": [0, -0.04, 0.75], "shape": "box", "dims": [1.9, 0.03, 0.2], "color": "#f1efe6"}, 
+  {"id": 13, "parent": 1, "name": "raya 0.75 0", "pos": [-0.76, -0.058, 0.75], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}, 
+  {"id": 14, "parent": 1, "name": "raya 0.75 1", "pos": [-0.38, -0.058, 0.75], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}, 
+  {"id": 15, "parent": 1, "name": "raya 0.75 2", "pos": [0.0, -0.058, 0.75], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}, 
+  {"id": 16, "parent": 1, "name": "raya 0.75 3", "pos": [0.3800000000000001, -0.058, 0.75], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}, 
+  {"id": 17, "parent": 1, "name": "raya 0.75 4", "pos": [0.76, -0.058, 0.75], "shape": "slab", "dims": [1, 0.004, 1], "outline": [[-0.12, 0.005, 0.03, 0.005, 0.12, 0.195, -0.03, 0.195]], "color": "#cf3a2c", "inked": false}
+ ]}

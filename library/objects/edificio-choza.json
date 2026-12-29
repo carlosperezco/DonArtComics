@@ -1,0 +1,39 @@
+{
+ "name": "Choza",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "planta": 1,
+   "ancho": 4,
+   "pisos": 1,
+   "alto_piso": 1.8,
+   "tejado": 1,
+   "tejado_alto": 2.2,
+   "alero": 0.55,
+   "tejado_grueso": 0.25,
+   "zocalo": 0.08,
+   "puerta": 3,
+   "puerta_ancho": 0.8,
+   "puerta_alto": 1.6,
+   "ventanas_frente": 1,
+   "ventanas_lados": 0,
+   "ventanas_atras": 0,
+   "ventana_ancho": 0.45,
+   "ventana_alto": 0.45,
+   "ventana_altura": 0.9
+  },
+  "colors": {
+   "muro": "#c79a68",
+   "tejado": "#b3985f",
+   "marco": "#7a5a38",
+   "vigas": "#7a5a38",
+   "zocalo": "#a88b62"
+  },
+  "patterns": {
+   "muro": "yeso",
+   "tejado": "paja",
+   "zocalo": ""
+  }
+ }
+}

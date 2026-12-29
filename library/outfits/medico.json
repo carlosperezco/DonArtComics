@@ -1,0 +1,12 @@
+{
+ "name": "Médico", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/pantalon-vestir", "color": "#4a4f5c"},
+  "clothes/zapatos-vestir",
+  {"use": "clothes/camisa-vestir", "color": "#a9c6de"},
+  {"use": "clothes/corbata", "color": "#3a5a86"},
+  "clothes/bata",
+  "clothes/estetoscopio",
+  "clothes/identificacion"
+ ]
+}

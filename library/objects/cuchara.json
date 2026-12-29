@@ -1,0 +1,10 @@
+{
+ "name": "Cuchara de madera",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "mango", "pos": [0, 0, 0.055], "shape": "cylinder", "dims": [0.0075, 0.0065, 0.25], "color": "#b98a4e", "pattern": "madera"},
+  {"id": 2, "name": "pala", "pos": [0, 0, 0.034], "shape": "sphere", "dims": [0.026, 0.009, 0.036], "color": "#b98a4e"},
+  {"id": 3, "name": "recto", "pos": [0, 0, 0.24], "euler": [-14, 0, 0]}
+ ]
+}

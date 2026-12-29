@@ -1,0 +1,12 @@
+{
+ "name": "Vaso para llevar",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.03, 0.039, 0.105], "color": "#d9c3a0"},
+  {"id": 2, "name": "tapa", "pos": [0, 0, 0.105], "shape": "cylinder", "dims": [0.042, 0.04, 0.012], "color": "#f4f3ee"},
+  {"id": 3, "name": "funda", "pos": [0, 0, 0.032], "shape": "cylinder", "dims": [0.0345, 0.0385, 0.045], "color": "#8a5a34"},
+  {"id": 4, "name": "recto", "pos": [0, 0.036, 0.05], "euler": [0, 0, 90]},
+  {"id": 5, "name": "recto_izq", "pos": [0, 0.036, 0.05], "euler": [0, 0, -90]}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "name": "Colegio", "group": "Diario",
+ "wear": [
+  {"use": "clothes/calcetines-altos", "color": "#22304a", "paint": []},
+  "clothes/falda-cuadros",
+  {"use": "clothes/mocasines", "color": "#1f1b1c"},
+  "clothes/camisa-vestir",
+  {"use": "clothes/jersey", "color": "#22304a"},
+  "accessories/mochila"
+ ]
+}

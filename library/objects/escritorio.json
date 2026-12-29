@@ -1,0 +1,11 @@
+{"name": "Escritorio", "kind": "object", "group": "Interiores / Oficina, escuela y hospital", "nodes": [
+  {"id": 1, "name": "tablero", "pos": [0, 0, 0.71], "shape": "box", "dims": [1.4, 0.68, 0.035], "color": "#a5733f", "pattern": "madera"},
+  {"id": 2, "name": "cajonera", "pos": [-0.46, 0.03, 0.0], "shape": "box", "dims": [0.4, 0.56, 0.71], "color": "#a5733f", "pattern": "madera"},
+  {"id": 3, "name": "cajón 1", "pos": [-0.46, -0.26, 0.04], "shape": "box", "dims": [0.372, 0.02, 0.207], "color": "#a5733f", "pattern": "madera"},
+  {"id": 4, "name": "cajón 1 · tirador", "pos": [0, -0.022, 0.1015], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 3, "shine": 0.7},
+  {"id": 5, "name": "cajón 2", "pos": [-0.46, -0.26, 0.26], "shape": "box", "dims": [0.372, 0.02, 0.207], "color": "#a5733f", "pattern": "madera"},
+  {"id": 6, "name": "cajón 2 · tirador", "pos": [0, -0.022, 0.1015], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 5, "shine": 0.7},
+  {"id": 7, "name": "cajón 3", "pos": [-0.46, -0.26, 0.48], "shape": "box", "dims": [0.372, 0.02, 0.207], "color": "#a5733f", "pattern": "madera"},
+  {"id": 8, "name": "cajón 3 · tirador", "pos": [0, -0.022, 0.1015], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 7, "shine": 0.7},
+  {"id": 9, "name": "costado", "pos": [0.67, 0.0, 0], "shape": "box", "dims": [0.035, 0.62, 0.71], "color": "#a5733f", "pattern": "madera"},
+  {"id": 10, "name": "trasera", "pos": [0.08, 0.28, 0.3], "shape": "box", "dims": [1.15, 0.02, 0.41], "color": "#6b4528", "pattern": "madera"}]}

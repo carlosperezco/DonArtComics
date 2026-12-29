@@ -1,0 +1,38 @@
+{
+ "name": "Orco",
+ "kind": "character",
+ "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 205,
+   "edad": 36,
+   "sexo": 0,
+   "imc": 33,
+   "musculo": 1,
+   "hombros": 1.2,
+   "mandibula": 1.5,
+   "menton": 1.3,
+   "nariz_ancho": 1.6,
+   "nariz_forma": 4,
+   "cejas": 1.8,
+   "cejas_forma": 3,
+   "encorvado": 0.35
+  },
+  "colors": {
+   "piel": "#6f8b4a",
+   "pelo": "#1c1a18",
+   "ojos": "#c9a02a"
+  },
+  "wear": [
+   "clothes/coleta",
+   "accessories/colmillos-orco",
+   "accessories/orejas-duende",
+   "clothes/faldon-piel",
+   "clothes/botas",
+   "clothes/hombreras",
+   "clothes/brazales",
+   "clothes/cinturon"
+  ]
+ }
+}

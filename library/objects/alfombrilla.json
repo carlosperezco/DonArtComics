@@ -1,0 +1,2 @@
+{"name": "Alfombrilla de baño", "kind": "object", "group": "Interiores / Baño", "nodes": [
+  {"id": 1, "name": "alfombrilla", "pos": [0, 0, 0.012], "shape": "sculpt", "dims": [1, 1, 1], "color": "#5b9aa8", "sculpt": {"cell": 0.012, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.375, 0.24, 0.012], "round": 0.8, "soft": 0.02}]}, "pattern": "tela"}]}

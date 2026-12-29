@@ -1,0 +1,10 @@
+{
+ "name": "Mecánico", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/botas-seguridad", "color": "#2a2624"},
+  {"use": "clothes/camiseta", "color": "#d8d6cc"},
+  "clothes/mono-trabajo",
+  {"use": "clothes/guantes-trabajo", "color": "#6b6257"},
+  {"use": "accessories/gorra", "color": "#36527a"}
+ ]
+}

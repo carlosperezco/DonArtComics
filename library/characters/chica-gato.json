@@ -1,0 +1,43 @@
+{
+ "name": "Chica gato",
+ "kind": "character",
+ "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 164,
+   "edad": 20,
+   "sexo": 1,
+   "imc": 20,
+   "musculo": 0.25,
+   "ojos": 1.25,
+   "ojos_forma": 1
+  },
+  "colors": {
+   "piel": "#efc3a2",
+   "pelo": "#2b2427",
+   "ojos": "#6fa83a"
+  },
+  "wear": [
+   "clothes/pelo-bob",
+   "accessories/orejas-gato",
+   "accessories/cola-gato",
+   {
+    "use": "clothes/top-deportivo",
+    "color": "#7a3a6b"
+   },
+   {
+    "use": "clothes/falda",
+    "color": "#2f2a3a"
+   },
+   {
+    "use": "clothes/botas-altas",
+    "color": "#2b2427"
+   },
+   {
+    "use": "accessories/gargantilla",
+    "color": "#c9a24a"
+   }
+  ]
+ }
+}

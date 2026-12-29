@@ -1,0 +1,4 @@
+{
+ "name": "Con curvas",
+ "params": {"imc": 25, "musculo": 0.2, "pecho": 1.4, "cintura": 0.86, "cadera": 1.16}
+}

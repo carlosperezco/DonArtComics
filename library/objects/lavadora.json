@@ -1,0 +1,7 @@
+{"name": "Lavadora", "kind": "object", "group": "Interiores / Baño", "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0], "shape": "box", "dims": [0.6, 0.58, 0.85], "color": "#f2f0ea", "shine": 0.3},
+  {"id": 2, "name": "aro", "pos": [0, -0.295, 0.42], "shape": "torus", "dims": [0.18, 0.028, 0], "color": "#c4c9cf", "euler": [90, 0, 0], "shine": 0.8},
+  {"id": 3, "name": "ojo de buey", "pos": [0, -0.288, 0.42], "shape": "cylinder", "dims": [0.165, 0.15, 0.02], "color": "#5d7486", "euler": [90, 0, 0], "segments": 28, "shine": 0.7},
+  {"id": 4, "name": "panel", "pos": [0, -0.292, 0.72], "shape": "box", "dims": [0.58, 0.008, 0.1], "color": "#d8dde0"},
+  {"id": 5, "name": "mando", "pos": [0.16, -0.296, 0.77], "shape": "cylinder", "dims": [0.032, 0.03, 0.022], "color": "#b9bec4", "euler": [90, 0, 0], "segments": 28},
+  {"id": 6, "name": "cajetín", "pos": [-0.18, -0.298, 0.735], "shape": "box", "dims": [0.16, 0.006, 0.07], "color": "#eceff0"}]}

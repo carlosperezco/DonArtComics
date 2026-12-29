@@ -1,0 +1,6 @@
+{"name": "Isla de cocina", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0.06, 0.0], "shape": "box", "dims": [1.5, 0.66, 0.88], "color": "#4f6f7a"},
+  {"id": 2, "name": "encimera", "pos": [0, 0, 0.88], "shape": "box", "dims": [1.7, 0.95, 0.04], "color": "#e8e2d6", "shine": 0.4},
+  {"id": 3, "name": "panel 1", "pos": [-0.49, -0.275, 0.1], "shape": "box", "dims": [0.42, 0.012, 0.68], "color": "#5b7e8a"},
+  {"id": 4, "name": "panel 2", "pos": [0.0, -0.275, 0.1], "shape": "box", "dims": [0.42, 0.012, 0.68], "color": "#5b7e8a"},
+  {"id": 5, "name": "panel 3", "pos": [0.49, -0.275, 0.1], "shape": "box", "dims": [0.42, 0.012, 0.68], "color": "#5b7e8a"}]}

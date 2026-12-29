@@ -1,0 +1,7 @@
+{
+ "name": "Césped", "kind": "object", "group": "Naturaleza", "section": "terreno",
+ "nodes": [
+  {"id": 1, "name": "suelo", "shape": "plane", "dims": [80, 80, 0], "color": "#9ccc74", "castShadow": false, "locked": true},
+  {"id": 2, "parent": 1, "name": "camino", "pos": [0, -7.3, 0.01], "shape": "plane", "dims": [1.4, 9, 0], "color": "#dccdaa", "castShadow": false, "locked": true}
+ ]
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.donatellatech.DonArtComicsMaker</id>
+  <name>DonArt Comics Maker</name>
+  <summary>Tell your story as a comic, without drawing skills</summary>
+  <summary xml:lang="es">Cuenta tu historia en cómic, sin saber dibujar</summary>
+  <summary xml:lang="it">Racconta la tua storia a fumetti, senza saper disegnare</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="com.donatellatech"><name>Donatellatech</name></developer>
+  <description>
+    <p>Place characters, houses and landscapes in a scene, choose the camera and the drawing style, and add balloons and titles. The drawing is computed with geometry: the same scene always gives the same picture.</p>
+    <p xml:lang="es">Coloca personajes, casas y paisajes en una escena, elige la cámara y el estilo de dibujo y añade globos y títulos. El dibujo se calcula con geometría: la misma escena da siempre la misma imagen.</p>
+    <p xml:lang="it">Metti personaggi, case e paesaggi in una scena, scegli la camera e lo stile di disegno e aggiungi nuvolette e titoli. Il disegno si calcola con la geometria: la stessa scena dà sempre la stessa immagine.</p>
+  </description>
+  <launchable type="desktop-id">com.donatellatech.DonArtComicsMaker.desktop</launchable>
+  <url type="homepage">https://donatellatech.com/DonArtComics</url>
+  <url type="donation">https://buymeacoffee.com/carlosnperezm</url>
+  <update_contact>contacto@donatellatech.com</update_contact>
+  <provides><binary>donart-comics-maker</binary></provides>
+  <languages><lang>es</lang><lang>en</lang><lang>it</lang></languages>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="0.9.0" type="development" date="2026-12-29"/></releases>
+</component>

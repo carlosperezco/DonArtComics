@@ -1,0 +1,11 @@
+{"name": "Tienda por dentro", "kind": "object", "group": "Interiores / Habitaciones amuebladas", "building": {"kind": "habitacion", "params": {"ancho": 6, "fondo": 4.6, "alto": 3, "ventanas_fondo": 0, "ventanas_izquierda": 0, "ventanas_frente": 1, "ventana_ancho": 2.4, "ventana_alto": 1.8, "ventana_altura": 0.6, "cruceta": 0, "puertas_izquierda": 0, "puertas_frente": 1, "puerta": 2, "puertas_derecha": 1}, "colors": {"pared": "#f0e2c6", "pared_fondo": "#c9d8c0", "suelo": "#efe8da"}, "patterns": {"suelo": "damero"}}, "instances": [
+  {"asset": "objects/estanteria", "name": "Estantería con libros", "pos": [-2.4, 2.13, 0]},
+  {"asset": "objects/estanteria", "name": "Estantería con libros 2", "pos": [-1.4, 2.13, 0]},
+  {"asset": "objects/estanteria", "name": "Estantería con libros 3", "pos": [-0.4, 2.13, 0]},
+  {"asset": "objects/estanteria", "name": "Estantería con libros 4", "pos": [0.6, 2.13, 0]},
+  {"asset": "objects/caja-registradora", "name": "Mostrador con caja", "pos": [0.2, 0.55, 0]},
+  {"asset": "objects/caja-madera", "name": "Caja de madera", "pos": [-2.4, -0.9, 0]},
+  {"asset": "objects/barril", "name": "Barril", "pos": [2.5, 1.7, 0]},
+  {"asset": "objects/frutero", "name": "Frutero", "pos": [-0.4, 0.55, 1.025]},
+  {"asset": "objects/lampara-techo", "name": "Lámpara de techo", "pos": [-1.2, 0, 0.3]},
+  {"asset": "objects/lampara-techo", "name": "Lámpara de techo 2", "pos": [1.4, 0, 0.3]}]}

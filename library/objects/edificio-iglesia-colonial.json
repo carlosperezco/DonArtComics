@@ -1,0 +1,50 @@
+{
+ "name": "Iglesia colonial",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 11,
+   "fondo": 20,
+   "pisos": 1,
+   "alto_piso": 8,
+   "tejado": 1,
+   "tejado_alto": 3.2,
+   "alero": 0.4,
+   "vuelo": 0.15,
+   "hastial": 1,
+   "zocalo": 0.6,
+   "puerta": 1,
+   "puerta_arco": 1,
+   "puerta_ancho": 2.6,
+   "puerta_alto": 4,
+   "ventana": 1,
+   "ventanas_frente": 0,
+   "ventanas_lados": 4,
+   "ventanas_atras": 0,
+   "ventana_ancho": 1,
+   "ventana_alto": 2.2,
+   "ventana_altura": 3.6,
+   "cruceta": 2,
+   "roseton": 1,
+   "roseton_ancho": 1.7,
+   "torre": 3,
+   "torre_ancho": 3.4,
+   "torre_alto": 14,
+   "torre_remate": 1.8,
+   "campana": 1,
+   "cruz": 1
+  },
+  "colors": {
+   "muro": "#f8f3e6",
+   "tejado": "#b0593a",
+   "marco": "#d9b45c",
+   "detalle": "#d9b45c",
+   "puerta": "#6b4429"
+  },
+  "patterns": {
+   "muro": "yeso",
+   "zocalo": "piedra"
+  }
+ }
+}

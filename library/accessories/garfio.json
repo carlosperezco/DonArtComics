@@ -1,0 +1,76 @@
+{
+ "name": "Garfio (sin mano)",
+ "group": "Piratas",
+ "layer": 70,
+ "color": "#c9d1da",
+ "shine": 0.95,
+ "parts": [
+  {
+   "bone": "antebrazo",
+   "shape": "cylinder",
+   "dims": [0.046, 0.04, 0.09],
+   "pos": [0, 0, -0.055],
+   "euler": [0, 0, 0],
+   "color": "#4a3022",
+   "pattern": "cuero",
+   "side": "izq",
+   "end": true
+  },
+  {"bone": "antebrazo", "shape": "cylinder", "dims": [0.03, 0.018, 0.05], "pos": [0, 0, 0.03], "euler": [0, 0, 0], "side": "izq", "end": true},
+  {"bone": "antebrazo", "shape": "capsule", "dims": [0.0085, 0.0085, 0.04], "pos": [0, 0, 0.075], "euler": [-0.0, 0, 0], "side": "izq", "end": true},
+  {
+   "bone": "antebrazo",
+   "shape": "capsule",
+   "dims": [0.0085, 0.0085, 0.0308],
+   "pos": [0, 0.0, 0.115],
+   "euler": [-20.0, 0, 0],
+   "side": "izq",
+   "end": true
+  },
+  {
+   "bone": "antebrazo",
+   "shape": "capsule",
+   "dims": [0.0085, 0.0085, 0.0308],
+   "pos": [0, 0.0105, 0.1439],
+   "euler": [-60.0, 0, 0],
+   "side": "izq",
+   "end": true
+  },
+  {
+   "bone": "antebrazo",
+   "shape": "capsule",
+   "dims": [0.0085, 0.0085, 0.0308],
+   "pos": [0, 0.0372, 0.1593],
+   "euler": [-100.0, 0, 0],
+   "side": "izq",
+   "end": true
+  },
+  {
+   "bone": "antebrazo",
+   "shape": "capsule",
+   "dims": [0.0085, 0.0085, 0.0308],
+   "pos": [0, 0.0675, 0.154],
+   "euler": [-140.0, 0, 0],
+   "side": "izq",
+   "end": true
+  },
+  {
+   "bone": "antebrazo",
+   "shape": "capsule",
+   "dims": [0.0085, 0.0085, 0.0308],
+   "pos": [0, 0.0873, 0.1304],
+   "euler": [-180.0, 0, 0],
+   "side": "izq",
+   "end": true
+  },
+  {
+   "bone": "antebrazo",
+   "shape": "capsule",
+   "dims": [0.0085, 0.0085, 0.0308],
+   "pos": [0, 0.0873, 0.0996],
+   "euler": [140.0, 0, 0],
+   "side": "izq",
+   "end": true
+  }
+ ]
+}

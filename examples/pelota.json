@@ -1,0 +1,616 @@
+{
+ "title": "La pelota perdida",
+ "author": "DonArt Comics Maker",
+ "style": "linea-clara",
+ "scenes": [
+  {
+   "name": "Juego en el jardín",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [-0.5, -7.4, 0],
+     "euler": [0, 0, 65],
+     "face": "sonrisa",
+     "joints": [
+      {"joint": "brazo_izq", "euler": [-35, 20, 0]},
+      {"joint": "antebrazo_izq", "euler": [-35, 0, 0]},
+      {"joint": "brazo_der", "euler": [-35, -10, 0]},
+      {"joint": "antebrazo_der", "euler": [-35, 0, 0]}
+     ]
+    },
+    {"asset": "characters/perro", "name": "Coco", "pos": [1.7, -7.2, 0], "euler": [0, 0, -75]},
+    {"asset": "objects/pelota", "name": "Pelota", "pos": [0.35, -7.6, 0]}
+   ]
+  },
+  {
+   "name": "El chute",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [-0.7, -7, 0],
+     "euler": [0, 0, 80],
+     "face": "gritando",
+     "joints": [
+      {"joint": "muslo_der", "euler": [-72, 0, 0]},
+      {"joint": "pantorrilla_der", "euler": [12, 0, 0]},
+      {"joint": "muslo_izq", "euler": [8, 0, 0]},
+      {"joint": "brazo_izq", "euler": [-70, 25, 0]},
+      {"joint": "brazo_der", "euler": [45, -25, 0]},
+      {"joint": "torso", "euler": [-10, 0, 0]}
+     ]
+    },
+    {"asset": "objects/pelota", "name": "Pelota", "pos": [0.85, -7.1, 0.95]}
+   ]
+  },
+  {
+   "name": "Coco corre",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/perro",
+     "name": "Coco",
+     "pos": [2.0, -6.8, 0.16],
+     "euler": [0, 0, 82],
+     "joints": [
+      {"joint": "pata_del_izq", "euler": [-38, 0, 0]},
+      {"joint": "pata_del_der", "euler": [-28, 0, 0]},
+      {"joint": "pata_tra_izq", "euler": [38, 0, 0]},
+      {"joint": "pata_tra_der", "euler": [28, 0, 0]}
+     ]
+    },
+    {"asset": "objects/pelota", "name": "Pelota", "pos": [3.45, -6.9, 0.75]}
+   ]
+  },
+  {
+   "name": "¿Y la pelota?",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [-0.3, -7, 0],
+     "euler": [0, 0, 12],
+     "face": "sorpresa",
+     "joints": [
+      {"joint": "brazo_izq", "euler": [0, 28, 0]},
+      {"joint": "brazo_der", "euler": [0, -28, 0]},
+      {"joint": "antebrazo_izq", "euler": [-95, 25, 0]},
+      {"joint": "antebrazo_der", "euler": [-95, -25, 0]}
+     ]
+    },
+    {"asset": "characters/perro", "name": "Coco", "pos": [2.65, -6.0, 0], "euler": [0, 0, 115]},
+    {"asset": "objects/pelota", "name": "Pelota", "parent": "Coco/hocico", "pos": [0, -0.02, 0.2]}
+   ]
+  },
+  {
+   "name": "La llamada",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [-0.4, -7, 0],
+     "euler": [0, 0, 10],
+     "face": "gritando",
+     "joints": [
+      {"joint": "brazo_izq", "euler": [-50, 30, 0]},
+      {"joint": "antebrazo_izq", "euler": [-105, 0, 0]},
+      {"joint": "brazo_der", "euler": [-50, -30, 0]},
+      {"joint": "antebrazo_der", "euler": [-105, 0, 0]}
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Llegan mamá y papá",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-adulto",
+     "name": "Papá",
+     "pos": [-0.75, -3.7, 0],
+     "euler": [0, 0, 8],
+     "face": "sorpresa",
+     "joints": [{"joint": "brazo_izq", "euler": [-30, 10, 0]}, {"joint": "antebrazo_izq", "euler": [-60, 0, 0]}]
+    },
+    {
+     "asset": "characters/maniqui-adulta",
+     "name": "Mamá",
+     "pos": [0.55, -3.9, 0],
+     "euler": [0, 0, -8],
+     "joints": [{"joint": "brazo_der", "euler": [-45, -10, 0]}, {"joint": "antebrazo_der", "euler": [-70, 0, 0]}]
+    },
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [-0.35, -5.9, 0],
+     "euler": [0, 0, 170],
+     "face": "triste",
+     "joints": [{"joint": "brazo_der", "euler": [0, -60, 0]}, {"joint": "antebrazo_der", "euler": [0, -35, 0]}]
+    }
+   ]
+  },
+  {
+   "name": "El árbol",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-adulto",
+     "name": "Papá",
+     "pos": [-4.0, -2.0, 0],
+     "euler": [0, 0, -62],
+     "face": "duda",
+     "joints": [{"joint": "cabeza", "euler": [-24, 0, 0]}, {"joint": "brazo_der", "euler": [-140, -12, 0]}, {"joint": "antebrazo_der", "euler": [-15, 0, 0]}]
+    },
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [-7.0, -2.6, 0],
+     "euler": [0, 0, 62],
+     "face": "duda",
+     "joints": [{"joint": "cabeza", "euler": [-28, 0, 0]}, {"joint": "brazo_izq", "euler": [-100, 0, 0]}, {"joint": "antebrazo_izq", "euler": [-70, 0, 0]}]
+    },
+    {
+     "asset": "characters/perro",
+     "name": "Coco",
+     "pos": [-6.3, 3.6, 0.1],
+     "euler": [0, 0, 85],
+     "joints": [
+      {"joint": "pata_del_izq", "euler": [-38, 0, 0]},
+      {"joint": "pata_del_der", "euler": [-28, 0, 0]},
+      {"joint": "pata_tra_izq", "euler": [38, 0, 0]},
+      {"joint": "pata_tra_der", "euler": [28, 0, 0]}
+     ]
+    },
+    {"asset": "objects/pelota", "name": "Pelota", "parent": "Coco/hocico", "pos": [0, -0.02, 0.2]}
+   ]
+  },
+  {
+   "name": "La cerca",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-adulta",
+     "name": "Mamá",
+     "pos": [-3.2, -6.15, 0],
+     "face": "triste",
+     "joints": [
+      {"joint": "torso", "euler": [34, 0, 0]},
+      {"joint": "cabeza", "euler": [12, 0, 0]},
+      {"joint": "brazo_izq", "euler": [-62, 14, 0]},
+      {"joint": "brazo_der", "euler": [-62, -14, 0]},
+      {"joint": "antebrazo_izq", "euler": [-10, 0, 0]},
+      {"joint": "antebrazo_der", "euler": [-10, 0, 0]}
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Detrás de la casa",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [-0.9, 4.6, 0],
+     "euler": [0, 0, 165],
+     "face": "triste",
+     "joints": [{"joint": "brazo_der", "euler": [-100, -15, 0]}, {"joint": "antebrazo_der", "euler": [-105, 0, 0]}]
+    },
+    {
+     "asset": "characters/maniqui-adulto",
+     "name": "Papá",
+     "pos": [0.7, 4.2, 0],
+     "euler": [0, 0, 195],
+     "face": "triste",
+     "joints": [
+      {"joint": "brazo_izq", "euler": [0, 28, 0]},
+      {"joint": "brazo_der", "euler": [0, -28, 0]},
+      {"joint": "antebrazo_izq", "euler": [-95, 25, 0]},
+      {"joint": "antebrazo_der", "euler": [-95, -25, 0]}
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sin pistas",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-adulta",
+     "name": "Mamá",
+     "pos": [-1.25, -6.5, 0],
+     "euler": [0, 0, 14],
+     "face": "triste",
+     "joints": [
+      {"joint": "brazo_izq", "euler": [0, 28, 0]},
+      {"joint": "brazo_der", "euler": [0, -28, 0]},
+      {"joint": "antebrazo_izq", "euler": [-95, 25, 0]},
+      {"joint": "antebrazo_der", "euler": [-95, -25, 0]}
+     ]
+    },
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [-0.1, -7, 0],
+     "face": "triste",
+     "joints": [{"joint": "cabeza", "euler": [16, 0, 0]}, {"joint": "torso", "euler": [8, 0, 0]}]
+    },
+    {
+     "asset": "characters/maniqui-adulto",
+     "name": "Papá",
+     "pos": [1.1, -6.5, 0],
+     "euler": [0, 0, -12],
+     "face": "duda",
+     "joints": [{"joint": "antebrazo_der", "euler": [-120, 40, 0]}, {"joint": "brazo_der", "euler": [-40, 0, 0]}]
+    }
+   ]
+  },
+  {
+   "name": "La caseta",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [3.2, -5.9, 0],
+     "euler": [0, 0, 72],
+     "face": "gritando",
+     "joints": [{"joint": "brazo_izq", "euler": [-92, 0, 0]}, {"joint": "muslo_izq", "euler": [-22, 0, 0]}, {"joint": "muslo_der", "euler": [18, 0, 0]}]
+    },
+    {"asset": "characters/perro", "name": "Coco", "pos": [5.75, -5.0, 0], "euler": [0, 0, -60]},
+    {"asset": "objects/pelota", "name": "Pelota", "parent": "Coco/hocico", "pos": [0, -0.02, 0.2]}
+   ]
+  },
+  {
+   "name": "El tesoro",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {"asset": "characters/perro", "name": "Coco", "pos": [5.5, -5.1, 0], "euler": [0, 0, -68]},
+    {"asset": "objects/pelota", "name": "Pelota", "parent": "Coco/hocico", "pos": [0, -0.02, 0.2]}
+   ]
+  },
+  {
+   "name": "Todos juntos",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [4.0, -6.2, -0.29],
+     "euler": [0, 0, 48],
+     "face": "risa",
+     "joints": [
+      {"joint": "muslo_izq", "euler": [-95, 0, 0]},
+      {"joint": "pantorrilla_izq", "euler": [120, 0, 0]},
+      {"joint": "muslo_der", "euler": [-60, 0, 0]},
+      {"joint": "pantorrilla_der", "euler": [128, 0, 0]},
+      {"joint": "brazo_izq", "euler": [-72, 0, 0]},
+      {"joint": "antebrazo_izq", "euler": [-15, 0, 0]},
+      {"joint": "brazo_der", "euler": [-55, -15, 0]}
+     ]
+    },
+    {"asset": "characters/perro", "name": "Coco", "pos": [5.25, -6.05, 0], "euler": [0, 0, -62]},
+    {"asset": "objects/pelota", "name": "Pelota", "parent": "Coco/hocico", "pos": [0, -0.02, 0.2]},
+    {
+     "asset": "characters/maniqui-adulta",
+     "name": "Mamá",
+     "pos": [3.1, -5.3, 0],
+     "euler": [0, 0, 18],
+     "face": "risa",
+     "joints": [
+      {"joint": "brazo_izq", "euler": [-60, 0, 0]},
+      {"joint": "antebrazo_izq", "euler": [-95, 0, 0]},
+      {"joint": "brazo_der", "euler": [-60, 0, 0]},
+      {"joint": "antebrazo_der", "euler": [-95, 0, 0]}
+     ]
+    },
+    {
+     "asset": "characters/maniqui-adulto",
+     "name": "Papá",
+     "pos": [6.5, -5.2, 0],
+     "euler": [0, 0, -18],
+     "face": "risa",
+     "joints": [
+      {"joint": "brazo_izq", "euler": [0, 135, 0]},
+      {"joint": "brazo_der", "euler": [0, -135, 0]},
+      {"joint": "antebrazo_izq", "euler": [0, 25, 0]},
+      {"joint": "antebrazo_der", "euler": [0, -25, 0]}
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Portada",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {
+     "asset": "characters/maniqui-nino",
+     "name": "Niño",
+     "pos": [-0.35, -7, 0],
+     "euler": [0, 0, 14],
+     "face": "duda",
+     "joints": [
+      {"joint": "cabeza", "euler": [0, 0, 14]},
+      {"joint": "brazo_der", "euler": [-95, -22, 0]},
+      {"joint": "antebrazo_der", "euler": [-100, 0, 0]},
+      {"joint": "brazo_izq", "euler": [0, 22, 0]},
+      {"joint": "antebrazo_izq", "euler": [-70, 0, 0]}
+     ]
+    },
+    {"asset": "characters/perro", "name": "Coco", "pos": [0.85, -7.2, 0], "euler": [0, 0, -40]},
+    {
+     "asset": "characters/maniqui-adulta",
+     "name": "Mamá",
+     "pos": [-2.3, -4.6, 0],
+     "euler": [0, 0, 50],
+     "joints": [{"joint": "torso", "euler": [30, 0, 0]}, {"joint": "brazo_izq", "euler": [-50, 0, 0]}]
+    },
+    {
+     "asset": "characters/maniqui-adulto",
+     "name": "Papá",
+     "pos": [2.4, -4.7, 0],
+     "euler": [0, 0, -60],
+     "joints": [{"joint": "cabeza", "euler": [-15, 0, 0]}, {"joint": "brazo_der", "euler": [-110, 0, 0]}, {"joint": "antebrazo_der", "euler": [-80, 0, 0]}]
+    }
+   ]
+  },
+  {
+   "name": "Contraportada",
+   "skyTop": "#8cc4e8",
+   "skyBottom": "#eaf5fa",
+   "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, 0]},
+    {"asset": "objects/casa", "name": "Casa", "pos": [0, 0, 0]},
+    {"asset": "objects/arbol", "name": "Árbol", "pos": [-5.6, -1.5, 0]},
+    {"asset": "objects/arbol", "name": "Árbol 2", "pos": [7.6, 3.5, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-3.2, -6.6, 0]},
+    {"asset": "objects/caseta", "name": "Caseta", "pos": [5.4, -3.6, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto", "pos": [-2.4, -3.2, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [2.6, -3.2, 0]},
+    {"asset": "characters/perro", "name": "Coco", "pos": [5.6, -5.4, 0], "euler": [0, 0, -66]},
+    {"asset": "objects/pelota", "name": "Pelota", "parent": "Coco/hocico", "pos": [0, -0.02, 0.2]}
+   ]
+  }
+ ],
+ "cover": {
+  "panel": {"scene": 13, "eye": [0.7, -14.4, 1.35], "target": [0.3, -6.8, 1.5], "fovDeg": 25},
+  "texts": [
+   {"balloon": "none", "text": "LA PELOTA", "box": [12, 14, 144, 5], "size": 88, "lineWidth": 1.8, "angle": 3},
+   {"balloon": "none", "text": "PERDIDA", "box": [12, 47, 144, 5], "size": 88, "lineWidth": 1.8, "angle": 3, "color": "#ffffff"},
+   {"balloon": "caption", "text": "Una aventura de jardín", "box": [52, 86, 64, 5], "size": 13, "align": 1}
+  ]
+ },
+ "back": {
+  "panel": {"scene": 14, "eye": [4.2, -11, 1.2], "target": [5.15, -4.9, 1.1], "fovDeg": 31},
+  "texts": [
+   {
+    "balloon": "caption",
+    "text": "Una mañana de domingo, un niño, su familia y una pelota que desaparece. ¿Quién la tendrá?",
+    "box": [24, 24, 120, 5],
+    "size": 14,
+    "align": 1
+   },
+   {"balloon": "caption", "text": "Cómic de ejemplo hecho con DonArt Comics Maker", "box": [44, 243, 80, 5], "size": 9, "align": 1}
+  ]
+ },
+ "pages": [
+  {
+   "rows": 3,
+   "cols": 2,
+   "merge": [[0, 0, 1, 2], [2, 0, 1, 2]],
+   "panels": [
+    {"scene": 0, "eye": [5.2, -15.5, 2.5], "target": [0.55, -5, 1.35], "fovDeg": 27},
+    {"scene": 1, "eye": [0.15, -12, 1.0], "target": [0.05, -7, 0.95], "fovDeg": 33},
+    {"scene": 2, "eye": [2.75, -11.4, 0.8], "target": [2.7, -6.8, 0.8], "fovDeg": 33},
+    {"scene": 3, "eye": [0.9, -11.8, 1.25], "target": [1.05, -6.5, 1.0], "fovDeg": 24}
+   ],
+   "texts": [
+    {"balloon": "caption", "text": "Domingo por la mañana…", "box": [13.0, 13.0, 43, 5]},
+    {"balloon": "speech", "text": "¡Vamos, Coco!\n¡A jugar!", "box": [22.0, 26.0, 36, 5], "tail": [49.4, 49.67]},
+    {"balloon": "shout", "text": "¡Atrápala!", "box": [13.0, 94.45, 32, 5], "tail": [26.12, 120.33]},
+    {"balloon": "none", "text": "¡PUM!", "box": [48.0, 149.45, 32, 5], "size": 34, "angle": 10},
+    {"balloon": "none", "text": "¡GUAU!", "box": [89.14, 96.45, 40, 5], "size": 30, "angle": 8, "color": "#ffffff", "line": "#1d5f8a"},
+    {"balloon": "speech", "text": "¡Un momento…!\n¿Dónde está la pelota?", "box": [14.0, 176.9, 46, 5], "tail": [34.04, 202.09]}
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 2,
+   "merge": [[1, 0, 2, 2]],
+   "panels": [
+    {"scene": 4, "eye": [-0.2, -10.2, 1.2], "target": [-0.3, -7, 1.18], "fovDeg": 31},
+    {"scene": 5, "eye": [1.4, -10.2, 1.75], "target": [-0.1, -4.2, 1.3], "fovDeg": 27},
+    {"scene": 6, "eye": [-5.3, -15, 1.7], "target": [-5.2, -2, 1.75], "fovDeg": 24}
+   ],
+   "texts": [
+    {"balloon": "shout", "text": "¡Mamá! ¡Papá!\n¡He perdido la pelota!", "box": [16.0, 12.0, 60, 5], "tail": [42.14, 46.19]},
+    {"balloon": "speech", "text": "¡Te ayudamos a buscarla!", "box": [96.14, 13.0, 46, 5], "tail": [112.76, 33.25]},
+    {"balloon": "caption", "text": "Primero, en el árbol…", "box": [13.0, 94.45, 40, 5]},
+    {"balloon": "speech", "text": "Aquí arriba no hay nada.", "box": [102.0, 109.45, 42, 5], "tail": [119.08, 166.36]},
+    {"balloon": "thought", "text": "¿Habrá volado?", "box": [13.0, 151.45, 38, 5], "tail": [26.54, 183.57]}
+   ]
+  },
+  {
+   "rows": 2,
+   "cols": 2,
+   "merge": [[1, 0, 1, 2]],
+   "panels": [
+    {"scene": 7, "eye": [-2.4, -10.6, 1.25], "target": [-3.2, -6.2, 1.0], "fovDeg": 34},
+    {"scene": 8, "eye": [0.9, 12.5, 1.7], "target": [-0.1, 4, 1.15], "fovDeg": 30},
+    {"scene": 9, "eye": [0.1, -13.9, 1.35], "target": [-0.05, -6.5, 1.15], "fovDeg": 20.5}
+   ],
+   "texts": [
+    {"balloon": "speech", "text": "Junto a la cerca, tampoco.", "box": [20.0, 16.0, 46, 5], "tail": [42.74, 44.18]},
+    {"balloon": "speech", "text": "¿Y detrás de la casa?", "box": [117.14, 18.0, 38, 5], "tail": [144.56, 64.1]},
+    {"balloon": "whisper", "text": "Nada…", "box": [90.14, 34.0, 28, 5], "tail": [102.67, 49.01]},
+    {"balloon": "speech", "text": "No está por ninguna parte.", "box": [13.0, 137.18, 44, 5], "tail": [32.09, 165.47]},
+    {"balloon": "speech", "text": "Oye…\n¿y dónde está Coco?", "box": [62.0, 152.18, 42, 5], "tail": [81.55, 185.98]},
+    {"balloon": "thought", "text": "Hmm…", "box": [122.0, 136.18, 30, 5], "tail": [135.53, 161.92]}
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 2,
+   "merge": [[1, 0, 2, 2]],
+   "panels": [
+    {"scene": 10, "eye": [4.2, -12.9, 1.35], "target": [4.6, -5.4, 1.1], "fovDeg": 28},
+    {"scene": 11, "eye": [4.6, -9.2, 0.75], "target": [5.1, -5.2, 0.75], "fovDeg": 27},
+    {"scene": 12, "eye": [4.6, -15.8, 1.6], "target": [4.6, -5.8, 1.35], "fovDeg": 25}
+   ],
+   "texts": [
+    {"balloon": "shout", "text": "¡Mirad en la caseta!", "box": [13.0, 13.0, 44, 5], "tail": [18.82, 43.12]},
+    {"balloon": "thought", "text": "¡Es mía!", "box": [89.14, 13.0, 34, 5], "tail": [114.94, 45.24]},
+    {"balloon": "speech", "text": "¡La tenías tú, Coco!", "box": [34.0, 133.45, 42, 5], "tail": [60.93, 182.1]},
+    {"balloon": "none", "text": "¡JA, JA, JA!", "box": [52.0, 99.45, 64, 5], "size": 40, "angle": 5},
+    {"balloon": "none", "text": "¡GUAU!", "box": [110.0, 211.45, 40, 5], "size": 30, "angle": -6, "color": "#ffffff", "line": "#1d5f8a"},
+    {"balloon": "none", "text": "FIN", "box": [18.0, 219.45, 40, 5], "size": 48, "color": "#e2574c", "line": "#ffffff", "lineWidth": 1.4}
+   ]
+  }
+ ]
+}

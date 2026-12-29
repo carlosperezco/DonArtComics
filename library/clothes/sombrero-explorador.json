@@ -1,0 +1,20 @@
+{
+ "name": "Sombrero de explorador",
+ "group": "Sombreros y cascos",
+ "slot": "cabeza",
+ "layer": 60,
+ "area": "cabeza",
+ "covers": true,
+ "detail": 0.75,
+ "color": "#a08a5c",
+ "pattern": "tela",
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.06, 0.32], "dims": [0.4, 0.47, 0.38], "soft": 0.05},
+  {"bone": "cabeza", "pos": [0, 0.02, 0.265], "dims": [0.64, 0.72, 0.04], "soft": 0.04}
+ ],
+ "cut": [
+  {"bone": "cabeza", "shape": "box", "pos": [0, 0, -0.27], "dims": [1, 1, 0.5], "soft": 0.01, "round": 0.05},
+  {"bone": "cabeza", "pos": [0, 0.04, 0.78], "dims": [0.09, 0.36, 0.13], "soft": 0.08}
+ ],
+ "paint": [{"bone": "cabeza", "pos": [0, 0, 0.33499999999999996], "dims": [1, 2, 0.035], "color": "#4a3626"}]
+}

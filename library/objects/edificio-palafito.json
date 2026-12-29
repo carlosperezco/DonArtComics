@@ -1,0 +1,44 @@
+{
+ "name": "Palafito",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 6.5,
+   "fondo": 5,
+   "pisos": 1,
+   "alto_piso": 2.3,
+   "pilotes": 1.8,
+   "zocalo": 0.12,
+   "tejado": 1,
+   "tejado_alto": 1.8,
+   "alero": 0.6,
+   "vuelo": 0.5,
+   "tejado_grueso": 0.25,
+   "puerta": 0,
+   "cuarterones": 0,
+   "ventanas_frente": 2,
+   "ventanas_lados": 1,
+   "ventana_ancho": 0.8,
+   "ventana_alto": 0.8,
+   "porche": 1,
+   "porche_fondo": 1.3,
+   "porche_alto": 2.3,
+   "columnas": 4,
+   "cruceta": 1
+  },
+  "colors": {
+   "muro": "#b08355",
+   "tejado": "#a68a57",
+   "vigas": "#6e4f31",
+   "marco": "#6e4f31",
+   "zocalo": "#8b6a45",
+   "puerta": "#7b5a38"
+  },
+  "patterns": {
+   "muro": "madera",
+   "tejado": "paja",
+   "zocalo": "madera"
+  }
+ }
+}

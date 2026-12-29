@@ -1,0 +1,7 @@
+{"name": "Taburete alto", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "asiento", "pos": [0, 0, 0.7], "shape": "cylinder", "dims": [0.17, 0.18, 0.05], "color": "#c23f38", "segments": 28, "shine": 0.3},
+  {"id": 2, "name": "pata 1", "pos": [0.1414, 0.1414, 0], "shape": "cylinder", "dims": [0.014, 0.014, 0.71], "color": "#c4c9cf", "euler": [4.243, -4.243, 0], "shine": 0.7},
+  {"id": 3, "name": "pata 2", "pos": [-0.1414, 0.1414, 0], "shape": "cylinder", "dims": [0.014, 0.014, 0.71], "color": "#c4c9cf", "euler": [4.243, 4.243, 0], "shine": 0.7},
+  {"id": 4, "name": "pata 3", "pos": [-0.1414, -0.1414, 0], "shape": "cylinder", "dims": [0.014, 0.014, 0.71], "color": "#c4c9cf", "euler": [-4.243, 4.243, 0], "shine": 0.7},
+  {"id": 5, "name": "pata 4", "pos": [0.1414, -0.1414, 0], "shape": "cylinder", "dims": [0.014, 0.014, 0.71], "color": "#c4c9cf", "euler": [-4.243, -4.243, 0], "shine": 0.7},
+  {"id": 6, "name": "aro", "pos": [0, 0, 0.28], "shape": "torus", "dims": [0.175, 0.01, 0], "color": "#c4c9cf", "shine": 0.7}]}

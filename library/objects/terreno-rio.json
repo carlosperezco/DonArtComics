@@ -1,0 +1,7 @@
+{
+ "name": "Río entre campos", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "cesped", "items": [
+  {"kind": "hasta", "name": "Campo", "material": "pradera", "points": [-40, 20, 4, 16, 40, 18], "curved": true},
+  {"kind": "calle", "name": "Río", "material": "rio", "points": [-60, 4, -24, 8, -6, 3, 14, 7, 60, 2], "width": 8, "walk": 0, "lines": false, "curved": true, "endless": true}
+ ]}}
+}

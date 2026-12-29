@@ -1,0 +1,12 @@
+{"name": "Rugiendo", "rig": "monstruo", "group": "Quieto", "joints": [
+  {"joint": "cuerpo", "swing": [-6.0, 0]}, 
+  {"joint": "cabeza", "swing": [-14.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [-10.0, 0]}, 
+  {"joint": "muslo_der", "swing": [10.0, 0]}, 
+  {"joint": "pierna_der", "swing": [6.0, 0]}, 
+  {"joint": "pie_izq", "swing": [16.0, 0]}, 
+  {"joint": "pie_der", "swing": [-10.0, 0]}, 
+  {"joint": "brazo_izq", "swing": [-24.0, 26]}, 
+  {"joint": "brazo_der", "swing": [-24.0, -26]}, 
+  {"joint": "antebrazo_izq", "swing": [-74.0, 0]}, 
+  {"joint": "antebrazo_der", "swing": [-74.0, 0]}]}

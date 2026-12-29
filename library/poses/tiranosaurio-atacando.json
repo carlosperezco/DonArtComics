@@ -1,0 +1,15 @@
+{"name": "Atacando", "rig": "tiranosaurio", "group": "Moverse", "joints": [
+  {"joint": "cuerpo", "swing": [12.0, 0]}, 
+  {"joint": "cuello", "swing": [52.0, 0]}, 
+  {"joint": "cabeza", "swing": [-34.0, 0]}, 
+  {"joint": "cola", "swing": [4.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [-24.0, 0]}, 
+  {"joint": "muslo_der", "swing": [2.0, 0]}, 
+  {"joint": "pierna_izq", "swing": [-5.84, 0]}, 
+  {"joint": "pierna_der", "swing": [-0.27, 0]}, 
+  {"joint": "pata_izq", "swing": [0.77, 0]}, 
+  {"joint": "pata_der", "swing": [10.11, 0]}, 
+  {"joint": "dedos_izq", "swing": [17.07, 0]}, 
+  {"joint": "dedos_der", "swing": [-23.84, 0]}, 
+  {"joint": "brazo_izq", "swing": [34.0, 0]}, 
+  {"joint": "brazo_der", "swing": [34.0, 0]}]}

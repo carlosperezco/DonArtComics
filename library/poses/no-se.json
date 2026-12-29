@@ -1,0 +1,10 @@
+{
+ "name": "Encogerse de hombros", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "brazo_izq", "swing": [-12, 30], "twist": -72},
+  {"joint": "antebrazo_izq", "swing": [-92, 0]},
+  {"joint": "brazo_der", "swing": [-12, -30], "twist": 72},
+  {"joint": "antebrazo_der", "swing": [-92, 0]},
+  {"joint": "cabeza", "swing": [0, 12], "twist": 0}
+ ]
+}

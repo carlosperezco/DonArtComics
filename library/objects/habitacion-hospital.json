@@ -1,0 +1,9 @@
+{"name": "Habitación de hospital", "kind": "object", "group": "Interiores / Habitaciones amuebladas", "building": {"kind": "habitacion", "params": {"ancho": 4.4, "fondo": 4.2, "ventanas_fondo": 0, "ventanas_derecha": 1, "ventana_ancho": 1.8, "puertas_izquierda": 1, "puerta_sitio": 1, "puerta_ancho": 1.1, "cortinas": 3, "cuarterones": 0, "friso": 1.0}, "colors": {"pared": "#eef3f1", "pared_fondo": "#eef3f1", "friso": "#a9cfd0", "suelo": "#d9e2e2", "puerta": "#8fb3bf", "cortina": "#ffffff"}, "patterns": {"suelo": "baldosa", "puerta": ""}}, "instances": [
+  {"asset": "objects/cama-hospital", "name": "Cama de hospital", "pos": [-0.2, 1.02, 0]},
+  {"asset": "objects/gotero", "name": "Gotero con ruedas", "pos": [0.55, 1.65, 0]},
+  {"asset": "objects/mesilla", "name": "Mesilla de noche", "pos": [-1.0, 1.86, 0]},
+  {"asset": "objects/jarron-flores", "name": "Jarrón con flores", "pos": [-1.0, 1.86, 0.545]},
+  {"asset": "objects/sillon", "name": "Sillón", "pos": [1.65, -0.9, 0], "euler": [0, 0, -90]},
+  {"asset": "objects/cuadro-paisaje", "name": "Cuadro: paisaje", "pos": [-0.2, -0.02, 0.25], "parent": "pared fondo"},
+  {"asset": "objects/reloj-pared", "name": "Reloj de pared", "pos": [0.8, -0.02, 0], "parent": "pared izquierda"},
+  {"asset": "objects/lampara-techo", "name": "Lámpara de techo", "pos": [0, -0.4, 0.0]}]}

@@ -1,0 +1,11 @@
+{
+ "name": "Silla", "kind": "object", "group": "Calle y patio",
+ "nodes": [
+  {"id": 1, "name": "asiento", "pos": [0, 0, 0.42], "shape": "box", "dims": [0.44, 0.44, 0.05], "color": "#b5793f"},
+  {"id": 2, "parent": 1, "name": "respaldo", "pos": [0, 0.2, 0.05], "shape": "box", "dims": [0.44, 0.05, 0.45], "color": "#b5793f"},
+  {"id": 3, "parent": 1, "name": "pata0", "pos": [0.18, 0.18, -0.42], "shape": "box", "dims": [0.05, 0.05, 0.42], "color": "#94602f"},
+  {"id": 4, "parent": 1, "name": "pata1", "pos": [0.18, -0.18, -0.42], "shape": "box", "dims": [0.05, 0.05, 0.42], "color": "#94602f"},
+  {"id": 5, "parent": 1, "name": "pata2", "pos": [-0.18, 0.18, -0.42], "shape": "box", "dims": [0.05, 0.05, 0.42], "color": "#94602f"},
+  {"id": 6, "parent": 1, "name": "pata3", "pos": [-0.18, -0.18, -0.42], "shape": "box", "dims": [0.05, 0.05, 0.42], "color": "#94602f"}
+ ]
+}

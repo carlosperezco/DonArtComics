@@ -1,0 +1,7 @@
+{"name": "Regalo", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "caja", "pos": [0, 0, 0], "shape": "box", "dims": [0.3, 0.3, 0.24], "color": "#4f9ad8", "pattern": "lunares"},
+  {"id": 2, "name": "tapa", "pos": [0, 0, 0.24], "shape": "box", "dims": [0.325, 0.325, 0.05], "color": "#4f9ad8", "pattern": "lunares"},
+  {"id": 3, "name": "cinta", "pos": [0, 0, -0.001], "shape": "box", "dims": [0.045, 0.33, 0.296], "color": "#e2574c"},
+  {"id": 4, "name": "cinta 2", "pos": [0, 0, -0.001], "shape": "box", "dims": [0.33, 0.045, 0.296], "color": "#e2574c"},
+  {"id": 5, "name": "lazo", "pos": [0.055, 0, 0.335], "shape": "torus", "dims": [0.048, 0.014, 0], "color": "#e2574c", "euler": [90, 25, 0]},
+  {"id": 6, "name": "lazo 2", "pos": [-0.055, 0, 0.335], "shape": "torus", "dims": [0.048, 0.014, 0], "color": "#e2574c", "euler": [90, -25, 0]}]}

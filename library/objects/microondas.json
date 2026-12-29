@@ -1,0 +1,5 @@
+{"name": "Microondas", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0], "shape": "box", "dims": [0.48, 0.34, 0.28], "color": "#26282d", "shine": 0.3},
+  {"id": 2, "name": "puerta", "pos": [-0.05, -0.173, 0.02], "shape": "box", "dims": [0.34, 0.008, 0.24], "color": "#3c434b", "shine": 0.6},
+  {"id": 3, "name": "tirador", "pos": [0.125, -0.185, 0.04], "shape": "box", "dims": [0.014, 0.018, 0.2], "color": "#c4c9cf", "shine": 0.8},
+  {"id": 4, "name": "teclado", "pos": [0.185, -0.173, 0.03], "shape": "box", "dims": [0.09, 0.006, 0.2], "color": "#4b525a"}]}

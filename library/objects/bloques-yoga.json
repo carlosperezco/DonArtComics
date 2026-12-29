@@ -1,0 +1,11 @@
+{
+ "name": "Bloques de yoga",
+ "kind": "object",
+ "group": "Gimnasio",
+ "nodes": [
+  {"id": 1, "name": "bloques"},
+  {"id": 2, "parent": 1, "name": "bloque 1", "pos": [0, 0, 0], "shape": "box", "dims": [0.23, 0.15, 0.078], "color": "#e08a5a", "euler": [0, 0, 0]},
+  {"id": 3, "parent": 1, "name": "bloque 2", "pos": [0.01, 0.01, 0.08], "shape": "box", "dims": [0.23, 0.15, 0.078], "color": "#6fa58a", "euler": [0, 0, 8]},
+  {"id": 4, "parent": 1, "name": "bloque 3", "pos": [0.27, 0.02, 0], "shape": "box", "dims": [0.23, 0.15, 0.078], "color": "#8f78c0", "euler": [0, 0, -14]}
+ ]
+}

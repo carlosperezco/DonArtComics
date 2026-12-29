@@ -1,0 +1,12 @@
+{
+ "name": "Corriendo", "rig": "cuadrupedo", "lift": 0.12,
+ "joints": [
+  {"joint": "cuerpo", "euler": [-6, 0, 0]},
+  {"joint": "pata_del_izq", "swing": [-44, 0]},
+  {"joint": "pata_del_der", "swing": [-30, 0]},
+  {"joint": "pata_tra_izq", "swing": [46, 0]},
+  {"joint": "pata_tra_der", "swing": [32, 0]},
+  {"joint": "cola", "swing": [24, 0]},
+  {"joint": "cuello", "swing": [14, 0]}
+ ]
+}

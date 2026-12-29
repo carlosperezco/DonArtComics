@@ -1,0 +1,12 @@
+{
+ "name": "Paraguas abierto",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "palo", "pos": [0, 0, 0.06], "shape": "cylinder", "dims": [0.007, 0.007, 0.92], "color": "#8a8f98", "shine": 0.7},
+  {"id": 2, "name": "tela", "pos": [0, 0, 0.82], "shape": "cylinder", "dims": [0.5, 0.03, 0.2], "color": "#b8302a", "segments": 8},
+  {"id": 3, "name": "punta", "pos": [0, 0, 1.02], "shape": "cylinder", "dims": [0.006, 0.002, 0.06], "color": "#8a8f98"},
+  {"id": 4, "name": "mango", "pos": [0, 0, -0.01], "shape": "capsule", "dims": [0.014, 0.014, 0.1], "color": "#3a2a20"},
+  {"id": 5, "name": "recto", "pos": [0, 0, 0.055], "euler": [0, 0, 0]}
+ ]
+}

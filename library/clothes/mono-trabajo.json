@@ -1,0 +1,34 @@
+{
+ "name": "Mono de trabajo",
+ "group": "Vestidos y monos",
+ "slot": "piernas",
+ "layer": 24,
+ "color": "#3f5f86",
+ "pattern": "tela",
+ "thick": 0.018,
+ "fold": 0.006,
+ "foldSize": 0.09,
+ "cover": [
+  ["cadera", -3, 2],
+  ["torso", -3, 1.04],
+  ["cuello", -1, 0.35],
+  ["muslo", -1, 2],
+  ["pantorrilla", -1, 0.95],
+  ["brazo", -1, 2],
+  ["antebrazo", -1, 0.95]
+ ],
+ "paint": [
+  {"bone": "torso", "pos": [0, -0.17, 0.18], "dims": [0.006, 0.17, 0.32], "color": "#c9ccd2"},
+  {"bone": "torso", "pos": [0.08, -0.17, 0.27], "dims": [0.036, 0.17, 0.04], "line": true, "both": true},
+  {
+   "bone": "torso",
+   "pos": [0, -0.17, 0],
+   "dims": [0.1, 0.17, 0.1],
+   "path": [0.006, 0.425, 0.034, 0.392, 0.074, 0.43, 0.088, 0.56, 0.006, 0.56],
+   "both": true,
+   "shade": 0.89
+  },
+  {"bone": "cadera", "from": 0.18, "to": 0.26, "shade": 0.89},
+  {"bone": "torso", "from": 0.18, "to": 0.26, "shade": 0.89}
+ ]
+}

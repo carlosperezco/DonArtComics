@@ -1,0 +1,10 @@
+{
+ "name": "Zombi abuela",
+ "kind": "character", "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 156, "edad": 78, "sexo": 1, "imc": 22, "musculo": 0.15, "encorvado": 0.9, "ojeras": 1, "arrugas": 1},
+  "colors": {"piel": "#a0a890", "pelo": "#d5d5d0", "ojos": "#e2dfb0"},
+  "wear": ["clothes/mono", {"use": "clothes/vestido-camisero", "color": "#7a86a8"}, {"use": "clothes/zapatillas", "color": "#c08a9c"}]
+ }
+}

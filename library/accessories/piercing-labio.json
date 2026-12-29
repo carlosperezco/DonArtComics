@@ -1,0 +1,19 @@
+{
+ "name": "Piercing en el labio",
+ "group": "Gafas y joyas",
+ "layer": 70,
+ "color": "#c9d1da",
+ "shine": 0.95,
+ "parts": [
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.0095, 0.0095, 0.0095],
+   "pos": [0, 0, -0.01],
+   "euler": [0, 0, 0],
+   "anchor": "labio",
+   "snap": [0, -1, 0],
+   "jaw": true
+  }
+ ]
+}

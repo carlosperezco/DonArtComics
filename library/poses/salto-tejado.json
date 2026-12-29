@@ -1,0 +1,21 @@
+{
+ "name": "Salto entre tejados",
+ "group": "Vuelo, saltos y magia", "rig": "humano",
+ "lift": 0.35,
+ "joints": [
+  {"joint": "torso", "swing": [18, 0], "twist": 14},
+  {"joint": "cabeza", "swing": [-22, 0]},
+  {"joint": "brazo_der", "swing": [46, -44]},
+  {"joint": "antebrazo_der", "swing": [-50, 0]},
+  {"joint": "brazo_izq", "swing": [-105, 30]},
+  {"joint": "antebrazo_izq", "swing": [-35, 0]},
+  {"joint": "muslo_der", "swing": [-88, -6]},
+  {"joint": "pantorrilla_der", "swing": [46, 0]},
+  {"joint": "muslo_izq", "swing": [44, 8]},
+  {"joint": "pantorrilla_izq", "swing": [38, 0]},
+  {"joint": "pie_izq", "swing": [40, 0]},
+  {"joint": "pie_der", "swing": [-10, 0]},
+  {"joint": "pelo1", "swing": [-62, 0]},
+  {"joint": "pelo2", "swing": [-15, 0]}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Casa", "kind": "object", "group": "Casas y edificios",
+ "nodes": [
+  {"id": 1, "name": "muros", "shape": "box", "dims": [7, 5, 3], "color": "#f2dfb8"},
+  {"id": 2, "parent": 1, "name": "tejado", "pos": [0, 0, 3], "shape": "prism", "dims": [7.8, 6, 2], "color": "#c4553d"},
+  {"id": 3, "parent": 1, "name": "chimenea", "pos": [2, 1, 3.6], "shape": "box", "dims": [0.6, 0.6, 1.6], "color": "#a8644a"},
+  {"id": 4, "parent": 1, "name": "puerta", "pos": [0, -2.5, 0], "shape": "box", "dims": [1, 0.12, 2.1], "color": "#7a4a2c"},
+  {"id": 5, "parent": 4, "name": "pomo", "pos": [0.35, -0.1, 1], "shape": "sphere", "dims": [0.05, 0.05, 0.05], "color": "#e8c24a"},
+  {"id": 6, "parent": 1, "name": "marco_izq", "pos": [-2.2, -2.5, 1], "shape": "box", "dims": [1.5, 0.14, 1.3], "color": "#ffffff"},
+  {"id": 7, "parent": 6, "name": "vidrio_izq", "pos": [0, -0.06, 0.12], "shape": "box", "dims": [1.26, 0.06, 1.06], "color": "#a9d3e6"},
+  {"id": 8, "parent": 6, "name": "parteluz_izq", "pos": [0, -0.08, 0.12], "shape": "box", "dims": [0.07, 0.1, 1.06], "color": "#ffffff"},
+  {"id": 9, "parent": 1, "name": "marco_der", "pos": [2.2, -2.5, 1], "shape": "box", "dims": [1.5, 0.14, 1.3], "color": "#ffffff"},
+  {"id": 10, "parent": 9, "name": "vidrio_der", "pos": [0, -0.06, 0.12], "shape": "box", "dims": [1.26, 0.06, 1.06], "color": "#a9d3e6"},
+  {"id": 11, "parent": 9, "name": "parteluz_der", "pos": [0, -0.08, 0.12], "shape": "box", "dims": [0.07, 0.1, 1.06], "color": "#ffffff"},
+  {"id": 12, "parent": 1, "name": "escalon", "pos": [0, -2.9, 0], "shape": "box", "dims": [1.6, 0.8, 0.12], "color": "#b9b4aa"}
+ ]
+}

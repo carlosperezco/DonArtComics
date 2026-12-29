@@ -1,0 +1,10 @@
+{
+ "name": "Cinturón ancho",
+ "group": "Complementos",
+ "slot": "cinturon",
+ "layer": 48,
+ "color": "#3c2617",
+ "pattern": "cuero",
+ "thick": 0.022,
+ "cover": [["cadera", 0.155, 0.235], ["torso", 0.155, 0.235]]
+}

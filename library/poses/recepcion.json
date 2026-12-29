@@ -1,0 +1,19 @@
+{
+ "name": "Recepción de antebrazos",
+ "group": "Voleibol", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [34, 0]},
+  {"joint": "cabeza", "swing": [-32, 0]},
+  {"joint": "brazo_izq", "swing": [-72, -17], "twist": 10},
+  {"joint": "antebrazo_izq", "swing": [-4, 0], "twist": -20},
+  {"joint": "brazo_der", "swing": [-72, 17], "twist": -10},
+  {"joint": "antebrazo_der", "swing": [-4, 0], "twist": 20},
+  {"joint": "muslo_izq", "swing": [-66, 16], "twist": 10},
+  {"joint": "pantorrilla_izq", "swing": [80, 0]},
+  {"joint": "pie_izq", "swing": [-14, 0]},
+  {"joint": "muslo_der", "swing": [-46, -18], "twist": -10},
+  {"joint": "pantorrilla_der", "swing": [78, 0]},
+  {"joint": "pie_der", "swing": [-16, 0]},
+  {"joint": "pelo1", "swing": [14, 0]}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "name": "Científico", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/vaqueros", "color": "#4a4f5c"},
+  "clothes/mocasines",
+  {"use": "clothes/jersey", "color": "#4a6a5a"},
+  "clothes/bata",
+  "clothes/guantes-latex",
+  "accessories/gafas-redondas"
+ ]
+}

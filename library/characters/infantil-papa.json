@@ -1,0 +1,46 @@
+{
+ "name": "Papá (infantil)",
+ "kind": "character",
+ "group": "Estilo infantil",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "ojos": 1.2,
+   "ojos_forma": 5,
+   "nariz": 0.6,
+   "nariz_ancho": 0.75,
+   "nariz_forma": 3,
+   "labios": 0.7,
+   "boca_ancho": 0.9,
+   "mandibula": 1.05,
+   "menton": 1,
+   "cara": 1.15,
+   "cejas": 0.8,
+   "altura": 158,
+   "edad": 32,
+   "sexo": 0,
+   "imc": 23,
+   "musculo": 0.2,
+   "cm_cabeza": 39,
+   "cm_cuello": 32
+  },
+  "colors": {
+   "piel": "#d9a077",
+   "pelo": "#2f2320",
+   "ojos": "#4a3426"
+  },
+  "wear": [
+   "clothes/pelo-corto",
+   "clothes/barba-completa",
+   {
+    "use": "clothes/polo",
+    "color": "#4f86c6"
+   },
+   {
+    "use": "clothes/vaqueros",
+    "color": "#41557a"
+   },
+   "clothes/zapatillas"
+  ]
+ }
+}

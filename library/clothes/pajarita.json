@@ -1,0 +1,12 @@
+{
+ "name": "Pajarita",
+ "group": "Complementos",
+ "slot": "cuello",
+ "layer": 28,
+ "color": "#1a1a1e",
+ "detail": 0.6,
+ "add": [
+  {"bone": "torso", "pos": [0.032, -0.088, 0.432], "dims": [0.03, 0.012, 0.019], "soft": 0.006, "both": true},
+  {"bone": "torso", "pos": [0, -0.092, 0.432], "dims": [0.01, 0.014, 0.011], "soft": 0.004}
+ ]
+}

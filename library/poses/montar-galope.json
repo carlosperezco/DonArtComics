@@ -1,0 +1,12 @@
+{"name": "Montando al galope", "group": "Sentado, agachado y tumbado", "rig": "humano", "joints": [
+  {"joint": "torso", "swing": [34, 0]}, 
+  {"joint": "cabeza", "swing": [-26, 0]}, 
+  {"joint": "muslo_izq", "swing": [-70, 32]}, 
+  {"joint": "muslo_der", "swing": [-70, -32]}, 
+  {"joint": "pantorrilla_izq", "swing": [92, 0]}, 
+  {"joint": "pantorrilla_der", "swing": [92, 0]}, 
+  {"joint": "brazo_izq", "swing": [-62, 4]}, 
+  {"joint": "brazo_der", "swing": [-62, -4]}, 
+  {"joint": "antebrazo_izq", "swing": [-30, 0]}, 
+  {"joint": "antebrazo_der", "swing": [-30, 0]}
+ ]}

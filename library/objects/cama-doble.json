@@ -1,0 +1,9 @@
+{"name": "Cama doble", "kind": "object", "group": "Interiores / Dormitorio y juguetes", "nodes": [
+  {"id": 1, "name": "somier", "pos": [0, 0, 0.12], "shape": "box", "dims": [1.5, 2.0, 0.16], "color": "#a5733f", "pattern": "madera"},
+  {"id": 2, "name": "cabecero", "pos": [0, 1.025, 0], "shape": "box", "dims": [1.56, 0.05, 1.0], "color": "#a5733f", "pattern": "madera"},
+  {"id": 3, "name": "piecero", "pos": [0, -1.02, 0], "shape": "box", "dims": [1.56, 0.04, 0.45], "color": "#a5733f", "pattern": "madera"},
+  {"id": 4, "name": "colchón", "pos": [0, 0, 0.38], "shape": "sculpt", "dims": [1, 1, 1], "color": "#fbfaf6", "sculpt": {"cell": 0.024, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.735, 0.985, 0.1], "round": 0.35, "soft": 0.02}]}},
+  {"id": 5, "name": "colcha", "pos": [0, -0.22, 0.4], "shape": "sculpt", "dims": [1, 1, 1], "color": "#5b7fa6", "sculpt": {"cell": 0.022, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.775, 0.77, 0.11], "round": 0.3, "soft": 0.02}]}, "pattern": "tela"},
+  {"id": 6, "name": "embozo", "pos": [0, 0.5, 0.505], "shape": "sculpt", "dims": [1, 1, 1], "color": "#fbfaf6", "sculpt": {"cell": 0.012, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.765, 0.1, 0.0175], "round": 0.6, "soft": 0.02}]}},
+  {"id": 7, "name": "almohada 1", "pos": [-0.3525, 0.78, 0.53], "shape": "sculpt", "dims": [1, 1, 1], "color": "#ffffff", "euler": [8, 0, 0], "sculpt": {"cell": 0.018, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.31, 0.18, 0.065], "round": 0.85, "soft": 0.02}]}},
+  {"id": 8, "name": "almohada 2", "pos": [0.3525, 0.78, 0.53], "shape": "sculpt", "dims": [1, 1, 1], "color": "#ffffff", "euler": [8, 0, 0], "sculpt": {"cell": 0.018, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.31, 0.18, 0.065], "round": 0.85, "soft": 0.02}]}}]}

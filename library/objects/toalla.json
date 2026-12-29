@@ -1,0 +1,11 @@
+{
+ "name": "Toalla", "kind": "object", "group": "Playa y deporte",
+ "nodes": [
+  {"id": 1, "name": "tela", "shape": "box", "dims": [0.95, 1.9, 0.015], "color": "#3f8fd6"},
+  {"id": 2, "parent": 1, "name": "raya0", "pos": [0, -0.75, 0.001], "shape": "box", "dims": [0.95, 0.14, 0.016], "color": "#f6efe0", "joinOutline": true},
+  {"id": 3, "parent": 1, "name": "raya1", "pos": [0, -0.37, 0.001], "shape": "box", "dims": [0.95, 0.14, 0.016], "color": "#f6efe0", "joinOutline": true},
+  {"id": 4, "parent": 1, "name": "raya2", "pos": [0, 0.010000000000000009, 0.001], "shape": "box", "dims": [0.95, 0.14, 0.016], "color": "#f6efe0", "joinOutline": true},
+  {"id": 5, "parent": 1, "name": "raya3", "pos": [0, 0.3900000000000001, 0.001], "shape": "box", "dims": [0.95, 0.14, 0.016], "color": "#f6efe0", "joinOutline": true},
+  {"id": 6, "parent": 1, "name": "raya4", "pos": [0, 0.77, 0.001], "shape": "box", "dims": [0.95, 0.14, 0.016], "color": "#f6efe0", "joinOutline": true}
+ ]
+}

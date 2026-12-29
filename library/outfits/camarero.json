@@ -1,0 +1,10 @@
+{
+ "name": "Camarero", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/pantalon-vestir", "color": "#1d1f24"},
+  "clothes/zapatos-vestir",
+  "clothes/camisa-vestir",
+  "clothes/pajarita",
+  {"use": "clothes/chaleco", "color": "#1d1f24"}
+ ]
+}

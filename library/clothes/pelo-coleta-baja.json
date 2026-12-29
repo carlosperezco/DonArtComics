@@ -1,0 +1,20 @@
+{
+ "name": "Coleta baja",
+ "group": "Peinados",
+ "color": "pelo",
+ "flow": "atras", "tie": [0, 0.4, -0.16], "tail": "suelta", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.075, 0.165], "dims": [0.347, 0.417, 0.367], "soft": 0.03},
+  {"bone": "cabeza", "pos": [0, 0.17, -0.06], "dims": [0.317, 0.282, 0.3], "soft": 0.06},
+  {"bone": "cabeza", "pos": [0, 0.4, -0.16], "dims": [0.1, 0.09, 0.08], "soft": 0.04},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, 0.43, -0.18], "to": [0, 0.47, -0.36], "dims": [0.08, 0.0633, 0.01], "soft": 0.04},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, 0.47, -0.36], "to": [0, 0.44, -0.7], "dims": [0.0633, 0.0467, 0.01], "soft": 0.04},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, 0.44, -0.7], "to": [0, 0.42, -0.95], "dims": [0.0467, 0.03, 0.01], "soft": 0.04}
+ ],
+ "cut": [
+  {"bone": "cabeza", "pos": [0, -0.44, -0.13], "dims": [0.275, 0.36, 0.475], "soft": 0.05},
+  {"bone": "cabeza", "shape": "box", "pos": [0, -0.02, -0.36], "dims": [0.6, 0.32, 0.2], "soft": 0.05},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, -0.42, 0.47], "to": [0, 0.1, 0.56], "dims": [0.014, 0.01, 0.01], "soft": 0.012}
+ ]
+}

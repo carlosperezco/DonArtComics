@@ -1,0 +1,17 @@
+{
+ "name": "Pantalón de trabajo con bolsillos",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#7a6f52",
+ "pattern": "tela",
+ "thick": 0.0145,
+ "fold": 0.003,
+ "foldSize": 0.08,
+ "cover": [["cadera", -3, 0.2], ["torso", -3, 0.2], ["muslo", -1, 2], ["pantorrilla", -1, 0.95]],
+ "paint": [
+  {"bone": "cadera", "pos": [0, -0.17, 0.085], "dims": [0.002, 0.17, 0.05], "line": true},
+  {"bone": "muslo", "pos": [0.0, 0.0, 0.27], "dims": [0.05, 0.3, 0.055], "euler": [0, 0, 90], "shade": 0.89},
+  {"bone": "muslo", "pos": [0.0, 0.0, 0.225], "dims": [0.054, 0.3, 0.014], "euler": [0, 0, 90], "shade": 0.8}
+ ]
+}

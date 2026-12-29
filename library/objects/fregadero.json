@@ -1,0 +1,17 @@
+{"name": "Fregadero", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "zócalo", "pos": [0, 0.03, 0], "shape": "box", "dims": [0.6, 0.52, 0.09], "color": "#8a8d90"},
+  {"id": 2, "name": "cuerpo", "pos": [0, 0.01, 0.09], "shape": "box", "dims": [0.6, 0.56, 0.77], "color": "#f2f0ea"},
+  {"id": 3, "name": "encimera", "pos": [0, -0.01, 0.86], "shape": "box", "dims": [0.605, 0.62, 0.035], "color": "#6f665c", "shine": 0.35, "pattern": ""},
+  {"id": 4, "name": "puerta izq", "pos": [0.2975, -0.27, 0.1]},
+  {"id": 5, "name": "puerta izq · hoja", "pos": [-0.1485, -0.01, 0], "shape": "box", "dims": [0.291, 0.02, 0.734], "color": "#dfe5e2", "parent": 4},
+  {"id": 6, "name": "puerta izq · panel", "pos": [-0.1485, -0.023, 0.05], "shape": "box", "dims": [0.197, 0.008, 0.64], "color": "#dfe5e2", "parent": 4, "joinOutline": false},
+  {"id": 7, "name": "puerta izq · tirador", "pos": [-0.262, -0.038, 0.57], "shape": "box", "dims": [0.012, 0.018, 0.12], "color": "#c4c9cf", "parent": 4, "shine": 0.7},
+  {"id": 8, "name": "puerta der", "pos": [-0.2975, -0.27, 0.1]},
+  {"id": 9, "name": "puerta der · hoja", "pos": [0.1485, -0.01, 0], "shape": "box", "dims": [0.291, 0.02, 0.734], "color": "#dfe5e2", "parent": 8},
+  {"id": 10, "name": "puerta der · panel", "pos": [0.1485, -0.023, 0.05], "shape": "box", "dims": [0.197, 0.008, 0.64], "color": "#dfe5e2", "parent": 8, "joinOutline": false},
+  {"id": 11, "name": "puerta der · tirador", "pos": [0.262, -0.038, 0.57], "shape": "box", "dims": [0.012, 0.018, 0.12], "color": "#c4c9cf", "parent": 8, "shine": 0.7},
+  {"id": 12, "name": "fregadero", "pos": [0, -0.02, 0.893], "shape": "box", "dims": [0.46, 0.4, 0.006], "color": "#d5dade", "shine": 0.8},
+  {"id": 13, "name": "seno", "pos": [0, -0.02, 0.8965], "shape": "box", "dims": [0.4, 0.34, 0.003], "color": "#7d858c", "shine": 0.6},
+  {"id": 14, "name": "grifo", "pos": [0, 0.21, 0.895], "shape": "cylinder", "dims": [0.018, 0.015, 0.24], "color": "#c4c9cf", "segments": 28, "shine": 0.9},
+  {"id": 15, "name": "caño", "pos": [0, 0.21, 1.13], "shape": "capsule", "dims": [0.013, 0.012, 0.17], "color": "#c4c9cf", "euler": [97, 0, 0], "shine": 0.9},
+  {"id": 16, "name": "mando", "pos": [0.045, 0.21, 0.94], "shape": "capsule", "dims": [0.01, 0.008, 0.06], "color": "#c4c9cf", "euler": [0, 60, 0], "shine": 0.9}]}

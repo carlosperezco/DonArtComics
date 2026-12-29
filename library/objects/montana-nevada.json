@@ -1,0 +1,15 @@
+{
+ "name": "Montaña nevada",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "montana",
+  "params": {
+   "tipo": 0,
+   "ancho": 320,
+   "fondo": 240,
+   "alto": 130,
+   "nieve": 0.45
+  }
+ }
+}

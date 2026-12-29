@@ -1,0 +1,31 @@
+{
+ "name": "Bolso bandolera",
+ "group": "Complementos",
+ "layer": 54,
+ "color": "#6a3a2a",
+ "pattern": "cuero",
+ "shine": 0.25,
+ "detail": 0.8,
+ "thick": 0.028,
+ "cover": [["torso", 0.05, 1.05], ["cadera", 0.05, 1.05]],
+ "cut": [
+  {"bone": "torso", "shape": "box", "pos": [0.461693, 0, 0.481117], "dims": [0.5, 0.7, 0.9], "soft": 0.003, "euler": [0, -30.6, 0], "round": 0.01},
+  {
+   "bone": "torso",
+   "shape": "box",
+   "pos": [-0.421693, 0, -0.04111699999999999],
+   "dims": [0.5, 0.7, 0.9],
+   "soft": 0.003,
+   "euler": [0, -30.6, 0],
+   "round": 0.01
+  }
+ ],
+ "over": [
+  {"bone": "cadera", "shape": "cone", "pos": [0.15, -0.085, 0.085], "to": [0.215, 0.0, -0.02], "dims": [0.009, 0.009, 0.01], "soft": 0.005},
+  {"bone": "cadera", "shape": "cone", "pos": [0.15, 0.095, 0.085], "to": [0.215, 0.0, -0.02], "dims": [0.009, 0.009, 0.01], "soft": 0.005}
+ ],
+ "parts": [
+  {"bone": "cadera", "shape": "box", "dims": [0.075, 0.24, 0.18], "pos": [0.235, 0, -0.18], "euler": [0, 0, 0]},
+  {"bone": "cadera", "shape": "box", "dims": [0.079, 0.244, 0.07], "pos": [0.235, 0, -0.07], "euler": [0, 0, 0]}
+ ]
+}

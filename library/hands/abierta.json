@@ -1,0 +1,15 @@
+{
+ "name": "Abierta",
+ "joints": [
+  {"joint": "indice1", "euler": [22, 0, 0]},
+  {"joint": "indice2", "euler": [24, 0, 0]},
+  {"joint": "medio1", "euler": [24, 0, 0]},
+  {"joint": "medio2", "euler": [24, 0, 0]},
+  {"joint": "anular1", "euler": [28, 0, 0]},
+  {"joint": "anular2", "euler": [24, 0, 0]},
+  {"joint": "menique1", "euler": [32, 0, 0]},
+  {"joint": "menique2", "euler": [24, 0, 0]},
+  {"joint": "pulgar1", "swing": [8, 8], "twist": 0},
+  {"joint": "pulgar2", "swing": [0, 0]}
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "name": "Estación de policía",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 16,
+   "fondo": 10,
+   "pisos": 2,
+   "alto_piso": 3.3,
+   "tejado": 0,
+   "alero": 0,
+   "pretil": 0.9,
+   "zocalo": 0.6,
+   "puerta": 2,
+   "puerta_ancho": 2,
+   "puerta_alto": 2.4,
+   "ventanas_frente": 4,
+   "ventanas_lados": 3,
+   "ventanas_atras": 4,
+   "ventana_ancho": 1.4,
+   "ventana_alto": 1.5,
+   "cruceta": 1,
+   "rejas": 0,
+   "franja": 1,
+   "porche": 2,
+   "porche_ancho": 0.3,
+   "porche_fondo": 2.2,
+   "columnas": 2,
+   "porche_alto": 3.1,
+   "rotulo_alto": 0.55,
+   "rotulo_altura": 1.045,
+   "rotulo_lado": 0,
+   "emblema": 3,
+   "emblema_ancho": 0.75,
+   "emblema_altura": 0.565,
+   "emblema_lado": 0,
+   "mastil": 1
+  },
+  "colors": {
+   "muro": "#dfe3e6",
+   "detalle": "#27457a",
+   "rotulo": "#f2f4f7",
+   "emblema": "#c9a23a",
+   "tejado": "#7f878c",
+   "columnas": "#eef0f2",
+   "bandera": "#27457a",
+   "zocalo": "#9aa0a4"
+  },
+  "patterns": {
+   "muro": "",
+   "tejado": "",
+   "columnas": "",
+   "zocalo": "piedra"
+  },
+  "sign": "POLICÍA"
+ }
+}

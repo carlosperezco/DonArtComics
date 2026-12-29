@@ -1,0 +1,8 @@
+{"name": "Cuernos largos", "group": "Fantasía", "layer": 66, "color": "#d9c9a6", "parts": [
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.055, 0.04862, 0.10714], "pos": [0.17, 0.0, 0.34], "euler": [-32.28571, 36.42857, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.04862, 0.04202, 0.10714], "pos": [0.22379, 0.05723, 0.41288], "euler": [-36.85714, 29.28571, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.04202, 0.03515, 0.10714], "pos": [0.26572, 0.1215, 0.48765], "euler": [-41.42857, 22.14286, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.03515, 0.02792, 0.10714], "pos": [0.296, 0.19239, 0.56206], "euler": [-46.0, 15.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.02792, 0.02019, 0.10714], "pos": [0.31526, 0.26946, 0.63395], "euler": [-50.57143, 7.85714, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.02019, 0.0116, 0.10714], "pos": [0.32457, 0.35222, 0.70136], "euler": [-55.14286, 0.71429, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.0116, 0.0, 0.10714], "pos": [0.32533, 0.44014, 0.76259], "euler": [-59.71429, -6.42857, 0], "segments": 16, "both": true, "shine": 0.4}]}

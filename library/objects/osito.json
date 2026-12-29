@@ -1,0 +1,8 @@
+{"name": "Oso de peluche", "kind": "object", "group": "Interiores / Dormitorio y juguetes", "nodes": [
+  {"id": 1, "name": "oso", "pos": [0, 0, 0], "shape": "sculpt", "dims": [1, 1, 1], "color": "#b9824e", "sculpt": {"cell": 0.009, "add": [{"pos": [0, 0, 0.13], "dims": [0.095, 0.08, 0.115], "soft": 0.02}, {"pos": [0, -0.01, 0.285], "dims": [0.085, 0.078, 0.078], "soft": 0.02}, {"pos": [0.062, 0.0, 0.352], "dims": [0.03, 0.018, 0.03], "soft": 0.02, "both": true}, {"pos": [0.115, -0.045, 0.165], "dims": [0.034, 0.034, 0.075], "soft": 0.02, "euler": [-35, 28, 0], "both": true}, {"pos": [0.075, -0.11, 0.045], "dims": [0.042, 0.085, 0.042], "soft": 0.02, "euler": [0, 0, 18], "both": true}]}, "pattern": "tela"},
+  {"id": 2, "name": "hocico", "pos": [0, -0.078, 0.268], "shape": "sphere", "dims": [0.036, 0.028, 0.028], "color": "#ecd9b8", "segments": 20},
+  {"id": 3, "name": "nariz", "pos": [0, -0.105, 0.28], "shape": "sphere", "dims": [0.012, 0.008, 0.009], "color": "#2a1c16", "segments": 12},
+  {"id": 4, "name": "ojo", "pos": [0.03, -0.08, 0.308], "shape": "sphere", "dims": [0.008, 0.006, 0.009], "color": "#17120f", "segments": 12, "shine": 0.8},
+  {"id": 5, "name": "planta", "pos": [0.1, -0.19, 0.045], "shape": "sphere", "dims": [0.026, 0.008, 0.026], "color": "#ecd9b8", "segments": 16},
+  {"id": 6, "name": "ojo 2", "pos": [-0.03, -0.08, 0.308], "shape": "sphere", "dims": [0.008, 0.006, 0.009], "color": "#17120f", "segments": 12, "shine": 0.8},
+  {"id": 7, "name": "planta 2", "pos": [-0.1, -0.19, 0.045], "shape": "sphere", "dims": [0.026, 0.008, 0.026], "color": "#ecd9b8", "segments": 16}]}

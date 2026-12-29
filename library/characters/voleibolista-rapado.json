@@ -1,0 +1,10 @@
+{
+ "name": "Jugador rapado",
+ "kind": "character", "group": "Deportistas",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 183, "edad": 29, "sexo": 0, "imc": 24, "musculo": 0.7, "barba": 0.5},
+  "colors": {"piel": "#8a5638", "pelo": "#17110f", "ojos": "#3a2418"},
+  "wear": ["clothes/pelo-rapado", {"use": "clothes/banador", "color": "#f0b429", "color2": "#1f7a6a"}, {"use": "clothes/bandana", "color": "#f4f1e8"}]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "name": "Recibir un golpe", "group": "Lucha", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [34, 0], "twist": -14},
+  {"joint": "cabeza", "swing": [-6, 16], "twist": 26},
+  {"joint": "brazo_izq", "swing": [-48, -8], "twist": 50},
+  {"joint": "antebrazo_izq", "swing": [-92, 0]},
+  {"joint": "brazo_der", "swing": [26, -56]},
+  {"joint": "antebrazo_der", "swing": [-34, 0]},
+  {"joint": "muslo_izq", "swing": [-36, 10]},
+  {"joint": "pantorrilla_izq", "swing": [66, 0]},
+  {"joint": "muslo_der", "swing": [6, -22], "twist": -10},
+  {"joint": "pantorrilla_der", "swing": [42, 0]},
+  {"joint": "pie_izq", "swing": [-20, 0]},
+  {"joint": "pie_der", "swing": [-24, 0]},
+  {"joint": "pelo1", "swing": [20, -30]},
+  {"joint": "indice1_der", "euler": [22, 10, 0]},
+  {"joint": "indice2_der", "euler": [22, 0, 0]},
+  {"joint": "medio1_der", "euler": [24, 3, 0]},
+  {"joint": "medio2_der", "euler": [22, 0, 0]},
+  {"joint": "anular1_der", "euler": [28, -5, 0]},
+  {"joint": "anular2_der", "euler": [22, 0, 0]},
+  {"joint": "menique1_der", "euler": [32, -12, 0]},
+  {"joint": "menique2_der", "euler": [22, 0, 0]},
+  {"joint": "pulgar1_der", "swing": [14, -14]},
+  {"joint": "pulgar2_der", "swing": [0, 0]}
+ ]
+}

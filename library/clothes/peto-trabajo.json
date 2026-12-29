@@ -1,0 +1,43 @@
+{
+ "name": "Peto con tirantes",
+ "group": "Vestidos y monos",
+ "slot": "piernas",
+ "layer": 24,
+ "color": "#46648f",
+ "pattern": "tela",
+ "thick": 0.024,
+ "fold": 0.005,
+ "foldSize": 0.09,
+ "cover": [["cadera", -3, 2], ["torso", -3, 0.8], ["muslo", -1, 2], ["pantorrilla", -1, 0.95]],
+ "cut": [
+  {"bone": "torso", "shape": "box", "pos": [0.225, 0, 0.33], "dims": [0.13, 0.5, 0.2], "soft": 0.01, "both": true, "round": 0.1},
+  {"bone": "torso", "shape": "box", "pos": [0, 0.3, 0.34], "dims": [0.5, 0.27, 0.2], "soft": 0.01, "round": 0.02}
+ ],
+ "over": [
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.07, -0.128, 0.31],
+   "to": [0.075, -0.045, 0.455],
+   "dims": [0.012, 0.012, 0.01],
+   "soft": 0.006,
+   "both": true
+  },
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.075, -0.045, 0.455],
+   "to": [0.06, 0.085, 0.4],
+   "dims": [0.012, 0.012, 0.01],
+   "soft": 0.006,
+   "both": true
+  },
+  {"bone": "torso", "shape": "cone", "pos": [0.06, 0.085, 0.4], "to": [0.045, 0.13, 0.16], "dims": [0.012, 0.012, 0.01], "soft": 0.006, "both": true}
+ ],
+ "paint": [
+  {"bone": "torso", "pos": [0, -0.17, 0.225], "dims": [0.05, 0.17, 0.045], "line": true},
+  {"bone": "torso", "pos": [0.07, -0.17, 0.315], "dims": [0.012, 0.17, 0.012], "shape": "ellipsoid", "color": "#c8a24a", "both": true},
+  {"bone": "cadera", "from": 0.19, "to": 0.25, "shade": 0.89},
+  {"bone": "torso", "from": 0.19, "to": 0.25, "shade": 0.89}
+ ]
+}

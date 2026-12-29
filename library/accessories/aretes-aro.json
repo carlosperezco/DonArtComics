@@ -1,0 +1,8 @@
+{
+ "name": "Aretes de aro",
+ "group": "Gafas y joyas",
+ "layer": 70,
+ "color": "#d8b04a",
+ "shine": 0.95,
+ "parts": [{"bone": "cabeza", "shape": "torus", "dims": [0.052, 0.0065, 0], "pos": [0.012, 0, -0.05], "euler": [0, 90, 0], "anchor": "lobulo", "both": true}]
+}

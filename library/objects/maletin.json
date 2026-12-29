@@ -1,0 +1,12 @@
+{
+ "name": "Maletín",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0], "shape": "box", "dims": [0.105, 0.4, 0.29], "color": "#4a2f20", "pattern": "cuero", "shine": 0.3},
+  {"id": 2, "name": "asa", "pos": [0, 0, 0.3], "euler": [0, 90, 0], "shape": "torus", "dims": [0.045, 0.0095, 0], "color": "#2a1a12"},
+  {"id": 3, "name": "cierre_a", "pos": [0, 0.11, 0.22], "shape": "box", "dims": [0.112, 0.03, 0.03], "color": "#c8a24a", "shine": 0.8},
+  {"id": 4, "name": "cierre_b", "pos": [0, -0.11, 0.22], "shape": "box", "dims": [0.112, 0.03, 0.03], "color": "#c8a24a", "shine": 0.8},
+  {"id": 5, "name": "recto", "pos": [0, 0, 0.345], "euler": [0, 0, 0]}
+ ]
+}

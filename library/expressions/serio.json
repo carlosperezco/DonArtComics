@@ -1,0 +1,5 @@
+{
+ "name": "Serio",
+ "parts": [],
+ "face": {"browTilt": 0.4, "browLift": -0.35, "eyeL": 0.85, "eyeR": 0.85, "mouthCurve": -0.25}
+}

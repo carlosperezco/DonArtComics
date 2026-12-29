@@ -1,0 +1,9 @@
+{
+ "name": "Barril", "kind": "object", "group": "Calle y patio",
+ "nodes": [
+  {"id": 1, "name": "cuerpo", "shape": "cylinder", "dims": [0.3, 0.36, 0.45], "color": "#8a5a34", "pattern": "madera", "patternSize": 0.6},
+  {"id": 2, "parent": 1, "name": "alto", "pos": [0, 0, 0.45], "shape": "cylinder", "dims": [0.36, 0.3, 0.45], "color": "#8a5a34", "joinOutline": true, "pattern": "madera", "patternSize": 0.6},
+  {"id": 3, "parent": 1, "name": "aro1", "pos": [0, 0, 0.16], "shape": "cylinder", "dims": [0.335, 0.345, 0.05], "color": "#6d7480", "shine": 0.7},
+  {"id": 4, "parent": 1, "name": "aro2", "pos": [0, 0, 0.7], "shape": "cylinder", "dims": [0.345, 0.335, 0.05], "color": "#6d7480", "shine": 0.7}
+ ]
+}

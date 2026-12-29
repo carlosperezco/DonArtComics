@@ -1,0 +1,18 @@
+{
+ "name": "Estocada",
+ "group": "Combate con armas", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [24, 0], "twist": 28},
+  {"joint": "cabeza", "swing": [-16, 0], "twist": -22},
+  {"joint": "brazo_der", "swing": [-84, 2]},
+  {"joint": "antebrazo_der", "swing": [-8, 0]},
+  {"joint": "brazo_izq", "swing": [38, 46]},
+  {"joint": "antebrazo_izq", "swing": [-50, 0]},
+  {"joint": "muslo_der", "swing": [-80, -4]},
+  {"joint": "pantorrilla_der", "swing": [82, 0]},
+  {"joint": "pie_der", "swing": [-2, 0]},
+  {"joint": "muslo_izq", "swing": [38, 10], "twist": 20},
+  {"joint": "pantorrilla_izq", "swing": [12, 0]},
+  {"joint": "pie_izq", "swing": [28, 0]}
+ ]
+}

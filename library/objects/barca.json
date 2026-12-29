@@ -1,0 +1,9 @@
+{
+ "name": "Barca", "kind": "object", "group": "Playa y deporte",
+ "nodes": [
+  {"id": 1, "name": "casco", "pos": [0, 0, 0.2], "shape": "sphere", "dims": [1.9, 0.62, 0.42], "color": "#2f6fb0"},
+  {"id": 2, "parent": 1, "name": "borda", "pos": [0, 0, 0.3], "shape": "torus", "dims": [0.6, 0.05, 0], "color": "#f6efe0"},
+  {"id": 3, "parent": 1, "name": "vela", "pos": [0, 0, 0.8], "shape": "prism", "dims": [0.03, 2.6, 3.6], "color": "#f8f4ea"},
+  {"id": 4, "parent": 1, "name": "mastil", "pos": [0, 0, 0.4], "shape": "cylinder", "dims": [0.05, 0.04, 4.0], "color": "#8a6a48"}
+ ]
+}

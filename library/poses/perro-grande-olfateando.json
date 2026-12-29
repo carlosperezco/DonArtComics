@@ -1,0 +1,17 @@
+{"name": "Olfateando", "rig": "perro-grande", "group": "Quieto", "joints": [
+  {"joint": "pecho", "swing": [5.0, 0]}, 
+  {"joint": "cuello", "swing": [92.0, 0]}, 
+  {"joint": "cabeza", "swing": [-34.0, 0]}, 
+  {"joint": "cola", "swing": [40.0, 0]}, 
+  {"joint": "cola2", "swing": [16.0, 0]}, 
+  {"joint": "brazo_izq", "swing": [-5.0, 0]}, 
+  {"joint": "brazo_der", "swing": [-5.0, 0]}, 
+  {"joint": "antebrazo_izq", "swing": [-1.93, 0]}, 
+  {"joint": "antebrazo_der", "swing": [22.54, 0]}, 
+  {"joint": "pata_del_izq", "swing": [-25.72, 0]}, 
+  {"joint": "pata_del_der", "swing": [-47.43, 0]}, 
+  {"joint": "dedos_del_izq", "swing": [27.65, 0]}, 
+  {"joint": "dedos_del_der", "swing": [24.89, 0]}, 
+  {"joint": "pierna_der", "swing": [1.61, 0]}, 
+  {"joint": "pata_tra_der", "swing": [18.77, 0]}, 
+  {"joint": "dedos_tra_der", "swing": [-20.38, 0]}]}

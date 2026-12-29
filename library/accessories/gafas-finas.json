@@ -1,0 +1,21 @@
+{
+ "name": "Gafas metálicas",
+ "group": "Gafas y joyas",
+ "slot": "gafas",
+ "layer": 70,
+ "color": "#d8b04a",
+ "shine": 0.95,
+ "parts": [
+  {"bone": "cabeza", "shape": "torus", "dims": [0.08, 0.0045, 0], "pos": [0, -0.418, -0.005], "euler": [90, 0, 0], "anchor": "ojo", "both": true},
+  {
+   "bone": "cabeza",
+   "shape": "capsule",
+   "dims": [0.0045, 0.0045, 0.44],
+   "pos": [0.0784, -0.408, 0.01],
+   "euler": [-90, 0, -12],
+   "anchor": "ojo",
+   "both": true
+  },
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.0045, 0.0045, 0.12], "pos": [0.06, -0.43, 0.02], "euler": [0, -90, 0]}
+ ]
+}

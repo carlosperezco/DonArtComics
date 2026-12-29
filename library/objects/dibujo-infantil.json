@@ -1,0 +1,7 @@
+{"name": "Dibujo de niño en la pared", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "marco", "pos": [0, 0, 1.15], "shape": "box", "dims": [0.44, 0.035, 0.42], "color": "#f2b632"},
+  {"id": 2, "name": "lienzo", "pos": [0, -0.019, 1.185], "shape": "box", "dims": [0.37, 0.006, 0.35], "color": "#f4efe2"},
+  {"id": 3, "name": "casa", "pos": [0, -0.0245, 1.185], "shape": "slab", "dims": [1, 0.002, 1], "color": "#e2574c", "outline": [[-0.12, 0.05, 0.06, 0.05, 0.06, 0.18, -0.12, 0.18]], "inked": false},
+  {"id": 4, "name": "tejado", "pos": [0, -0.0245, 1.185], "shape": "slab", "dims": [1, 0.002, 1], "color": "#3f78b8", "outline": [[-0.15, 0.18, 0.09, 0.18, -0.03, 0.28]], "inked": false},
+  {"id": 5, "name": "hierba", "pos": [0, -0.0245, 1.185], "shape": "slab", "dims": [1, 0.002, 1], "color": "#6ab04c", "outline": [[-0.185, 0, 0.185, 0, 0.185, 0.05, -0.185, 0.05]], "inked": false},
+  {"id": 6, "name": "sol", "pos": [0.1184, -0.0245, 1.465], "shape": "cylinder", "dims": [0.035, 0.035, 0.002], "color": "#f2b632", "euler": [90, 0, 0], "segments": 28, "inked": false}]}

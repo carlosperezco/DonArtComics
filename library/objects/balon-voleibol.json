@@ -1,0 +1,6 @@
+{
+ "name": "Balón de voleibol", "kind": "object", "group": "Playa y deporte",
+ "nodes": [
+  {"id": 1, "name": "balon", "shape": "ball", "dims": [0.106, 0, 0], "color": "#f2c22e", "pattern": "voleibol", "patternSize": 0.106, "color2": "#2f6fb0", "segments": 48, "shine": 0.25}
+ ]
+}

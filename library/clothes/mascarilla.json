@@ -1,0 +1,19 @@
+{
+ "name": "Mascarilla",
+ "group": "Complementos",
+ "layer": 58,
+ "area": "cabeza",
+ "color": "#a9d3e0",
+ "pattern": "tela",
+ "detail": 0.6,
+ "add": [
+  {"bone": "cabeza", "pos": [0, -0.2, -0.24], "dims": [0.215, 0.245, 0.165], "soft": 0.04},
+  {"bone": "cabeza", "pos": [0, -0.36, -0.17], "dims": [0.1, 0.1, 0.09], "soft": 0.05}
+ ],
+ "cut": [],
+ "paint": [
+  {"bone": "cabeza", "pos": [0, -0.4, -0.19], "dims": [0.2, 0.3, 0.004], "edge": false, "shade": 0.89},
+  {"bone": "cabeza", "pos": [0, -0.4, -0.24], "dims": [0.2, 0.3, 0.004], "edge": false, "shade": 0.89},
+  {"bone": "cabeza", "pos": [0, -0.4, -0.29], "dims": [0.2, 0.3, 0.004], "edge": false, "shade": 0.89}
+ ]
+}

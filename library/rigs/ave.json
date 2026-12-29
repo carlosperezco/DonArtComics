@@ -1,0 +1,18 @@
+{"name": "Ave", "hips": "cuerpo", "pinned": ["dedos_izq", "dedos_der"], "chains": [["dedos_izq", "pata_izq", "muslo_izq"], ["dedos_der", "pata_der", "muslo_der"]], "joints": [
+  {"joint": "cuerpo", "type": "free", "rest": [0.8450108, 0.5347493, 0.0, 0.0]}, 
+  {"joint": "cuello", "type": "ball", "rest": [0.9509395, -0.3093769, 0.0, 0.0], "x": [-45, 45], "y": [-88, 88], "twist": [-60, 60]}, 
+  {"joint": "cabeza", "type": "ball", "rest": [0.8754088, 0.4833833, 0.0, 0.0], "x": [-45, 45], "y": [-60, 60], "twist": [-80, 80]}, 
+  {"joint": "cola", "type": "ball", "rest": [0.0696881, -0.9975688, 0.0, 0.0], "x": [-30, 30], "y": [-50, 50], "twist": [-20, 20]}, 
+  {"joint": "muslo_izq", "type": "ball", "rest": [0.7597654, 0.6470416, 0.0487113, 0.0414842], "x": [-25, 25], "y": [-80, 80], "twist": [-15, 15]}, 
+  {"joint": "muslo_der", "type": "ball", "rest": [0.7597654, 0.6470416, -0.0487113, -0.0414842], "x": [-25, 25], "y": [-80, 80], "twist": [-15, 15]}, 
+  {"joint": "pata_izq", "type": "ball", "rest": [-0.8990246, -0.4322723, 0.0657966, -0.0237971], "x": [-10, 10], "y": [-120, 120], "twist": [-10, 10]}, 
+  {"joint": "pata_der", "type": "ball", "rest": [-0.8990246, -0.4322723, -0.0657966, 0.0237971], "x": [-10, 10], "y": [-120, 120], "twist": [-10, 10]}, 
+  {"joint": "dedos_izq", "type": "ball", "rest": [-0.6745021, 0.7382177, -0.0060912, -0.0066666], "x": [-10, 10], "y": [-90, 90], "twist": [-10, 10]}, 
+  {"joint": "dedos_der", "type": "ball", "rest": [-0.6745021, 0.7382177, 0.0060912, 0.0066666], "x": [-10, 10], "y": [-90, 90], "twist": [-10, 10]}, 
+  {"joint": "ala_izq", "type": "ball", "rest": [0.618804, -0.3915986, 0.5754344, -0.364153], "x": [-80, 80], "y": [-80, 80], "twist": [-60, 60]}, 
+  {"joint": "ala_der", "type": "ball", "rest": [0.618804, -0.3915986, -0.5754344, 0.364153], "x": [-80, 80], "y": [-80, 80], "twist": [-60, 60]}, 
+  {"joint": "ala2_izq", "type": "ball", "rest": [0.7063857, -0.0830786, -0.0319246, -0.7022093], "x": [-70, 70], "y": [-70, 70], "twist": [-50, 50]}, 
+  {"joint": "ala2_der", "type": "ball", "rest": [0.7063857, -0.0830786, 0.0319246, 0.7022093], "x": [-70, 70], "y": [-70, 70], "twist": [-50, 50]}, 
+  {"joint": "mandibula", "type": "ball", "rest": [0.9974717, 0.0710644, 0.0, 0.0], "x": [-12, 12], "y": [-60, 60], "twist": [-8, 8]}, 
+  {"joint": "parpado_izq", "type": "ball", "rest": [0.8382622, 0.0261702, 0.5443738, 0.0169951], "x": [-10, 10], "y": [-100, 100], "twist": [-45, 45]}, 
+  {"joint": "parpado_der", "type": "ball", "rest": [0.8382622, 0.0261702, -0.5443738, -0.0169951], "x": [-10, 10], "y": [-100, 100], "twist": [-45, 45]}], "swaps": {"ala_abierta_izq": false, "punta_abierta_izq": false, "ala_plegada_izq": true, "ala_abierta_der": false, "punta_abierta_der": false, "ala_plegada_der": true}}

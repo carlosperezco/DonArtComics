@@ -1,0 +1,9 @@
+{
+ "name": "Árbol", "kind": "object", "group": "Naturaleza",
+ "nodes": [
+  {"id": 1, "name": "tronco", "shape": "cylinder", "dims": [0.24, 0.16, 2], "color": "#80573a"},
+  {"id": 2, "parent": 1, "name": "copa", "pos": [0, 0, 2.7], "shape": "sphere", "dims": [1.2, 1.2, 1.05], "color": "#5d9c4a"},
+  {"id": 3, "parent": 2, "name": "copa2", "pos": [0.8, -0.2, -0.35], "shape": "sphere", "dims": [0.85, 0.85, 0.75], "color": "#5d9c4a", "joinOutline": true},
+  {"id": 4, "parent": 2, "name": "copa3", "pos": [-0.8, -0.1, -0.3], "shape": "sphere", "dims": [0.8, 0.8, 0.7], "color": "#5d9c4a", "joinOutline": true}
+ ]
+}

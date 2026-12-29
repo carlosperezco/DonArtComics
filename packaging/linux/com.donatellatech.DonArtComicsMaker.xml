@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-donart-comic">
+    <comment>DonArt comic</comment>
+    <comment xml:lang="es">Cómic de DonArt</comment>
+    <comment xml:lang="it">Fumetto di DonArt</comment>
+    <glob pattern="*.comic"/>
+  </mime-type>
+</mime-info>

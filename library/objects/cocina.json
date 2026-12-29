@@ -1,0 +1,44 @@
+{
+ "name": "Cocina con horno",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "mueble", "pos": [0, 0, 0], "shape": "box", "dims": [0.6, 0.6, 0.86], "color": "#e8e8e6", "shine": 0.3},
+  {"id": 2, "name": "placa", "pos": [0, 0, 0.86], "shape": "box", "dims": [0.58, 0.58, 0.012], "color": "#1d1f24", "shine": 0.6},
+  {"id": 3, "name": "horno", "pos": [0, -0.303, 0.16], "shape": "box", "dims": [0.5, 0.012, 0.42], "color": "#2a2d33", "shine": 0.6},
+  {
+   "id": 4,
+   "name": "tirador",
+   "pos": [0.21, -0.335, 0.62],
+   "euler": [0, -90, 0],
+   "shape": "capsule",
+   "dims": [0.01, 0.01, 0.42],
+   "color": "#9aa1ab",
+   "shine": 0.8
+  },
+  {
+   "id": 5,
+   "name": "mando0",
+   "pos": [-0.21, -0.3, 0.76],
+   "euler": [90, 0, 0],
+   "shape": "cylinder",
+   "dims": [0.018, 0.018, 0.022],
+   "color": "#2a2d33"
+  },
+  {
+   "id": 6,
+   "name": "mando1",
+   "pos": [-0.07, -0.3, 0.76],
+   "euler": [90, 0, 0],
+   "shape": "cylinder",
+   "dims": [0.018, 0.018, 0.022],
+   "color": "#2a2d33"
+  },
+  {"id": 7, "name": "mando2", "pos": [0.07, -0.3, 0.76], "euler": [90, 0, 0], "shape": "cylinder", "dims": [0.018, 0.018, 0.022], "color": "#2a2d33"},
+  {"id": 8, "name": "mando3", "pos": [0.21, -0.3, 0.76], "euler": [90, 0, 0], "shape": "cylinder", "dims": [0.018, 0.018, 0.022], "color": "#2a2d33"},
+  {"id": 9, "name": "fuego0", "pos": [0.14, 0.14, 0.873], "shape": "torus", "dims": [0.075, 0.004, 0], "color": "#8a3a2a"},
+  {"id": 10, "name": "fuego1", "pos": [0.14, -0.14, 0.873], "shape": "torus", "dims": [0.075, 0.004, 0], "color": "#8a3a2a"},
+  {"id": 11, "name": "fuego2", "pos": [-0.14, 0.14, 0.873], "shape": "torus", "dims": [0.075, 0.004, 0], "color": "#8a3a2a"},
+  {"id": 12, "name": "fuego3", "pos": [-0.14, -0.14, 0.873], "shape": "torus", "dims": [0.075, 0.004, 0], "color": "#8a3a2a"}
+ ]
+}

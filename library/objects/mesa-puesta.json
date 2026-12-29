@@ -1,0 +1,6 @@
+{"name": "Vajilla para una persona", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "plato", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.09, 0.13, 0.014], "color": "#fbfaf6", "segments": 36, "shine": 0.5},
+  {"id": 2, "name": "hondo", "pos": [0, 0, 0.014], "shape": "cylinder", "dims": [0.055, 0.09, 0.012], "color": "#eef2f4", "segments": 36, "shine": 0.5},
+  {"id": 3, "name": "tenedor", "pos": [-0.17, 0, 0], "shape": "box", "dims": [0.018, 0.18, 0.005], "color": "#c4c9cf", "shine": 0.8},
+  {"id": 4, "name": "cuchillo", "pos": [0.16, 0, 0], "shape": "box", "dims": [0.018, 0.2, 0.005], "color": "#c4c9cf", "shine": 0.8},
+  {"id": 5, "name": "vaso", "pos": [0.15, 0.17, 0], "shape": "cylinder", "dims": [0.028, 0.036, 0.11], "color": "#a9cfe0", "segments": 28, "shine": 0.7}]}

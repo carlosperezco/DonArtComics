@@ -1,0 +1,17 @@
+{
+ "name": "Agachado", "group": "Sentado, agachado y tumbado", "rig": "humano",
+ "joints": [
+  {"joint": "muslo_izq", "swing": [-112, 12]},
+  {"joint": "pantorrilla_izq", "swing": [138, 0]},
+  {"joint": "muslo_der", "swing": [-112, -12]},
+  {"joint": "pantorrilla_der", "swing": [138, 0]},
+  {"joint": "pie_izq", "euler": [-26, 0, 0]},
+  {"joint": "pie_der", "euler": [-26, 0, 0]},
+  {"joint": "torso", "swing": [32, 0]},
+  {"joint": "cabeza", "swing": [-18, 0]},
+  {"joint": "brazo_izq", "swing": [-62, 6]},
+  {"joint": "antebrazo_izq", "swing": [-48, 0]},
+  {"joint": "brazo_der", "swing": [-62, -6]},
+  {"joint": "antebrazo_der", "swing": [-48, 0]}
+ ]
+}

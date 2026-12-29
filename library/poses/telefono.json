@@ -1,0 +1,24 @@
+{
+ "name": "Hablar por teléfono", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "cabeza", "swing": [6, -8], "twist": -8},
+  {"joint": "brazo_der", "swing": [-93, 4], "twist": -13},
+  {"joint": "antebrazo_der", "swing": [-139, 0]},
+  {"joint": "brazo_izq", "swing": [-24, 2], "twist": 60},
+  {"joint": "antebrazo_izq", "swing": [-84, 0]},
+  {"joint": "muslo_izq", "swing": [-14, 10], "twist": 10},
+  {"joint": "pantorrilla_izq", "swing": [14, 0]},
+  {"joint": "muslo_der", "swing": [4, -4]},
+  {"joint": "pantorrilla_der", "swing": [2, 0]},
+  {"joint": "indice1_der", "euler": [-42, 0, 0]},
+  {"joint": "indice2_der", "euler": [-62, 0, 0]},
+  {"joint": "medio1_der", "euler": [-42, 0, 0]},
+  {"joint": "medio2_der", "euler": [-62, 0, 0]},
+  {"joint": "anular1_der", "euler": [-42, 0, 0]},
+  {"joint": "anular2_der", "euler": [-62, 0, 0]},
+  {"joint": "menique1_der", "euler": [-42, 0, 0]},
+  {"joint": "menique2_der", "euler": [-62, 0, 0]},
+  {"joint": "pulgar1_der", "swing": [-22, 34]},
+  {"joint": "pulgar2_der", "swing": [-15, 30]}
+ ]
+}

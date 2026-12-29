@@ -1,0 +1,15 @@
+{
+ "name": "Cuadrúpedo", "hips": "cuerpo", "pinned": [], "chains": [],
+ "joints": [
+  {"joint": "cuerpo", "type": "free", "rest": [90, 0, 0]},
+  {"joint": "cuello", "type": "ball", "rest": [-50, 0, 0], "x": [-45, 45], "y": [-65, 60], "twist": [-40, 40]},
+  {"joint": "cabeza", "type": "ball", "rest": [-40, 0, 0], "x": [-40, 40], "y": [-50, 50], "twist": [-50, 50]},
+  {"joint": "cola", "type": "ball", "rest": [-130, 0, 0], "x": [-70, 70], "y": [-80, 60], "twist": [-10, 10]},
+  {"joint": "oreja_izq", "type": "ball", "rest": [180, -14, 0], "x": [-80, 80], "y": [-80, 80], "twist": [-20, 20]},
+  {"joint": "pata_del_izq", "type": "ball", "rest": [90, 0, 0], "x": [-20, 20], "y": [-60, 75], "twist": [-10, 10]},
+  {"joint": "pata_tra_izq", "type": "ball", "rest": [90, 0, 0], "x": [-25, 25], "y": [-75, 85], "twist": [-10, 10]},
+  {"joint": "oreja_der", "type": "ball", "rest": [180, 14, 0], "x": [-80, 80], "y": [-80, 80], "twist": [-20, 20]},
+  {"joint": "pata_del_der", "type": "ball", "rest": [90, 0, 0], "x": [-20, 20], "y": [-60, 75], "twist": [-10, 10]},
+  {"joint": "pata_tra_der", "type": "ball", "rest": [90, 0, 0], "x": [-25, 25], "y": [-75, 85], "twist": [-10, 10]}
+ ]
+}

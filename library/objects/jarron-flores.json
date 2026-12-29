@@ -1,0 +1,17 @@
+{"name": "Jarrón con flores", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "jarrón", "pos": [0, 0, 0], "shape": "sculpt", "dims": [1, 1, 1], "color": "#3f6ea8", "sculpt": {"cell": 0.007, "add": [{"pos": [0, 0, 0.09], "dims": [0.065, 0.065, 0.085], "soft": 0.01}, {"shape": "cone", "pos": [0, 0, 0.13], "to": [0, 0, 0.21], "dims": [0.035, 0.045, 0.01], "soft": 0.03}, {"shape": "cone", "pos": [0, 0, 0.0], "to": [0, 0, 0.03], "dims": [0.042, 0.04, 0.01], "soft": 0.02}]}, "shine": 0.6},
+  {"id": 2, "name": "tallo 1", "pos": [0, 0, 0.18], "shape": "cylinder", "dims": [0.004, 0.003, 0.24], "color": "#4f8f4a", "euler": [0, 18, 0], "segments": 8},
+  {"id": 3, "name": "flor 1", "pos": [0.0742, 0.0, 0.4083], "shape": "sphere", "dims": [0.045, 0.045, 0.03], "color": "#e2574c", "segments": 18},
+  {"id": 4, "name": "centro 1", "pos": [0.0742, 0.0, 0.4303], "shape": "sphere", "dims": [0.016, 0.016, 0.014], "color": "#f7d774", "segments": 12, "inked": false},
+  {"id": 5, "name": "tallo 2", "pos": [0, 0, 0.18], "shape": "cylinder", "dims": [0.004, 0.003, 0.26], "color": "#4f8f4a", "euler": [0, 18, 72], "segments": 8},
+  {"id": 6, "name": "flor 2", "pos": [0.0248, 0.0764, 0.4273], "shape": "sphere", "dims": [0.045, 0.045, 0.03], "color": "#f2b632", "segments": 18},
+  {"id": 7, "name": "centro 2", "pos": [0.0248, 0.0764, 0.4493], "shape": "sphere", "dims": [0.016, 0.016, 0.014], "color": "#f7d774", "segments": 12, "inked": false},
+  {"id": 8, "name": "tallo 3", "pos": [0, 0, 0.18], "shape": "cylinder", "dims": [0.004, 0.003, 0.24], "color": "#4f8f4a", "euler": [0, 18, 144], "segments": 8},
+  {"id": 9, "name": "flor 3", "pos": [-0.06, 0.0436, 0.4083], "shape": "sphere", "dims": [0.045, 0.045, 0.03], "color": "#f3a6c0", "segments": 18},
+  {"id": 10, "name": "centro 3", "pos": [-0.06, 0.0436, 0.4303], "shape": "sphere", "dims": [0.016, 0.016, 0.014], "color": "#f7d774", "segments": 12, "inked": false},
+  {"id": 11, "name": "tallo 4", "pos": [0, 0, 0.18], "shape": "cylinder", "dims": [0.004, 0.003, 0.26], "color": "#4f8f4a", "euler": [0, 18, 216], "segments": 8},
+  {"id": 12, "name": "flor 4", "pos": [-0.065, -0.0472, 0.4273], "shape": "sphere", "dims": [0.045, 0.045, 0.03], "color": "#ffffff", "segments": 18},
+  {"id": 13, "name": "centro 4", "pos": [-0.065, -0.0472, 0.4493], "shape": "sphere", "dims": [0.016, 0.016, 0.014], "color": "#f7d774", "segments": 12, "inked": false},
+  {"id": 14, "name": "tallo 5", "pos": [0, 0, 0.18], "shape": "cylinder", "dims": [0.004, 0.003, 0.24], "color": "#4f8f4a", "euler": [0, 18, 288], "segments": 8},
+  {"id": 15, "name": "flor 5", "pos": [0.0229, -0.0705, 0.4083], "shape": "sphere", "dims": [0.045, 0.045, 0.03], "color": "#a06cd5", "segments": 18},
+  {"id": 16, "name": "centro 5", "pos": [0.0229, -0.0705, 0.4303], "shape": "sphere", "dims": [0.016, 0.016, 0.014], "color": "#f7d774", "segments": 12, "inked": false}]}

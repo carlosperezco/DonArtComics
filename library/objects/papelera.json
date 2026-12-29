@@ -1,0 +1,6 @@
+{"name": "Papelera", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "papelera"}, 
+  {"id": 2, "parent": 1, "name": "cubo", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.22, 0.27, 0.78], "segments": 20, "color": "#3f6b52"}, 
+  {"id": 3, "parent": 1, "name": "aro", "pos": [0, 0, 0.78], "shape": "cylinder", "dims": [0.29, 0.29, 0.05], "segments": 20, "color": "#3b4247"}, 
+  {"id": 4, "parent": 1, "name": "hueco", "pos": [0, 0, 0.832], "shape": "cylinder", "dims": [0.23, 0.23, 0.004], "segments": 20, "color": "#121314"}
+ ]}

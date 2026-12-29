@@ -1,0 +1,8 @@
+{
+ "name": "Atento", "rig": "cuadrupedo",
+ "joints": [
+  {"joint": "cola", "swing": [48, 0]},
+  {"joint": "cuello", "swing": [-16, 0]},
+  {"joint": "cabeza", "swing": [10, 0], "twist": 24}
+ ]
+}

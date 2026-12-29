@@ -1,0 +1,44 @@
+{
+ "name": "Edificio de pisos",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 16,
+   "fondo": 12,
+   "pisos": 6,
+   "alto_piso": 3,
+   "tejado": 0,
+   "alero": 0,
+   "pretil": 0.9,
+   "zocalo": 0.3,
+   "puerta": 2,
+   "puerta_ancho": 2,
+   "puerta_alto": 2.4,
+   "ventanas_frente": 4,
+   "ventanas_lados": 3,
+   "ventanas_atras": 4,
+   "ventana_ancho": 1.5,
+   "ventana_alto": 1.5,
+   "ventana_altura": 0.85,
+   "cruceta": 1,
+   "balcon": 1,
+   "planta_baja": 1,
+   "franja": 1,
+   "chimeneas": 2
+  },
+  "colors": {
+   "muro": "#b9674a",
+   "planta_baja": "#cfc6b4",
+   "detalle": "#e6ddca",
+   "baranda": "#3b3f44",
+   "zocalo": "#8c8a86",
+   "tejado": "#7d7b78"
+  },
+  "patterns": {
+   "muro": "ladrillo",
+   "tejado": "",
+   "planta_baja": "piedra"
+  }
+ }
+}

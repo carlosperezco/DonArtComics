@@ -1,0 +1,4 @@
+{
+ "name": "Persona mayor",
+ "params": {"altura": 168, "edad": 70, "imc": 25, "musculo": 0.15, "cintura": 1.08, "encorvado": 0.3}
+}

@@ -1,0 +1,42 @@
+{
+ "name": "Templo clásico",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 9,
+   "fondo": 17,
+   "pisos": 1,
+   "alto_piso": 7.2,
+   "tejado": 1,
+   "tejado_alto": 1.9,
+   "alero": 0.35,
+   "vuelo": 2.75,
+   "hastial": 1,
+   "tejado_grueso": 0.2,
+   "zocalo": 1.1,
+   "puerta": 1,
+   "puerta_ancho": 2.4,
+   "puerta_alto": 4.6,
+   "ventanas_frente": 0,
+   "ventanas_lados": 0,
+   "ventanas_atras": 0,
+   "porche": 3,
+   "porche_fondo": 2.6,
+   "columnas": 6
+  },
+  "colors": {
+   "muro": "#e6dcc4",
+   "columnas": "#efe7d3",
+   "tejado": "#b98a63",
+   "zocalo": "#d8cdb4",
+   "puerta": "#6f4b2e",
+   "marco": "#d8cdb4"
+  },
+  "patterns": {
+   "muro": "piedra",
+   "zocalo": "",
+   "columnas": "yeso"
+  }
+ }
+}

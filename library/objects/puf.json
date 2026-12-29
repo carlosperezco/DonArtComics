@@ -1,0 +1,2 @@
+{"name": "Puf", "kind": "object", "group": "Interiores / Sala", "nodes": [
+  {"id": 1, "name": "puf", "pos": [0, 0, 0.2], "shape": "sculpt", "dims": [1, 1, 1], "color": "#c9704a", "sculpt": {"cell": 0.02, "add": [{"pos": [0, 0, 0], "dims": [0.32, 0.32, 0.2], "soft": 0.05}, {"shape": "box", "pos": [0, 0, -0.08], "dims": [0.22, 0.22, 0.11], "round": 0.5, "soft": 0.1}]}, "pattern": "tela"}]}

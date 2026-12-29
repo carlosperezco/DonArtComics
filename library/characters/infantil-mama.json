@@ -1,0 +1,49 @@
+{
+ "name": "Mamá (infantil)",
+ "kind": "character",
+ "group": "Estilo infantil",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "ojos": 1.3,
+   "ojos_forma": 5,
+   "nariz": 0.6,
+   "nariz_ancho": 0.75,
+   "nariz_forma": 3,
+   "labios": 0.7,
+   "boca_ancho": 0.9,
+   "mandibula": 0.9,
+   "menton": 1,
+   "cara": 1.15,
+   "cejas": 0.8,
+   "altura": 150,
+   "edad": 28,
+   "sexo": 1,
+   "imc": 21,
+   "musculo": 0.1,
+   "cm_cabeza": 38,
+   "cm_cuello": 26,
+   "pestanas": 1.6
+  },
+  "colors": {
+   "piel": "#f0c09a",
+   "pelo": "#a8452c",
+   "ojos": "#4c8a5a"
+  },
+  "wear": [
+   "clothes/pelo-bob",
+   {
+    "use": "clothes/blusa",
+    "color": "#f4f1ee"
+   },
+   {
+    "use": "clothes/falda",
+    "color": "#5a9a8b"
+   },
+   {
+    "use": "clothes/zapatos",
+    "color": "#6b3f2a"
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Patada frontal",
+ "group": "Lucha", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [-16, 0], "twist": -18},
+  {"joint": "cabeza", "swing": [10, 0], "twist": 12},
+  {"joint": "brazo_der", "swing": [26, -40]},
+  {"joint": "antebrazo_der", "swing": [-60, 0]},
+  {"joint": "brazo_izq", "swing": [-40, 40]},
+  {"joint": "antebrazo_izq", "swing": [-80, 0]},
+  {"joint": "muslo_der", "swing": [-98, -4]},
+  {"joint": "pantorrilla_der", "swing": [12, 0]},
+  {"joint": "pie_der", "swing": [-24, 0]},
+  {"joint": "muslo_izq", "swing": [-10, 4]},
+  {"joint": "pantorrilla_izq", "swing": [18, 0]},
+  {"joint": "pie_izq", "swing": [-8, 0]}
+ ]
+}

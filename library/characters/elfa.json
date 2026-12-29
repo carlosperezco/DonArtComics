@@ -1,0 +1,45 @@
+{
+ "name": "Elfa",
+ "kind": "character",
+ "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 176,
+   "edad": 24,
+   "sexo": 1,
+   "imc": 19.5,
+   "musculo": 0.3,
+   "ojos": 1.12,
+   "ojos_forma": 1,
+   "menton": 0.8,
+   "mandibula": 0.85
+  },
+  "colors": {
+   "piel": "#f0c5a5",
+   "pelo": "#d9b765",
+   "ojos": "#4c8a5a"
+  },
+  "wear": [
+   "clothes/pelo-atras",
+   "clothes/coleta",
+   "accessories/orejas-elfo",
+   {
+    "use": "clothes/vestido-largo",
+    "color": "#4f7a55"
+   },
+   {
+    "use": "clothes/cinturon-fino",
+    "color": "#c9a24a"
+   },
+   {
+    "use": "clothes/botas-altas",
+    "color": "#5b4330"
+   },
+   {
+    "use": "accessories/gargantilla",
+    "color": "#d8b04a"
+   }
+  ]
+ }
+}

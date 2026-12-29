@@ -1,0 +1,14 @@
+{
+ "name": "De rodillas", "group": "Sentado, agachado y tumbado", "rig": "humano",
+ "joints": [
+  {"joint": "muslo_izq", "swing": [-88, 4]},
+  {"joint": "pantorrilla_izq", "swing": [88, 0]},
+  {"joint": "muslo_der", "swing": [4, -4]},
+  {"joint": "pantorrilla_der", "swing": [86, 0]},
+  {"joint": "pie_der", "euler": [40, 0, 0]},
+  {"joint": "brazo_izq", "swing": [-42, 2]},
+  {"joint": "antebrazo_izq", "swing": [-40, 0]},
+  {"joint": "brazo_der", "swing": [-8, -6]},
+  {"joint": "antebrazo_der", "swing": [-20, 0]}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "Saltando", "group": "Moverse", "rig": "humano", "lift": 0.22,
+ "joints": [
+  {"joint": "muslo_izq", "swing": [-48, 12]},
+  {"joint": "pantorrilla_izq", "swing": [86, 0]},
+  {"joint": "muslo_der", "swing": [-22, -12]},
+  {"joint": "pantorrilla_der", "swing": [74, 0]},
+  {"joint": "brazo_izq", "swing": [0, 142], "twist": -90},
+  {"joint": "antebrazo_izq", "swing": [-18, 0]},
+  {"joint": "brazo_der", "swing": [0, -142], "twist": 90},
+  {"joint": "antebrazo_der", "swing": [-18, 0]}
+ ]
+}

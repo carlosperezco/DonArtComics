@@ -1,0 +1,7 @@
+{
+ "name": "Pradera con camino", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "cesped", "items": [
+  {"kind": "calle", "name": "Camino", "material": "tierra", "points": [-60, -14, -20, -7, 0, -5, 18, 2, 60, 6], "width": 2.2, "walk": 0, "lines": false, "curved": true, "endless": true},
+  {"kind": "zona", "name": "Flores secas", "material": "pradera", "points": [-22, 8, -8, 6, -4, 14, -14, 20, -26, 17], "curved": true}
+ ]}}
+}

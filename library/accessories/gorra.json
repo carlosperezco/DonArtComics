@@ -1,0 +1,16 @@
+{
+ "name": "Gorra",
+ "group": "Sombreros y cascos",
+ "slot": "cabeza",
+ "layer": 60,
+ "area": "cabeza",
+ "covers": true,
+ "color": "#c9403a",
+ "pattern": "tela",
+ "detail": 0.9,
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.062, 0.185], "dims": [0.385, 0.455, 0.405], "soft": 0.02},
+  {"bone": "cabeza", "shape": "box", "pos": [0, -0.5, 0.235], "dims": [0.23, 0.24, 0.018], "euler": [10, 0, 0], "round": 0.9, "soft": 0.05}
+ ],
+ "cut": [{"bone": "cabeza", "shape": "box", "pos": [0, 0.1, -0.3], "dims": [1, 0.7, 0.5], "round": 0.05, "soft": 0.01}]
+}

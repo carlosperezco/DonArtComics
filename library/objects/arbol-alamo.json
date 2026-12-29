@@ -1,0 +1,15 @@
+{
+ "name": "Álamo",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 5,
+   "alto": 13,
+   "copa": 3.6,
+   "tronco": 0.35,
+   "copa_base": 0.18
+  }
+ }
+}

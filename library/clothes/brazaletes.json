@@ -1,0 +1,9 @@
+{
+ "name": "Brazaletes de cuero",
+ "group": "Armadura y guerreros",
+ "layer": 36,
+ "color": "#50331f",
+ "pattern": "cuero",
+ "thick": 0.008,
+ "cover": [["antebrazo", 0.42, 0.93]]
+}

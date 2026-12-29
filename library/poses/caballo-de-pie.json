@@ -1,0 +1,7 @@
+{"name": "De pie", "rig": "caballo", "group": "Quieto", "joints": [
+  {"joint": "antebrazo_izq", "swing": [6.98, 0]}, 
+  {"joint": "antebrazo_der", "swing": [6.98, 0]}, 
+  {"joint": "cana_del_izq", "swing": [-15.89, 0]}, 
+  {"joint": "cana_del_der", "swing": [-15.89, 0]}, 
+  {"joint": "casco_del_izq", "swing": [8.91, 0]}, 
+  {"joint": "casco_del_der", "swing": [8.91, 0]}]}

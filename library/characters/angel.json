@@ -1,0 +1,38 @@
+{
+ "name": "Ángel",
+ "kind": "character",
+ "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 178,
+   "edad": 25,
+   "sexo": 1,
+   "imc": 20.5,
+   "musculo": 0.25,
+   "ojos": 1.08
+  },
+  "colors": {
+   "piel": "#e9b896",
+   "pelo": "#8a5a34",
+   "ojos": "#4f78a8"
+  },
+  "wear": [
+   "clothes/pelo-ondulado",
+   "accessories/alas-angel",
+   "accessories/aureola",
+   {
+    "use": "clothes/vestido-largo",
+    "color": "#f7f5ef"
+   },
+   {
+    "use": "clothes/cinturon-fino",
+    "color": "#d8b04a"
+   },
+   {
+    "use": "clothes/sandalias",
+    "color": "#c9a24a"
+   }
+  ]
+ }
+}

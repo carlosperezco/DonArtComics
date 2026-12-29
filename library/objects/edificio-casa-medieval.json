@@ -1,0 +1,41 @@
+{
+ "name": "Casa medieval",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 7,
+   "fondo": 6.5,
+   "pisos": 2,
+   "alto_piso": 2.7,
+   "retranqueo": -0.35,
+   "tejado": 1,
+   "tejado_alto": 3.6,
+   "alero": 0.4,
+   "vuelo": 0.45,
+   "hastial": 1,
+   "zocalo": 0.2,
+   "ventanas_frente": 2,
+   "ventanas_lados": 2,
+   "ventana_ancho": 0.8,
+   "ventana_alto": 1,
+   "cruceta": 2,
+   "planta_baja": 1,
+   "entramado": 1,
+   "puerta_arco": 1,
+   "cuarterones": 0,
+   "chimeneas": 1
+  },
+  "colors": {
+   "muro": "#eadfc4",
+   "planta_baja": "#a39a89",
+   "vigas": "#4e3524",
+   "tejado": "#8f4636",
+   "marco": "#4e3524"
+  },
+  "patterns": {
+   "muro": "yeso",
+   "planta_baja": "piedra"
+  }
+ }
+}

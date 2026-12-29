@@ -1,0 +1,13 @@
+{
+ "name": "Arbusto",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 6,
+   "alto": 1.3,
+   "copa": 1.9
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Bikini, parte de arriba",
+ "group": "Camisas y camisetas",
+ "slot": "torso",
+ "layer": 20,
+ "color": "#e2483d",
+ "thick": 0.004,
+ "shine": 0.1,
+ "cover": [["torso", 0.6, 0.775]],
+ "add": [
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.07, -0.1, 0.27],
+   "to": [0.055, -0.02, 0.39],
+   "dims": [0.007, 0.007, 0.01],
+   "soft": 0.004,
+   "both": true
+  },
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.055, -0.02, 0.39],
+   "to": [0.05, 0.06, 0.36],
+   "dims": [0.007, 0.007, 0.01],
+   "soft": 0.004,
+   "both": true
+  }
+ ]
+}

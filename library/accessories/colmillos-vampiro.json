@@ -1,0 +1,2 @@
+{"name": "Colmillos de vampiro", "group": "Fantasía", "layer": 66, "color": "#fbf8f0", "shine": 0.5, "parts": [
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.0105, 0.001, 0.052], "pos": [0.044, -0.012, 0.034], "euler": [180, 0, 0], "anchor": "labio", "snap": [0, -1, 0], "lift": -0.004, "both": true, "segments": 12}]}

@@ -1,0 +1,23 @@
+{
+ "name": "Guerrero con armadura",
+ "kind": "character", "group": "Aventura",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 184, "edad": 33, "sexo": 0, "imc": 24.5, "musculo": 0.55, "hombros": 1.03, "mandibula": 1.05, "cejas": 1.25, "barba": 0.45},
+  "colors": {"piel": "#e6b591", "pelo": "#2a1f1a", "ojos": "#3f5f86"},
+  "wear": [
+   "clothes/pelo-rapado",
+   {"use": "clothes/pantalon-ajustado", "color": "#3b3f4a"},
+   "clothes/cota",
+   "clothes/quijotes",
+   "clothes/grebas",
+   "clothes/escarpes",
+   "clothes/faldar",
+   "clothes/peto",
+   "clothes/brazales",
+   "clothes/hombreras",
+   "clothes/guanteletes",
+   "clothes/casco"
+  ]
+ }
+}

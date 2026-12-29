@@ -1,0 +1,4 @@
+{"name": "Tostadora con pan", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0.1], "shape": "sculpt", "dims": [1, 1, 1], "color": "#c23f38", "sculpt": {"cell": 0.0189, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.14, 0.085, 0.095], "round": 0.5, "soft": 0.02}]}, "shine": 0.6},
+  {"id": 2, "name": "pan 1", "pos": [0, 0.032, 0.205], "shape": "sculpt", "dims": [1, 1, 1], "color": "#d9a35c", "sculpt": {"cell": 0.006, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.065, 0.011, 0.06], "round": 0.4, "soft": 0.02}]}},
+  {"id": 3, "name": "pan 2", "pos": [0, -0.032, 0.205], "shape": "sculpt", "dims": [1, 1, 1], "color": "#d9a35c", "sculpt": {"cell": 0.006, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.065, 0.011, 0.06], "round": 0.4, "soft": 0.02}]}}]}

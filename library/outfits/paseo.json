@@ -1,0 +1,11 @@
+{
+ "name": "Abrigo de paseo", "group": "Diario",
+ "wear": [
+  {"use": "clothes/pantalon-vestir", "color": "#4a4038"},
+  "clothes/mocasines",
+  {"use": "clothes/jersey", "color": "#c9b88a"},
+  "clothes/abrigo-largo",
+  {"use": "clothes/bufanda", "color": "#7a2f3a"},
+  "clothes/boina"
+ ]
+}

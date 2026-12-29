@@ -1,0 +1,20 @@
+{
+ "name": "Sombrero de ala ancha",
+ "group": "Sombreros y cascos",
+ "slot": "cabeza",
+ "layer": 60,
+ "area": "cabeza",
+ "covers": true,
+ "color": "#6a4a2e",
+ "pattern": "tela",
+ "detail": 0.9,
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.06, 0.33], "dims": [0.4, 0.47, 0.4], "soft": 0.06},
+  {"bone": "cabeza", "pos": [0, 0.02, 0.27], "dims": [0.8, 0.88, 0.045], "soft": 0.05}
+ ],
+ "cut": [
+  {"bone": "cabeza", "shape": "box", "pos": [0, 0, -0.27], "dims": [1, 1, 0.5], "round": 0.05, "soft": 0.01},
+  {"bone": "cabeza", "pos": [0, 0.04, 0.8], "dims": [0.1, 0.36, 0.14], "soft": 0.1}
+ ],
+ "parts": []
+}

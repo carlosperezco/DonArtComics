@@ -1,0 +1,5 @@
+{
+ "name": "Dolor",
+ "parts": [],
+ "face": {"mark": 4, "browTilt": 0.7, "browLift": -0.2, "teeth": 1, "mouthOpen": 0.1, "mouthWave": 0.5, "mouthWidth": 1.1, "tears": 0.4}
+}

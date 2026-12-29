@@ -1,0 +1,18 @@
+{
+ "name": "Pilates: plancha",
+ "group": "Yoga y pilates",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [82, 0, 0]},
+  {"joint": "torso", "swing": [2, 0]},
+  {"joint": "cabeza", "swing": [-16, 0]},
+  {"joint": "brazo_izq", "swing": [-84, 4]},
+  {"joint": "brazo_der", "swing": [-84, -4]},
+  {"joint": "antebrazo_izq", "swing": [-88, 0]},
+  {"joint": "antebrazo_der", "swing": [-88, 0]},
+  {"joint": "muslo_izq", "swing": [2, 4]},
+  {"joint": "muslo_der", "swing": [2, -4]},
+  {"joint": "pie_izq", "swing": [-14, 0]},
+  {"joint": "pie_der", "swing": [-14, 0]}
+ ]
+}

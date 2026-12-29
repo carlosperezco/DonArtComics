@@ -1,0 +1,8 @@
+{
+ "name": "Plaza de pueblo", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "adoquin", "items": [
+  {"kind": "zona", "name": "Centro", "material": "baldosa", "points": [-9, -9, 9, -9, 9, 9, -9, 9]},
+  {"kind": "zona", "name": "Jardín", "material": "cesped", "points": [-3.4, 0, 0, -3.4, 3.4, 0, 0, 3.4], "curved": true, "edge": 0.3, "edgeMaterial": "piedra"},
+  {"kind": "zona", "name": "Entrada", "material": "losa", "points": [-3, -30, 3, -30, 3, -9, -3, -9]}
+ ]}}
+}

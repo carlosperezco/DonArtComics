@@ -1,0 +1,17 @@
+{"name": "Comedor", "kind": "object", "group": "Interiores / Habitaciones amuebladas", "building": {"kind": "habitacion", "params": {"ancho": 5.2, "fondo": 4.4, "ventanas_fondo": 2, "ventana_ancho": 1.1, "puertas_izquierda": 1, "puerta": 3, "puerta_arco": 1, "puerta_ancho": 1.4, "friso": 0.95, "moldura": 1, "cortinas": 1}, "colors": {"pared": "#7fa0a8", "pared_fondo": "#7fa0a8", "cortina": "#f1e6cf"}, "patterns": {"pared": "papel", "pared_fondo": "papel"}}, "instances": [
+  {"asset": "objects/alfombra", "name": "Alfombra", "pos": [0.2, -0.1, 0], "size": 1.25},
+  {"asset": "objects/mesa-comedor", "name": "Mesa de comedor", "pos": [0.2, -0.1, 0]},
+  {"asset": "objects/silla-comedor", "name": "Silla de comedor", "pos": [-0.22, 0.52, 0]},
+  {"asset": "objects/silla-comedor", "name": "Silla de comedor 2", "pos": [-0.22, -0.72, 0], "euler": [0, 0, 180]},
+  {"asset": "objects/mesa-puesta", "name": "Vajilla para una persona", "pos": [-0.22, 0.18, 0.755], "euler": [0, 0, 180]},
+  {"asset": "objects/mesa-puesta", "name": "Vajilla para una persona 2", "pos": [-0.22, -0.38, 0.755]},
+  {"asset": "objects/silla-comedor", "name": "Silla de comedor 3", "pos": [0.62, 0.52, 0]},
+  {"asset": "objects/silla-comedor", "name": "Silla de comedor 4", "pos": [0.62, -0.72, 0], "euler": [0, 0, 180]},
+  {"asset": "objects/mesa-puesta", "name": "Vajilla para una persona 3", "pos": [0.62, 0.18, 0.755], "euler": [0, 0, 180]},
+  {"asset": "objects/mesa-puesta", "name": "Vajilla para una persona 4", "pos": [0.62, -0.38, 0.755]},
+  {"asset": "objects/silla-comedor", "name": "Silla de comedor 5", "pos": [1.25, -0.1, 0], "euler": [0, 0, -90]},
+  {"asset": "objects/silla-comedor", "name": "Silla de comedor 6", "pos": [-0.85, -0.1, 0], "euler": [0, 0, 90]},
+  {"asset": "objects/jarron-flores", "name": "Jarrón con flores", "pos": [0.2, -0.1, 0.755]},
+  {"asset": "objects/comoda", "name": "Cómoda con espejo", "pos": [2.33, 0, 0], "euler": [0, 0, -90]},
+  {"asset": "objects/cuadro-paisaje", "name": "Cuadro: paisaje", "pos": [0, -0.02, 0], "parent": "pared fondo"},
+  {"asset": "objects/lampara-arana", "name": "Lámpara de araña", "pos": [0.2, -0.1, 0.0]}]}

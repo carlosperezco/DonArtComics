@@ -1,0 +1,16 @@
+{
+ "name": "Roble grande",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 0,
+   "alto": 13,
+   "copa": 13,
+   "tronco": 1.1,
+   "copa_base": 0.28,
+   "variacion": 4
+  }
+ }
+}

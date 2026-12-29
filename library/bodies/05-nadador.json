@@ -1,0 +1,4 @@
+{
+ "name": "Espalda ancha",
+ "params": {"imc": 23, "musculo": 0.6, "hombros": 1.22, "cintura": 0.88, "cadera": 0.92}
+}

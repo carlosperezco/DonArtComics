@@ -1,0 +1,48 @@
+{
+ "name": "Cinturón de herramientas",
+ "group": "Complementos",
+ "slot": "cinturon",
+ "layer": 48,
+ "color": "#7a4e2a",
+ "pattern": "cuero",
+ "thick": 0.036,
+ "cover": [["cadera", 0.15, 0.23], ["torso", 0.15, 0.23]],
+ "paint": [{"bone": "cadera", "pos": [0, -0.17, 0.101], "dims": [0.022, 0.17, 0.018], "color": "#c8a24a"}],
+ "parts": [
+  {
+   "bone": "cadera",
+   "shape": "box",
+   "dims": [0.05, 0.105, 0.11],
+   "pos": [0.1, 0, 0.005],
+   "euler": [0, 0, 0],
+   "snap": [1, 0, 0],
+   "lift": 0.014,
+   "onClothes": true,
+   "both": true
+  },
+  {
+   "bone": "cadera",
+   "shape": "cylinder",
+   "dims": [0.01, 0.01, 0.13],
+   "pos": [0.1, 0.0, 0.1],
+   "euler": [0, 0, 0],
+   "snap": [1, 0, 0],
+   "lift": 0.014,
+   "onClothes": true,
+   "color": "#b98a4e",
+   "pattern": "madera"
+  },
+  {
+   "bone": "cadera",
+   "shape": "cylinder",
+   "dims": [0.011, 0.009, 0.1],
+   "pos": [-0.1, -0.0, 0.09],
+   "euler": [0, 0, 0],
+   "snap": [-1, 0, 0],
+   "lift": 0.014,
+   "onClothes": true,
+   "color": "#c93a3a",
+   "pattern": ""
+  }
+ ]
+}

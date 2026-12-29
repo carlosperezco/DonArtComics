@@ -1,0 +1,10 @@
+{
+ "name": "Grebas",
+ "group": "Armadura y guerreros",
+ "layer": 34,
+ "thick": 0.012,
+ "color": "#aeb6c2",
+ "shine": 0.93,
+ "cover": [["pantorrilla", 0.1, 0.97]],
+ "add": [{"bone": "pantorrilla", "pos": [0, 0.03, 0.0], "dims": [0.062, 0.06, 0.066], "soft": 0.01}]
+}

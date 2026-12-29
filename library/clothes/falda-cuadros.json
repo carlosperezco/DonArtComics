@@ -1,0 +1,11 @@
+{
+ "name": "Falda corta plisada",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#8e2f3a",
+ "pattern": "tela",
+ "thick": 0.017,
+ "cover": [["cadera", 0.02, 0.26], ["torso", 0.02, 0.26]],
+ "skirt": {"from": -0.04, "to": 0.3, "flare": 1.4, "wave": 0.018}
+}

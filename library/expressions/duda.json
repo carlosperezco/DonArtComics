@@ -1,0 +1,15 @@
+{
+ "name": "Duda",
+ "parts": [
+  {"part": "ceja_izq", "pos": [0.225, -0.98, 0.44000000000000006], "euler": [0, 8, 0]},
+  {"part": "ojo_izq", "pos": [0.375, -1.0, 0.05], "dims": [0.1, 0.05, 0.175]},
+  {"part": "boca_izq", "pos": [0, -0.98, -0.54], "euler": [0, 3, 0], "visible": true},
+  {"part": "boca2_izq", "euler": [0, -4, 0], "visible": true},
+  {"part": "ceja_der", "pos": [-0.225, -0.98, 0.44000000000000006], "euler": [0, -8, 0]},
+  {"part": "ojo_der", "pos": [-0.375, -1.0, 0.05], "dims": [0.1, 0.05, 0.175]},
+  {"part": "boca_der", "pos": [0, -0.98, -0.54], "euler": [0, -3, 0], "visible": true},
+  {"part": "boca2_der", "euler": [0, 4, 0], "visible": true},
+  {"part": "boca_abierta", "visible": false, "pos": [0, -0.93, -0.6], "dims": [0.175, 0.075, 0.125]}
+ ],
+ "face": {"browLift": -0.1, "browLiftR": 1.4, "mouthCurve": -0.35, "mouthWidth": 0.85, "eyeL": 0.85}
+}

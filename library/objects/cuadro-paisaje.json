@@ -1,0 +1,7 @@
+{"name": "Cuadro: paisaje", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "marco", "pos": [0, 0, 1.35], "shape": "box", "dims": [0.9, 0.035, 0.62], "color": "#6b4528"},
+  {"id": 2, "name": "lienzo", "pos": [0, -0.019, 1.385], "shape": "box", "dims": [0.83, 0.006, 0.55], "color": "#f4efe2"},
+  {"id": 3, "name": "cielo", "pos": [0, -0.0245, 1.385], "shape": "slab", "dims": [1, 0.002, 1], "color": "#9cc9e2", "outline": [[-0.415, 0.231, 0.415, 0.231, 0.415, 0.55, -0.415, 0.55]], "inked": false},
+  {"id": 4, "name": "montañas", "pos": [0, -0.0255, 1.385], "shape": "slab", "dims": [1, 0.002, 1], "color": "#6f86a0", "outline": [[-0.415, 0.22, 0.415, 0.22, 0.415, 0.3025, 0.2324, 0.429, 0.083, 0.308, -0.0996, 0.462, -0.2988, 0.286, -0.415, 0.341]], "inked": false},
+  {"id": 5, "name": "prado", "pos": [0, -0.0265, 1.385], "shape": "slab", "dims": [1, 0.002, 1], "color": "#7ea653", "outline": [[-0.415, 0, 0.415, 0, 0.415, 0.242, 0, 0.198, -0.415, 0.253]], "inked": false},
+  {"id": 6, "name": "sol", "pos": [0.249, -0.026, 1.836], "shape": "cylinder", "dims": [0.03, 0.03, 0.002], "color": "#f7d774", "euler": [90, 0, 0], "segments": 28, "inked": false}]}

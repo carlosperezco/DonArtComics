@@ -1,0 +1,21 @@
+{
+ "name": "Caída",
+ "group": "Lucha", "rig": "humano",
+ "lift": 0.3,
+ "joints": [
+  {"joint": "torso", "swing": [-22, 0], "twist": 20},
+  {"joint": "cabeza", "swing": [28, 0]},
+  {"joint": "brazo_der", "swing": [-60, -95]},
+  {"joint": "antebrazo_der", "swing": [-40, 0]},
+  {"joint": "brazo_izq", "swing": [-80, 100]},
+  {"joint": "antebrazo_izq", "swing": [-30, 0]},
+  {"joint": "muslo_izq", "swing": [-70, 18]},
+  {"joint": "pantorrilla_izq", "swing": [60, 0]},
+  {"joint": "muslo_der", "swing": [-28, -16]},
+  {"joint": "pantorrilla_der", "swing": [40, 0]},
+  {"joint": "pie_izq", "swing": [25, 0]},
+  {"joint": "pie_der", "swing": [25, 0]},
+  {"joint": "pelo1", "swing": [-80, 0]},
+  {"joint": "pelo2", "swing": [-25, 0]}
+ ]
+}

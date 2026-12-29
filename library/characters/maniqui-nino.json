@@ -1,0 +1,10 @@
+{
+ "name": "Niño",
+ "kind": "character", "group": "Personas",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 126, "edad": 8, "sexo": 0, "imc": 16.5},
+  "colors": {"piel": "#f0c39c", "pelo": "#5b3a22", "ojos": "#5a4030"},
+  "wear": ["clothes/pelo-corto", "clothes/camiseta", {"use": "clothes/pantalon-corto", "color": "#3f6ea8"}, "clothes/zapatillas"]
+ }
+}

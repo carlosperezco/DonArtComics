@@ -1,0 +1,10 @@
+{
+ "name": "Tomás",
+ "kind": "character", "group": "Gimnasio",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 176, "edad": 38, "sexo": 0, "imc": 31, "musculo": 0.3},
+  "colors": {"piel": "#e6b08a", "pelo": "#a5652f", "ojos": "#4a7a3a"},
+  "wear": ["clothes/pelo-rizado", "clothes/barba-completa", {"use": "clothes/pantalon-corto", "color": "#33507e"}, {"use": "clothes/camiseta", "color": "#8fb84e"}, "clothes/munequeras"]
+ }
+}

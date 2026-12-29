@@ -1,0 +1,16 @@
+{
+ "name": "Pantalón de bombero",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#2e3138",
+ "pattern": "tela",
+ "thick": 0.018,
+ "fold": 0.006,
+ "foldSize": 0.09,
+ "cover": [["cadera", -3, 0.22], ["torso", -3, 0.22], ["muslo", -1, 2], ["pantorrilla", -1, 0.95]],
+ "paint": [
+  {"bone": "pantorrilla", "from": 0.55, "to": 0.75, "color": "#d7e23a"},
+  {"bone": "pantorrilla", "from": 0.6060000000000001, "to": 0.694, "color": "#d9dde0"}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "Beso",
+ "parts": [
+  {"part": "ceja_izq", "pos": [0.225, -0.98, 0.34], "euler": [0, 0, 0]},
+  {"part": "ojo_izq", "pos": [0.375, -1.0, 0.05], "dims": [0.13, 0.05, 0.028]},
+  {"part": "boca_izq", "pos": [0, -0.98, -0.54], "euler": [0, -4, 0], "visible": true},
+  {"part": "boca2_izq", "euler": [0, -14, 0], "visible": true},
+  {"part": "ceja_der", "pos": [-0.225, -0.98, 0.34], "euler": [0, 0, 0]},
+  {"part": "ojo_der", "pos": [-0.375, -1.0, 0.05], "dims": [0.13, 0.05, 0.028]},
+  {"part": "boca_der", "pos": [0, -0.98, -0.54], "euler": [0, 4, 0], "visible": true},
+  {"part": "boca2_der", "euler": [0, 14, 0], "visible": true},
+  {"part": "boca_abierta", "visible": false, "pos": [0, -0.93, -0.6], "dims": [0.175, 0.075, 0.125]}
+ ],
+ "face": {"eyeL": 0, "eyeR": 0, "mouthWidth": 0.35, "mouthOpen": 0.12, "blush": 0.6, "browLift": 0.4}
+}

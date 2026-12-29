@@ -1,0 +1,15 @@
+{
+ "name": "Collar con colgante",
+ "group": "Gafas y joyas",
+ "layer": 70,
+ "color": "#d8b04a",
+ "shine": 0.95,
+ "thick": 0.0045,
+ "detail": 0.45,
+ "cover": [["torso", -1, 2], ["cuello", -1, 0.7]],
+ "cut": [
+  {"bone": "torso", "shape": "box", "pos": [0, -0.1736, 0.632], "dims": [0.5, 0.5, 0.25], "euler": [40, 0, 0], "round": 0.02, "soft": 0.002},
+  {"bone": "torso", "shape": "box", "pos": [0, 0.1536, 0.242], "dims": [0.5, 0.5, 0.25], "euler": [40, 0, 0], "round": 0.02, "soft": 0.002}
+ ],
+ "parts": [{"bone": "torso", "shape": "sphere", "dims": [0.014, 0.008, 0.018], "pos": [0, 0, 0.345], "euler": [0, 0, 0], "snap": [0, -1, 0], "lift": 0.004}]
+}

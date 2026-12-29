@@ -1,0 +1,14 @@
+{
+ "name": "Grupo de rocas",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "roca",
+  "params": {
+   "piezas": 5,
+   "ancho": 1.8,
+   "fondo": 1.4,
+   "alto": 1.3
+  }
+ }
+}

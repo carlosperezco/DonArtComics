@@ -1,0 +1,12 @@
+{"name": "Conduciendo", "group": "Sentado, agachado y tumbado", "rig": "humano", "joints": [
+  {"joint": "torso", "swing": [-8, 0]}, 
+  {"joint": "cabeza", "swing": [6, 0]}, 
+  {"joint": "muslo_izq", "swing": [-82, 6]}, 
+  {"joint": "muslo_der", "swing": [-82, -6]}, 
+  {"joint": "pantorrilla_izq", "swing": [52, 0]}, 
+  {"joint": "pantorrilla_der", "swing": [52, 0]}, 
+  {"joint": "brazo_izq", "swing": [-52, -2]}, 
+  {"joint": "brazo_der", "swing": [-52, 2]}, 
+  {"joint": "antebrazo_izq", "swing": [-34, 0]}, 
+  {"joint": "antebrazo_der", "swing": [-34, 0]}
+ ]}

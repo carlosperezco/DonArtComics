@@ -1,0 +1,12 @@
+{
+ "name": "Enfermería", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/pantalon", "color": "#3f8f8c"},
+  {"use": "clothes/deportivas", "color": "#f4f3ee"},
+  "clothes/casaca-medica",
+  "clothes/guantes-latex",
+  "clothes/identificacion",
+  "clothes/mascarilla",
+  "clothes/gorro-quirurgico"
+ ]
+}

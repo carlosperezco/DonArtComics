@@ -1,0 +1,12 @@
+{"name": "Huevo de dragón", "kind": "object", "group": "Cuentos y fantasía", "nodes": [
+  {"id": 1, "name": "huevo", "pos": [0, 0, 0], "shape": "sculpt", "dims": [1, 1, 1], "color": "#8fd0a8", "sculpt": {"cell": 0.01, "add": [{"pos": [0, 0, 0.185], "dims": [0.155, 0.155, 0.185], "soft": 0.03}, {"pos": [0, 0, 0.25], "dims": [0.115, 0.115, 0.165], "soft": 0.06}]}, "shine": 0.4},
+  {"id": 2, "name": "mancha 1", "pos": [0.0, -0.15, 0.2], "shape": "sphere", "dims": [0.045, 0.012, 0.045], "color": "#4f9a78", "euler": [0, 0, 0.0], "inked": false, "segments": 20},
+  {"id": 3, "name": "mancha 2", "pos": [0.0905, -0.0905, 0.28], "shape": "sphere", "dims": [0.035, 0.012, 0.035], "color": "#4f9a78", "euler": [0, 0, 45.0], "inked": false, "segments": 20},
+  {"id": 4, "name": "mancha 3", "pos": [-0.0991, -0.0811, 0.26], "shape": "sphere", "dims": [0.04, 0.012, 0.04], "color": "#4f9a78", "euler": [0, 0, -50.711], "inked": false, "segments": 20},
+  {"id": 5, "name": "mancha 4", "pos": [0.14, -0.0538, 0.14], "shape": "sphere", "dims": [0.04, 0.012, 0.04], "color": "#4f9a78", "euler": [0, 0, 68.962], "inked": false, "segments": 20},
+  {"id": 6, "name": "mancha 5", "pos": [-0.0786, -0.1277, 0.12], "shape": "sphere", "dims": [0.03, 0.012, 0.03], "color": "#4f9a78", "euler": [0, 0, -31.608], "inked": false, "segments": 20},
+  {"id": 7, "name": "mancha 6", "pos": [0.0167, -0.0833, 0.34], "shape": "sphere", "dims": [0.028, 0.012, 0.028], "color": "#4f9a78", "euler": [0, 0, 11.31], "inked": false, "segments": 20},
+  {"id": 8, "name": "mancha 7", "pos": [-0.1362, 0.0629, 0.18], "shape": "sphere", "dims": [0.045, 0.012, 0.045], "color": "#4f9a78", "euler": [0, 0, 245.225], "inked": false, "segments": 20},
+  {"id": 9, "name": "mancha 8", "pos": [0.1248, 0.0832, 0.22], "shape": "sphere", "dims": [0.04, 0.012, 0.04], "color": "#4f9a78", "euler": [0, 0, 123.69], "inked": false, "segments": 20},
+  {"id": 10, "name": "mancha 9", "pos": [0.0, 0.15, 0.24], "shape": "sphere", "dims": [0.045, 0.012, 0.045], "color": "#4f9a78", "euler": [0, 0, 180.0], "inked": false, "segments": 20},
+  {"id": 11, "name": "mancha 10", "pos": [0.0538, 0.14, 0.12], "shape": "sphere", "dims": [0.03, 0.012, 0.03], "color": "#4f9a78", "euler": [0, 0, 158.962], "inked": false, "segments": 20}]}

@@ -1,0 +1,17 @@
+{
+ "name": "Árbol frutal",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 0,
+   "alto": 4,
+   "copa": 3.6,
+   "tronco": 0.24,
+   "copa_base": 0.33,
+   "adorno": 2,
+   "variacion": 3
+  }
+ }
+}

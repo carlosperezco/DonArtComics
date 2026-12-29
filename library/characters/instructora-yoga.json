@@ -1,0 +1,10 @@
+{
+ "name": "Lucía (yoga)",
+ "kind": "character", "group": "Gimnasio",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 168, "edad": 42, "sexo": 1, "imc": 20, "musculo": 0.4, "cadera": 0.97, "pecho": 0.8},
+  "colors": {"piel": "#e2b08c", "pelo": "#8a4b2a", "ojos": "#4a7a5a"},
+  "wear": ["clothes/pelo-mono-alto", {"use": "clothes/mallas", "color": "#6a4c9c"}, {"use": "clothes/top-deportivo", "color": "#b79ad8"}]
+ }
+}

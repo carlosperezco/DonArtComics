@@ -1,0 +1,120 @@
+{
+ "name": "Corona",
+ "group": "Sombreros y cascos",
+ "slot": "cabeza",
+ "layer": 60,
+ "color": "#d8b04a",
+ "shine": 0.95,
+ "parts": [
+  {"bone": "cabeza", "shape": "torus", "dims": [0.375, 0.03, 0], "pos": [0, 0.06, 0.27], "euler": [0, 0, 0]},
+  {"bone": "cabeza", "shape": "torus", "dims": [0.375, 0.02, 0], "pos": [0, 0.06, 0.33], "euler": [0, 0, 0]},
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.055, 0, 0.17], "pos": [0.0, -0.312, 0.32], "euler": [0, 0, 0], "segments": 6},
+  {
+   "bone": "cabeza",
+   "shape": "cylinder",
+   "dims": [0.055, 0, 0.17],
+   "pos": [0.26304372260139564, -0.2030437226013957, 0.32],
+   "euler": [0, 0, 0],
+   "segments": 6
+  },
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.055, 0, 0.17], "pos": [0.372, 0.05999999999999998, 0.32], "euler": [0, 0, 0], "segments": 6},
+  {
+   "bone": "cabeza",
+   "shape": "cylinder",
+   "dims": [0.055, 0, 0.17],
+   "pos": [0.2630437226013957, 0.32304372260139563, 0.32],
+   "euler": [0, 0, 0],
+   "segments": 6
+  },
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.055, 0, 0.17], "pos": [4.555686092828154e-17, 0.432, 0.32], "euler": [0, 0, 0], "segments": 6},
+  {
+   "bone": "cabeza",
+   "shape": "cylinder",
+   "dims": [0.055, 0, 0.17],
+   "pos": [-0.26304372260139564, 0.32304372260139574, 0.32],
+   "euler": [0, 0, 0],
+   "segments": 6
+  },
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.055, 0, 0.17], "pos": [-0.372, 0.06000000000000007, 0.32], "euler": [0, 0, 0], "segments": 6},
+  {
+   "bone": "cabeza",
+   "shape": "cylinder",
+   "dims": [0.055, 0, 0.17],
+   "pos": [-0.26304372260139575, -0.20304372260139564, 0.32],
+   "euler": [0, 0, 0],
+   "segments": 6
+  },
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.024, 0.024, 0.024],
+   "pos": [0.0, -0.312, 0.5],
+   "euler": [0, 0, 0],
+   "color": "#c9303a",
+   "shine": 0.8
+  },
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.024, 0.024, 0.024],
+   "pos": [0.26304372260139564, -0.2030437226013957, 0.5],
+   "euler": [0, 0, 0],
+   "color": "#c9303a",
+   "shine": 0.8
+  },
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.024, 0.024, 0.024],
+   "pos": [0.372, 0.05999999999999998, 0.5],
+   "euler": [0, 0, 0],
+   "color": "#c9303a",
+   "shine": 0.8
+  },
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.024, 0.024, 0.024],
+   "pos": [0.2630437226013957, 0.32304372260139563, 0.5],
+   "euler": [0, 0, 0],
+   "color": "#c9303a",
+   "shine": 0.8
+  },
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.024, 0.024, 0.024],
+   "pos": [4.555686092828154e-17, 0.432, 0.5],
+   "euler": [0, 0, 0],
+   "color": "#c9303a",
+   "shine": 0.8
+  },
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.024, 0.024, 0.024],
+   "pos": [-0.26304372260139564, 0.32304372260139574, 0.5],
+   "euler": [0, 0, 0],
+   "color": "#c9303a",
+   "shine": 0.8
+  },
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.024, 0.024, 0.024],
+   "pos": [-0.372, 0.06000000000000007, 0.5],
+   "euler": [0, 0, 0],
+   "color": "#c9303a",
+   "shine": 0.8
+  },
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.024, 0.024, 0.024],
+   "pos": [-0.26304372260139575, -0.20304372260139564, 0.5],
+   "euler": [0, 0, 0],
+   "color": "#c9303a",
+   "shine": 0.8
+  }
+ ]
+}

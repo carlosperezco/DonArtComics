@@ -1,0 +1,32 @@
+{
+ "name": "Casa rural",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 9,
+   "fondo": 6.5,
+   "pisos": 1,
+   "alto_piso": 2.8,
+   "tejado": 1,
+   "tejado_alto": 2.1,
+   "alero": 0.5,
+   "zocalo": 0.35,
+   "ventanas_frente": 2,
+   "ventanas_lados": 1,
+   "contraventanas": 1,
+   "porche": 1,
+   "porche_fondo": 1.9,
+   "columnas": 5,
+   "chimeneas": 1
+  },
+  "colors": {
+   "muro": "#efe3c6",
+   "contraventana": "#3f6b52",
+   "puerta": "#7d4d2c"
+  },
+  "patterns": {
+   "muro": "yeso"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{"name": "Picoteando", "rig": "ave", "group": "Quieto", "joints": [
+  {"joint": "cuerpo", "swing": [34.0, 0]}, 
+  {"joint": "cuello", "swing": [80.0, 0]}, 
+  {"joint": "cabeza", "swing": [34.0, 0]}, 
+  {"joint": "cola", "swing": [10.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [-34.0, 0]}, 
+  {"joint": "muslo_der", "swing": [-34.0, 0]}]}

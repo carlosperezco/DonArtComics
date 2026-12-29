@@ -1,0 +1,11 @@
+{
+ "name": "Fuente", "kind": "object", "group": "Calle y patio",
+ "nodes": [
+  {"id": 1, "name": "vaso", "shape": "cylinder", "dims": [1.7, 1.8, 0.6], "color": "#b7ad9b", "pattern": "piedra"},
+  {"id": 2, "parent": 1, "name": "agua", "pos": [0, 0, 0.6], "shape": "cylinder", "dims": [1.55, 1.55, 0.02], "color": "#6fa9bd", "pattern": "agua", "patternSize": 0.3},
+  {"id": 3, "parent": 1, "name": "borde", "pos": [0, 0, 0.62], "shape": "torus", "dims": [1.68, 0.12, 0], "color": "#c9bfab"},
+  {"id": 4, "parent": 1, "name": "columna", "pos": [0, 0, 0.4], "shape": "cylinder", "dims": [0.28, 0.2, 1.5], "color": "#b7ad9b", "pattern": "piedra"},
+  {"id": 5, "parent": 4, "name": "plato", "pos": [0, 0, 1.4], "shape": "cylinder", "dims": [0.2, 0.8, 0.25], "color": "#b7ad9b"},
+  {"id": 6, "parent": 5, "name": "remate", "pos": [0, 0, 0.45], "shape": "sphere", "dims": [0.2, 0.2, 0.24], "color": "#b7ad9b"}
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Reloj de pulsera",
+ "group": "Gafas y joyas",
+ "layer": 70,
+ "color": "#3a2a20",
+ "pattern": "cuero",
+ "thick": 0.0045,
+ "cover": [["antebrazo_izq", 0.86, 0.94]],
+ "parts": [
+  {
+   "bone": "antebrazo",
+   "shape": "cylinder",
+   "dims": [0.019, 0.019, 0.009],
+   "pos": [0, 0, -0.026],
+   "euler": [0, 90, 0],
+   "snap": [1, 0, 0],
+   "end": true,
+   "side": "izq",
+   "color": "#e8e4da",
+   "shine": 0.6
+  },
+  {
+   "bone": "antebrazo",
+   "shape": "torus",
+   "dims": [0.019, 0.0035, 0],
+   "pos": [0, 0, -0.026],
+   "euler": [0, 90, 0],
+   "snap": [1, 0, 0],
+   "lift": 0.009,
+   "end": true,
+   "side": "izq",
+   "color": "#d8b04a",
+   "shine": 0.95
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "Espada", "kind": "object", "group": "Armas",
+ "nodes": [
+  {"id": 1, "name": "empunadura", "pos": [0, 0, -0.1], "shape": "cylinder", "dims": [0.016, 0.015, 0.2], "color": "#3a2418", "pattern": "cuero", "patternSize": 0.3},
+  {"id": 2, "parent": 1, "name": "pomo", "pos": [0, 0, -0.02], "shape": "sphere", "dims": [0.028, 0.028, 0.028], "color": "#c8a24a", "shine": 0.95},
+  {"id": 3, "parent": 1, "name": "guarda", "pos": [0, -0.12, 0.21], "euler": [-90, 0, 0], "shape": "capsule", "dims": [0.014, 0.014, 0.24], "color": "#c8a24a", "shine": 0.95},
+  {"id": 4, "parent": 1, "name": "hoja", "pos": [0, 0, 0.215], "shape": "box", "dims": [0.012, 0.055, 0.72], "color": "#c9d1da", "shine": 0.95},
+  {"id": 5, "parent": 4, "name": "nervio", "pos": [0, 0, 0], "shape": "box", "dims": [0.017, 0.014, 0.66], "color": "#aab4c0", "joinOutline": true, "shine": 0.95},
+  {"id": 6, "parent": 4, "name": "punta", "pos": [0, 0, 0.72], "shape": "prism", "dims": [0.012, 0.055, 0.12], "color": "#c9d1da", "joinOutline": true, "shine": 0.95},
+  {"id": 7, "parent": 4, "name": "filo", "pos": [0, 0, 0.45]},
+  {"id": 8, "parent": 1, "name": "agarre2", "pos": [0, 0, -0.01]}
+ ]
+}

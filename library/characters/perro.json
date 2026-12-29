@@ -1,0 +1,19 @@
+{
+ "name": "Perro", "kind": "animal", "group": "Animales", "rig": "cuadrupedo",
+ "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0.21, 0.38], "euler": [90, 0, 0], "shape": "capsule", "dims": [0.13, 0.115, 0.42], "color": "#c98f55"},
+  {"id": 2, "parent": 1, "name": "cuello", "pos": [0, 0.03, 0.42], "euler": [-50, 0, 0], "shape": "capsule", "dims": [0.09, 0.075, 0.16], "color": "#c98f55", "joinOutline": true},
+  {"id": 3, "parent": 2, "name": "cabeza", "pos": [0, 0, 0.2], "euler": [-40, 0, 0], "shape": "sphere", "dims": [0.1, 0.12, 0.1], "color": "#c98f55", "joinOutline": true},
+  {"id": 4, "parent": 3, "name": "hocico", "pos": [0, -0.07, -0.03], "euler": [90, 0, 0], "shape": "capsule", "dims": [0.055, 0.045, 0.12], "color": "#ecd3ac"},
+  {"id": 5, "parent": 4, "name": "trufa", "pos": [0, 0.025, 0.155], "shape": "sphere", "dims": [0.025, 0.02, 0.02], "color": "#2a211d"},
+  {"id": 6, "parent": 1, "name": "cola", "pos": [0, 0.06, -0.06], "euler": [-130, 0, 0], "shape": "capsule", "dims": [0.035, 0.02, 0.26], "color": "#c98f55", "joinOutline": true},
+  {"id": 7, "parent": 3, "name": "ojo_izq", "pos": [0.045, -0.108, 0.03], "shape": "sphere", "dims": [0.014, 0.01, 0.02], "color": "#2a211d"},
+  {"id": 8, "parent": 3, "name": "oreja_izq", "pos": [0.085, 0.01, 0.06], "euler": [180, -14, 0], "shape": "capsule", "dims": [0.035, 0.045, 0.11], "color": "#7d512b"},
+  {"id": 9, "parent": 1, "name": "pata_del_izq", "pos": [0.075, -0.04, 0.38], "euler": [90, 0, 0], "shape": "capsule", "dims": [0.045, 0.035, 0.33], "color": "#c98f55", "joinOutline": true},
+  {"id": 10, "parent": 1, "name": "pata_tra_izq", "pos": [0.075, -0.04, 0.03], "euler": [90, 0, 0], "shape": "capsule", "dims": [0.05, 0.035, 0.33], "color": "#c98f55", "joinOutline": true},
+  {"id": 11, "parent": 3, "name": "ojo_der", "pos": [-0.045, -0.108, 0.03], "shape": "sphere", "dims": [0.014, 0.01, 0.02], "color": "#2a211d"},
+  {"id": 12, "parent": 3, "name": "oreja_der", "pos": [-0.085, 0.01, 0.06], "euler": [180, 14, 0], "shape": "capsule", "dims": [0.035, 0.045, 0.11], "color": "#7d512b"},
+  {"id": 13, "parent": 1, "name": "pata_del_der", "pos": [-0.075, -0.04, 0.38], "euler": [90, 0, 0], "shape": "capsule", "dims": [0.045, 0.035, 0.33], "color": "#c98f55", "joinOutline": true},
+  {"id": 14, "parent": 1, "name": "pata_tra_der", "pos": [-0.075, -0.04, 0.03], "euler": [90, 0, 0], "shape": "capsule", "dims": [0.05, 0.035, 0.33], "color": "#c98f55", "joinOutline": true}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Piercing en la nariz",
+ "group": "Gafas y joyas",
+ "layer": 70,
+ "color": "#c9d1da",
+ "shine": 0.95,
+ "parts": [
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.0085, 0.0085, 0.0085],
+   "pos": [0, 0, 0],
+   "euler": [0, 0, 0],
+   "anchor": "aleta",
+   "snap": [0.9, -0.7, 0],
+   "side": "izq"
+  }
+ ]
+}

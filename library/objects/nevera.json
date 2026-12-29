@@ -1,0 +1,8 @@
+{
+ "name": "Nevera portátil", "kind": "object", "group": "Playa y deporte",
+ "nodes": [
+  {"id": 1, "name": "caja", "shape": "box", "dims": [0.6, 0.38, 0.36], "color": "#d94f45"},
+  {"id": 2, "parent": 1, "name": "tapa", "pos": [0, 0, 0.36], "shape": "box", "dims": [0.63, 0.41, 0.08], "color": "#f6f3ea"},
+  {"id": 3, "parent": 2, "name": "asa", "pos": [0, -0.21, 0.0], "shape": "box", "dims": [0.4, 0.03, 0.05], "color": "#d8dde2"}
+ ]
+}

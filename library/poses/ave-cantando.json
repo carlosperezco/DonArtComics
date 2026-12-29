@@ -1,0 +1,6 @@
+{"name": "Cantando", "rig": "ave", "group": "Quieto", "joints": [
+  {"joint": "cuerpo", "swing": [-8.0, 0]}, 
+  {"joint": "cuello", "swing": [-6.0, 0]}, 
+  {"joint": "cabeza", "swing": [-26.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [8.0, 0]}, 
+  {"joint": "muslo_der", "swing": [8.0, 0]}]}

@@ -1,0 +1,7 @@
+{
+ "name": "Pelota", "kind": "object", "group": "Playa y deporte",
+ "nodes": [
+  {"id": 1, "name": "esfera", "pos": [0, 0, 0.14], "shape": "sphere", "dims": [0.14, 0.14, 0.14], "color": "#3f8fd6"},
+  {"id": 2, "parent": 1, "name": "franja", "pos": [0, 0, -0.025], "shape": "cylinder", "dims": [0.1425, 0.1425, 0.05], "color": "#ffffff", "joinOutline": true}
+ ]
+}

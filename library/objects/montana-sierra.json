@@ -1,0 +1,16 @@
+{
+ "name": "Sierra",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "montana",
+  "params": {
+   "tipo": 4,
+   "ancho": 600,
+   "fondo": 200,
+   "alto": 110,
+   "nieve": 0.25,
+   "pinos": 60
+  }
+ }
+}

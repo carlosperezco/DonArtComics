@@ -1,0 +1,21 @@
+{
+ "name": "Zombi: tambaleándose",
+ "group": "Zombis",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [4, -6, 0]},
+  {"joint": "torso", "swing": [16, 20], "twist": -10},
+  {"joint": "cuello", "swing": [-6, -12]},
+  {"joint": "cabeza", "swing": [-14, -24], "twist": -8},
+  {"joint": "brazo_izq", "swing": [-88, 18], "twist": 0},
+  {"joint": "antebrazo_izq", "swing": [-28, 0]},
+  {"joint": "mano_izq", "rot": [0.953717, 0.300706, 0.0, 0.0]},
+  {"joint": "brazo_der", "swing": [-6, -14], "twist": 0},
+  {"joint": "antebrazo_der", "swing": [-10, 0]},
+  {"joint": "mano_der", "swing": [20, 0]},
+  {"joint": "muslo_izq", "swing": [8, 8]},
+  {"joint": "pantorrilla_izq", "swing": [20, 0]},
+  {"joint": "muslo_der", "swing": [-24, -10], "twist": -14},
+  {"joint": "pantorrilla_der", "swing": [30, 0]}
+ ]
+}

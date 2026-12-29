@@ -1,0 +1,20 @@
+{
+ "name": "Aterrizaje",
+ "group": "Vuelo, saltos y magia", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [42, 0], "twist": -16},
+  {"joint": "cabeza", "swing": [-40, 0], "twist": 10},
+  {"joint": "brazo_izq", "swing": [-66, -4]},
+  {"joint": "antebrazo_izq", "swing": [-10, 0]},
+  {"joint": "mano_izq", "swing": [0, 0]},
+  {"joint": "brazo_der", "swing": [40, -62]},
+  {"joint": "antebrazo_der", "swing": [-30, 0]},
+  {"joint": "muslo_izq", "swing": [-108, 20], "twist": 10},
+  {"joint": "pantorrilla_izq", "swing": [130, 0]},
+  {"joint": "pie_izq", "swing": [-26, 0]},
+  {"joint": "muslo_der", "swing": [-16, -38], "twist": -20},
+  {"joint": "pantorrilla_der", "swing": [94, 0]},
+  {"joint": "pie_der", "swing": [38, 0]},
+  {"joint": "pelo1", "swing": [-42, 0]}
+ ]
+}

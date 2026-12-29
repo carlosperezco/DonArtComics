@@ -1,0 +1,9 @@
+{
+ "name": "Sombrilla", "kind": "object", "group": "Playa y deporte",
+ "nodes": [
+  {"id": 1, "name": "mastil", "pos": [0, 0, 0], "euler": [0, 8, 0], "shape": "cylinder", "dims": [0.025, 0.025, 2.3], "color": "#f0ede4"},
+  {"id": 2, "parent": 1, "name": "gajo0", "pos": [0, 0, 1.75], "euler": [0, 0, 0], "shape": "cylinder", "dims": [1.35, 0.02, 0.55], "color": "#e2483d", "joinOutline": false, "segments": 8},
+  {"id": 3, "parent": 1, "name": "bola", "pos": [0, 0, 2.32], "shape": "sphere", "dims": [0.05, 0.05, 0.05], "color": "#e2483d"},
+  {"id": 4, "parent": 1, "name": "borde", "pos": [0, 0, 1.76], "shape": "torus", "dims": [1.33, 0.025, 0], "color": "#f6efe0"}
+ ]
+}

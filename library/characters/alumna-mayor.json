@@ -1,0 +1,10 @@
+{
+ "name": "Doña Inés",
+ "kind": "character", "group": "Gimnasio",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 158, "edad": 70, "sexo": 1, "imc": 24, "musculo": 0.25, "pecho": 0.8},
+  "colors": {"piel": "#eec3a4", "pelo": "#dcdce0", "ojos": "#5a7a9a"},
+  "wear": ["clothes/mono", {"use": "clothes/mallas", "color": "#c2497a"}, {"use": "clothes/camiseta", "color": "#f4d6e2"}]
+ }
+}

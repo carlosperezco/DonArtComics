@@ -1,0 +1,33 @@
+{
+ "name": "Americana",
+ "group": "Chaquetas y abrigos",
+ "slot": "abrigo",
+ "layer": 40,
+ "color": "#2f3b52",
+ "pattern": "tela",
+ "thick": 0.018,
+ "fold": 0.003,
+ "foldSize": 0.1,
+ "cover": [["cadera", -0.03, 2], ["torso", -0.03, 1.05], ["cuello", -1, 0.1], ["brazo", -1, 2], ["antebrazo", -1, 0.9]],
+ "cut": [
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.05, 0.52], "to": [0, -0.095, 0.42], "dims": [0.064, 0.05504, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.095, 0.42], "to": [0, -0.14, 0.31], "dims": [0.05504, 0.035, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.14, 0.31], "to": [0, -0.15, 0.13], "dims": [0.035, 0.006, 0.01], "soft": 0.008},
+  {"bone": "cadera", "shape": "cone", "pos": [0, -0.18, 0.14], "to": [0, -0.18, -0.12], "dims": [0.006, 0.05, 0.01], "soft": 0.006}
+ ],
+ "paint": [
+  {
+   "bone": "torso",
+   "pos": [0, -0.17, 0],
+   "dims": [0.1, 0.17, 0.1],
+   "path": [0.004, 0.13, 0.078, 0.335, 0.052, 0.352, 0.086, 0.376, 0.066, 0.47, 0.04, 0.47],
+   "both": true,
+   "shade": 0.89
+  },
+  {"bone": "torso", "pos": [0, -0.17, 0.115], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#15181f"},
+  {"bone": "torso", "pos": [0, -0.17, 0.055], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#15181f"},
+  {"bone": "torso", "pos": [-0.088, -0.17, 0.262], "dims": [0.03, 0.17, 0.007], "shade": 0.89},
+  {"bone": "torso", "pos": [0.095, -0.17, -0.005], "dims": [0.04, 0.17, 0.012], "both": true, "shade": 0.89}
+ ],
+ "skirt": {"from": -0.07, "to": 0.075, "flare": 1.03}
+}

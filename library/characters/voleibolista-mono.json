@@ -1,0 +1,10 @@
+{
+ "name": "Jugadora con moño",
+ "kind": "character", "group": "Deportistas",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 169, "edad": 26, "sexo": 1, "imc": 21.5, "musculo": 0.5, "pecho": 0.9},
+  "colors": {"piel": "#7a4a30", "pelo": "#1c1412", "ojos": "#3a2418"},
+  "wear": ["clothes/mono", {"use": "clothes/top-deportivo", "color": "#f0b429"}, {"use": "clothes/bikini-abajo", "color": "#f0b429"}]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Asustado", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [-14, 0]},
+  {"joint": "brazo_izq", "swing": [-58, 14], "twist": 20},
+  {"joint": "antebrazo_izq", "swing": [-122, 0]},
+  {"joint": "brazo_der", "swing": [-58, -14], "twist": -20},
+  {"joint": "antebrazo_der", "swing": [-122, 0]},
+  {"joint": "muslo_izq", "swing": [-14, 6]},
+  {"joint": "pantorrilla_izq", "swing": [26, 0]},
+  {"joint": "muslo_der", "swing": [8, -6]},
+  {"joint": "pantorrilla_der", "swing": [18, 0]}
+ ]
+}

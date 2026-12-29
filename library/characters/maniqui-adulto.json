@@ -1,0 +1,10 @@
+{
+ "name": "Hombre",
+ "kind": "character", "group": "Personas",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 178, "edad": 34, "sexo": 0},
+  "colors": {"piel": "#e8b896", "pelo": "#33261e", "ojos": "#5a4030"},
+  "wear": ["clothes/pelo-corto", "clothes/camisa", {"use": "clothes/pantalon", "color": "#4a4a5c"}, "clothes/zapatos"]
+ }
+}

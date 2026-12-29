@@ -1,0 +1,15 @@
+{
+ "name": "Botas de goma",
+ "group": "Calzado",
+ "slot": "pies",
+ "layer": 14,
+ "area": "pies",
+ "color": "#e0b020",
+ "shine": 0.55,
+ "thick": 0.016,
+ "cover": [["pie", -3, 3], ["pantorrilla", 0.22, 2]],
+ "paint": [
+  {"bone": "pie", "pos": [0, 0.08, 0.079], "dims": [0.3, 0.5, 0.02], "color": "#2a2624"},
+  {"bone": "pantorrilla", "from": 0.22, "to": 0.27, "shade": 0.85}
+ ]
+}

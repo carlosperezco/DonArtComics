@@ -1,0 +1,10 @@
+{
+ "name": "Jugadora con coleta",
+ "kind": "character", "group": "Deportistas",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 174, "edad": 24, "sexo": 1, "imc": 21, "musculo": 0.55, "cadera": 0.97, "pecho": 0.8},
+  "colors": {"piel": "#d9a47e", "pelo": "#5a3018", "ojos": "#6a4a2c"},
+  "wear": ["clothes/coleta", {"use": "clothes/top-deportivo", "color": "#e2483d"}, {"use": "clothes/bikini-abajo", "color": "#e2483d"}, "clothes/munequeras"]
+ }
+}

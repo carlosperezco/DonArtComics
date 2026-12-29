@@ -1,0 +1,30 @@
+{
+ "name": "Ordenador portátil",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "base", "pos": [0, 0, 0], "shape": "box", "dims": [0.33, 0.23, 0.016], "color": "#aeb4bd", "shine": 0.4},
+  {"id": 2, "name": "teclas", "pos": [0, 0.035, 0.016], "shape": "box", "dims": [0.29, 0.11, 0.002], "color": "#2a2d33"},
+  {"id": 3, "name": "raton", "pos": [0, -0.07, 0.016], "shape": "box", "dims": [0.09, 0.055, 0.001], "color": "#9aa1ab"},
+  {
+   "id": 4,
+   "name": "tapa",
+   "pos": [0, 0.112, 0.014],
+   "euler": [-14, 0, 0],
+   "shape": "box",
+   "dims": [0.33, 0.008, 0.215],
+   "color": "#aeb4bd",
+   "shine": 0.4
+  },
+  {
+   "id": 5,
+   "parent": 4,
+   "name": "pantalla",
+   "pos": [0, -0.0045, 0.016],
+   "shape": "box",
+   "dims": [0.305, 0.002, 0.185],
+   "color": "#8fc3de",
+   "joinOutline": true
+  }
+ ]
+}

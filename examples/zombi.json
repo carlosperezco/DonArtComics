@@ -1,0 +1,1012 @@
+{
+ "title": "¡Namasté, zombi!",
+ "author": "Carlos N. Perez Montenegro",
+ "style": "tinta-color",
+ "cover": {
+  "panel": {"scene": 14, "fovDeg": 34, "eye": [0.25, -4.7, 1.35], "target": [0, 0.3, 1.42]},
+  "texts": [
+   {"balloon": "none", "text": "¡NAMASTÉ,", "box": [10, 12, 148, 5], "size": 74, "color": "#b98cf0", "line": "#2a1c48", "lineWidth": 2.2, "angle": -3, "font": "Bangers"},
+   {"balloon": "none", "text": "ZOMBI!", "box": [24, 42, 122, 5], "size": 86, "color": "#a8d86a", "line": "#22381c", "lineWidth": 2.4, "angle": -3, "font": "Bangers"},
+   {"balloon": "caption", "text": "Yoga, pilates, salsa… y visita inesperada", "box": [34, 240, 100, 5], "size": 12, "align": 1}
+  ]
+ },
+ "back": {
+  "panel": {"scene": 15, "fovDeg": 38, "eye": [0.3, -6.0, 1.9], "target": [0.08, 2.5, 1.75]},
+  "texts": [
+   {
+    "balloon": "caption",
+    "text": "Lucía enseña yoga. Marcos, pilates. Yamila y Rubén, salsa. Comparten sala, espejo y muy poca paciencia… hasta que se apunta alguien más.",
+    "box": [24, 20, 120, 5],
+    "size": 14,
+    "align": 1
+   },
+   {"balloon": "caption", "text": "Cómic de ejemplo hecho con DonArt Comics Maker", "box": [44, 243, 80, 5], "size": 9, "align": 1}
+  ]
+ },
+ "scenes": [
+  {
+   "name": "Tres clases",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/esterilla", "name": "Esterilla de Lucía", "pos": [0.15, -0.5, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/instructora-yoga",
+     "name": "Lucía",
+     "pos": [0.15, -0.5, 0],
+     "euler": [0, 0, 0],
+     "pose": "yoga-arbol",
+     "face": "ojos-cerrados",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de Inés", "pos": [-1.05, 1.5, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/alumna-mayor",
+     "name": "Inés",
+     "pos": [-1.05, 1.5, 0],
+     "euler": [0, 0, 0],
+     "pose": "yoga-arbol",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de Tomás", "pos": [1.35, 1.5, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/alumno-barriga",
+     "name": "Tomás",
+     "pos": [1.35, 1.5, 0],
+     "euler": [0, 0, 0],
+     "pose": "yoga-arbol",
+     "face": "nervioso",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de Noa", "pos": [-2.0, -0.75, 0.0], "euler": [0, 0, 90]},
+    {
+     "asset": "characters/alumna-joven",
+     "name": "Noa",
+     "pos": [-2.1, -0.75, 0],
+     "euler": [0, 0, 90],
+     "pose": "pilates-cien",
+     "face": "esfuerzo",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/reformer-pilates", "name": "Reformer", "pos": [-4.4, 1.9, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/instructor-pilates",
+     "name": "Marcos",
+     "pos": [-2.95, 0.9, 0],
+     "euler": [0, 0, 20],
+     "pose": "brazos-en-jarras",
+     "face": "serio",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/bailarin-salsa",
+     "name": "Rubén",
+     "pos": [2.65, 0.1, 0],
+     "euler": [0, 0, 80],
+     "pose": "salsa-el",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/bailarina-salsa",
+     "name": "Yamila",
+     "pos": [3.27, 0.2, 0],
+     "euler": [0, 0, -100],
+     "pose": "salsa-ella",
+     "face": "alegria",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "Respirad",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/esterilla", "name": "Esterilla de Lucía", "pos": [0, 0, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/instructora-yoga",
+     "name": "Lucía",
+     "pos": [0, 0, 0],
+     "euler": [0, 0, 8],
+     "pose": "yoga-loto",
+     "face": "ojos-cerrados",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de Tomás", "pos": [1.1, 1.7, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/alumno-barriga",
+     "name": "Tomás",
+     "pos": [1.1, 1.7, 0],
+     "euler": [0, 0, -10],
+     "pose": "yoga-arbol",
+     "face": "miedo",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de Inés", "pos": [-1.2, 1.8, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/alumna-mayor",
+     "name": "Inés",
+     "pos": [-1.2, 1.8, 0],
+     "euler": [0, 0, 10],
+     "pose": "yoga-loto",
+     "face": "ojos-cerrados",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "Un, dos, tres",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/bailarin-salsa",
+     "name": "Rubén",
+     "pos": [3.9, 0.5, 0],
+     "euler": [0, 0, 80],
+     "pose": "salsa-el",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/bailarina-salsa",
+     "name": "Yamila",
+     "pos": [4.52, 0.6, 0],
+     "euler": [0, 0, -100],
+     "pose": "salsa-ella",
+     "face": "risa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/instructor-pilates",
+     "name": "Marcos",
+     "pos": [3.05, 2.2, 0],
+     "euler": [0, 0, 45],
+     "pose": "explicar",
+     "face": "enfado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "La puerta",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0], "building": {"open": {"puerta izquierda 1": 1}}},
+    {
+     "asset": "characters/zombi-oficina",
+     "name": "ZO",
+     "pos": [-6.0, -0.25, 0],
+     "euler": [0, 0, 78],
+     "pose": "zombi-andando",
+     "face": "atonito",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-abuela",
+     "name": "ZA",
+     "pos": [-6.35, 0.62, 0],
+     "euler": [0, 0, 70],
+     "pose": "zombi-tambaleo",
+     "face": "cansado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-corredora",
+     "name": "ZC",
+     "pos": [-5.3, 1.3, 0],
+     "euler": [0, 0, 60],
+     "pose": "zombi-tambaleo",
+     "face": "gritando",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/instructor-pilates",
+     "name": "Marcos",
+     "pos": [-3.5, 0.75, 0],
+     "euler": [0, 0, -80],
+     "pose": "senalando",
+     "face": "enfado",
+     "hand_izq": "relajada",
+     "hand_der": "senalando"
+    }
+   ]
+  },
+  {
+   "name": "Desastre postural",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0], "building": {"open": {"puerta izquierda 1": 1}}},
+    {
+     "asset": "characters/zombi-oficina",
+     "name": "ZO",
+     "pos": [-4.9, 0, 0],
+     "euler": [0, 0, 40],
+     "pose": "zombi-andando",
+     "face": "atonito",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-abuela",
+     "name": "ZA",
+     "pos": [-5.7, 0.7, 0],
+     "euler": [0, 0, 40],
+     "pose": "zombi-tambaleo",
+     "face": "gritando",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-corredora",
+     "name": "ZC",
+     "pos": [-4.1, 0.9, 0],
+     "euler": [0, 0, 20],
+     "pose": "zombi-tambaleo",
+     "face": "cansado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/instructor-pilates",
+     "name": "Marcos",
+     "pos": [-3.55, -0.15, 0],
+     "euler": [0, 0, -70],
+     "pose": "pensativo",
+     "face": "desconfiado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "Pánico",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/alumna-joven",
+     "name": "Noa",
+     "pos": [1.0, 0.0, 0],
+     "euler": [0, 0, 60],
+     "pose": "correr-mirando-atras",
+     "face": "horrorizado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/alumno-barriga",
+     "name": "Tomás",
+     "pos": [-0.1, 0.5, 0],
+     "euler": [0, 0, 40],
+     "pose": "corriendo",
+     "face": "gritando",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/bailarin-salsa",
+     "name": "Rubén",
+     "pos": [2.1, 1.2, 0],
+     "euler": [0, 0, 20],
+     "pose": "asustado",
+     "face": "miedo",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/bailarina-salsa",
+     "name": "Yamila",
+     "pos": [2.75, 0.9, 0],
+     "euler": [0, 0, -10],
+     "pose": "cubrirse",
+     "face": "horrorizado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi",
+     "name": "ZZ",
+     "pos": [-1.9, 1.5, 0],
+     "euler": [0, 0, 75],
+     "pose": "zombi-andando",
+     "face": "atonito",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-oficina",
+     "name": "ZO",
+     "pos": [-2.4, 0.6, 0],
+     "euler": [0, 0, 80],
+     "pose": "zombi-andando",
+     "face": "gritando",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "La orden",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/instructora-yoga",
+     "name": "Lucía",
+     "pos": [0, 0, 0],
+     "euler": [0, 0, 10],
+     "pose": "brazos-arriba",
+     "face": "gritando",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/alumna-mayor",
+     "name": "Inés",
+     "pos": [-0.85, 0.9, 0],
+     "euler": [0, 0, 20],
+     "pose": "asustado",
+     "face": "miedo",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/alumno-barriga",
+     "name": "Tomás",
+     "pos": [1.0, 1.0, 0],
+     "euler": [0, 0, -15],
+     "pose": "cubrirse",
+     "face": "horrorizado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "Shavasana",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/esterilla", "name": "Esterilla de Lucía", "pos": [0.0, -0.9, 0.0], "euler": [0, 0, 176]},
+    {
+     "asset": "characters/instructora-yoga",
+     "name": "Lucía",
+     "pos": [0.0, -0.9, 0.012],
+     "euler": [0, 0, 176],
+     "pose": "tumbado",
+     "face": "ojos-cerrados",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de Tomás", "pos": [1.3, -0.7, 0.0], "euler": [0, 0, 186]},
+    {
+     "asset": "characters/alumno-barriga",
+     "name": "Tomás",
+     "pos": [1.3, -0.7, 0.012],
+     "euler": [0, 0, 186],
+     "pose": "tumbado",
+     "face": "nervioso",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de Inés", "pos": [-1.35, -0.8, 0.0], "euler": [0, 0, 182]},
+    {
+     "asset": "characters/alumna-mayor",
+     "name": "Inés",
+     "pos": [-1.35, -0.8, 0.012],
+     "euler": [0, 0, 182],
+     "pose": "tumbado",
+     "face": "ojos-cerrados",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de Noa", "pos": [-2.7, -0.6, 0.0], "euler": [0, 0, 170]},
+    {
+     "asset": "characters/alumna-joven",
+     "name": "Noa",
+     "pos": [-2.7, -0.6, 0.012],
+     "euler": [0, 0, 170],
+     "pose": "tumbado",
+     "face": "miedo",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de Marcos", "pos": [2.7, -0.6, 0.0], "euler": [0, 0, 176]},
+    {
+     "asset": "characters/instructor-pilates",
+     "name": "Marcos",
+     "pos": [2.7, -0.6, 0.012],
+     "euler": [0, 0, 176],
+     "pose": "tumbado",
+     "face": "serio",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-oficina",
+     "name": "ZO",
+     "pos": [-0.7, 1.1, 0],
+     "euler": [0, 0, 10],
+     "pose": "zombi-confuso",
+     "face": "confundido",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-corredora",
+     "name": "ZC",
+     "pos": [2.0, 1.2, 0],
+     "euler": [0, 0, -15],
+     "pose": "zombi-confuso",
+     "face": "duda",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-abuela",
+     "name": "ZA",
+     "pos": [-2.1, 1.3, 0],
+     "euler": [0, 0, 15],
+     "pose": "zombi-tambaleo",
+     "face": "confundido",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi",
+     "name": "ZZ",
+     "pos": [0.75, 1.9, 0],
+     "euler": [0, 0, -5],
+     "pose": "zombi-confuso",
+     "face": "atonito",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "No respiro",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/esterilla", "name": "Esterilla de Tomás", "pos": [0, 0, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/alumno-barriga",
+     "name": "Tomás",
+     "pos": [0, 0, 0.012],
+     "euler": [0, 0, 0],
+     "pose": "tumbado",
+     "face": "nervioso",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-abuela",
+     "name": "ZA",
+     "pos": [0.95, 0.25, 0],
+     "euler": [0, 0, -78],
+     "pose": "zombi-tambaleo",
+     "face": "atonito",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "El botón",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/bailarin-salsa",
+     "name": "Rubén",
+     "pos": [5.35, 2.75, 0],
+     "euler": [0, 0, 150],
+     "pose": "en-el-suelo-codo",
+     "face": "avergonzado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/bailarina-salsa",
+     "name": "Yamila",
+     "pos": [4.3, 2.3, 0],
+     "euler": [0, 0, 175],
+     "pose": "tumbado",
+     "face": "horrorizado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "El ritmo",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/zombi-oficina",
+     "name": "ZO",
+     "pos": [0, 0, 0],
+     "euler": [0, 0, 8],
+     "pose": "zombi-bailando",
+     "face": "sorpresa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-abuela",
+     "name": "ZA",
+     "pos": [-1.0, 0.9, 0],
+     "euler": [0, 0, 15],
+     "pose": "zombi-bailando",
+     "face": "ilusionado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-corredora",
+     "name": "ZC",
+     "pos": [1.05, 0.8, 0],
+     "euler": [0, 0, -15],
+     "pose": "zombi-bailando",
+     "face": "sorpresa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "Salsa para todos",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/bailarin-salsa",
+     "name": "Rubén",
+     "pos": [-0.55, -0.6, 0],
+     "euler": [0, 0, 80],
+     "pose": "salsa-el",
+     "face": "risa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-abuela",
+     "name": "ZA",
+     "pos": [0.08, -0.5, 0],
+     "euler": [0, 0, -100],
+     "pose": "salsa-ella",
+     "face": "alegria",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/bailarina-salsa",
+     "name": "Yamila",
+     "pos": [1.5, -0.2, 0],
+     "euler": [0, 0, 15],
+     "pose": "salsa-vuelta",
+     "face": "risa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-oficina",
+     "name": "ZO",
+     "pos": [2.35, 0.3, 0],
+     "euler": [0, 0, -20],
+     "pose": "zombi-bailando",
+     "face": "ilusionado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/alumno-barriga",
+     "name": "Tomás",
+     "pos": [-1.75, -0.1, 0],
+     "euler": [0, 0, 20],
+     "pose": "salsa-solo",
+     "face": "alegria",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-corredora",
+     "name": "ZC",
+     "pos": [0.42, 2.3, 0],
+     "euler": [0, 0, 0],
+     "pose": "zombi-bailando",
+     "face": "sorpresa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/alumna-mayor",
+     "name": "Inés",
+     "pos": [0.9, 1.2, 0],
+     "euler": [0, 0, 0],
+     "pose": "salsa-solo",
+     "face": "alegria",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/alumna-joven",
+     "name": "Noa",
+     "pos": [-1.75, 1.7, 0],
+     "euler": [0, 0, 10],
+     "pose": "salsa-vuelta",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi",
+     "name": "ZZ",
+     "pos": [-1.05, 1.3, 0],
+     "euler": [0, 0, 5],
+     "pose": "zombi-bailando",
+     "face": "ilusionado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "El que te quede",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/esterilla", "name": "Esterilla de ZO", "pos": [0, 0, 0.0], "euler": [0, 0, -42]},
+    {
+     "asset": "characters/zombi-oficina",
+     "name": "ZO",
+     "pos": [0.05, 0.05, 0.012],
+     "euler": [0, 0, -42],
+     "pose": "pilates-plancha",
+     "face": "esfuerzo",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/instructor-pilates",
+     "name": "Marcos",
+     "pos": [-0.62, 1.05, 0],
+     "euler": [0, 0, 15],
+     "pose": "senalando",
+     "face": "gritando",
+     "hand_izq": "relajada",
+     "hand_der": "senalando"
+    }
+   ]
+  },
+  {
+   "name": "Soltad",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/esterilla", "name": "Esterilla de Lucía", "pos": [0, -0.4, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/instructora-yoga",
+     "name": "Lucía",
+     "pos": [0, -0.4, 0],
+     "euler": [0, 0, 0],
+     "pose": "yoga-arbol",
+     "face": "ojos-cerrados",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de ZC", "pos": [-0.95, 0.5, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/zombi-corredora",
+     "name": "ZC",
+     "pos": [-0.95, 0.5, 0],
+     "euler": [0, 0, 8],
+     "pose": "yoga-arbol",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada",
+     "body": {"missing": ["brazo_izq"]}
+    },
+    {"asset": "objects/brazo-zombi", "name": "Brazo", "pos": [-0.5, 0.0, 0], "euler": [0, 0, 70]},
+    {"asset": "objects/esterilla", "name": "Esterilla de ZZ", "pos": [1.05, 0.9, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/zombi",
+     "name": "ZZ",
+     "pos": [1.05, 0.9, 0],
+     "euler": [0, 0, -8],
+     "pose": "yoga-arbol",
+     "face": "sorpresa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla", "name": "Esterilla de ZA", "pos": [0.0, 1.9, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/zombi-abuela",
+     "name": "ZA",
+     "pos": [0.0, 1.9, 0],
+     "euler": [0, 0, 0],
+     "pose": "yoga-arbol",
+     "face": "ojos-cerrados",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "Portada",
+   "skyTop": "#9cc4dc",
+   "skyBottom": "#e2eef2",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.75, 0.8]}],
+   "instances": [
+    {"asset": "objects/gimnasio", "name": "Sala", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/esterilla", "name": "Esterilla de Lucía", "pos": [0, 0, 0.0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/instructora-yoga",
+     "name": "Lucía",
+     "pos": [0, 0, 0],
+     "euler": [0, 0, 0],
+     "pose": "yoga-arbol",
+     "face": "ojos-cerrados",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-oficina",
+     "name": "ZO",
+     "pos": [-0.95, 1.0, 0],
+     "euler": [0, 0, 18],
+     "pose": "zombi-andando",
+     "face": "atonito",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-corredora",
+     "name": "ZC",
+     "pos": [0.98, 1.05, 0],
+     "euler": [0, 0, -18],
+     "pose": "zombi-andando",
+     "face": "gritando",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-abuela",
+     "name": "ZA",
+     "pos": [-0.45, 2.0, 0],
+     "euler": [0, 0, 8],
+     "pose": "zombi-andando",
+     "face": "cansado",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi",
+     "name": "ZZ",
+     "pos": [0.55, 2.1, 0],
+     "euler": [0, 0, -8],
+     "pose": "zombi-tambaleo",
+     "face": "atonito",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla-enrollada", "name": "Rollo", "pos": [-0.75, -0.5, 0], "euler": [0, 0, 25]}
+   ]
+  },
+  {
+   "name": "De vuelta a casa",
+   "skyTop": "#1d2350",
+   "skyBottom": "#e8875a",
+   "lights": [{"name": "Sol", "toLight": [-0.5, 0.8, 0.45]}],
+   "lamps": true,
+   "instances": [
+    {"asset": "objects/calle-asfalto", "name": "Calle", "pos": [0, 0, 0], "euler": [0, 0, 90]},
+    {"asset": "objects/edificio-pisos", "name": "Pisos", "pos": [-14, 16, 0], "euler": [0, 0, 90]},
+    {"asset": "objects/edificio-tienda", "name": "Tienda", "pos": [13, 14, 0], "euler": [0, 0, -90]},
+    {"asset": "objects/edificio-apartamentos", "name": "Bloque", "pos": [-15, 38, 0], "euler": [0, 0, 90]},
+    {"asset": "objects/edificio-pisos", "name": "Pisos 2", "pos": [15, 34, 0], "euler": [0, 0, -90]},
+    {"asset": "objects/farola", "name": "Farola", "pos": [-5.6, 4, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/farola", "name": "Farola 2", "pos": [5.6, 12, 0], "euler": [0, 0, 180]},
+    {
+     "asset": "characters/zombi-oficina",
+     "name": "ZO",
+     "pos": [-0.9, 0.2, 0],
+     "euler": [0, 0, 176],
+     "pose": "zombi-andando",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-abuela",
+     "name": "ZA",
+     "pos": [0.1, 0.0, 0],
+     "euler": [0, 0, 182],
+     "pose": "zombi-andando",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/zombi-corredora",
+     "name": "ZC",
+     "pos": [1.05, 0.3, 0],
+     "euler": [0, 0, 186],
+     "pose": "zombi-andando",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/esterilla-enrollada", "name": "Rollo 1", "pos": [0, 0, 0], "euler": [0, 0, 0], "hold": "ZO"},
+    {"asset": "objects/esterilla-enrollada", "name": "Rollo 2", "pos": [0, 0, 0], "euler": [0, 0, 0], "hold": "ZA", "hand": "izq"},
+    {"asset": "objects/esterilla-enrollada", "name": "Rollo 3", "pos": [0, 0, 0], "euler": [0, 0, 0], "hold": "ZC"}
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "rows": 3,
+   "cols": 1,
+   "panels": [
+    {"scene": 0, "fovDeg": 36, "eye": [0.35, -7.6, 2.35], "target": [0.1, 0.6, 1.12], "points": [10, 10, 158.28, 10, 158.28, 118, 10, 118]},
+    {"scene": 1, "fovDeg": 36, "eye": [0.4, -3.9, 1.4], "target": [0.08, 0.4, 0.98], "points": [10, 122, 82, 122, 82, 250.35, 10, 250.35]},
+    {"scene": 2, "fovDeg": 36, "eye": [3.5, -4.0, 1.7], "target": [3.86, 0.9, 1.25], "points": [86, 122, 158.28, 122, 158.28, 250.35, 86, 250.35]}
+   ],
+   "texts": [
+    {"balloon": "caption", "text": "Martes, siete de la tarde. Una sala, tres clases y muy poca paciencia.", "box": [14, 14, 66, 5]},
+    {"balloon": "speech", "text": "Inspirad… El mundo exterior no existe.", "box": [14, 126, 46, 5], "tail": [38.97, 172.84]},
+    {"balloon": "speech", "text": "¡Un, dos, tres…!", "box": [116, 126, 38, 5], "tail": [146.98, 169.78]},
+    {"balloon": "speech", "text": "¡Aquí hay gente contando abdominales!", "box": [88, 143, 34, 5], "tail": [96.55, 166.25]}
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 1,
+   "panels": [
+    {"scene": 3, "fovDeg": 44, "eye": [-1.7, -3.0, 1.9], "target": [-5.0, 0.35, 1.2], "points": [10, 10, 158.28, 10, 158.28, 98, 10, 98]},
+    {"scene": 4, "fovDeg": 32, "eye": [-4.1, -3.9, 1.6], "target": [-4.35, 0.3, 1.42], "points": [10, 102, 158.28, 102, 158.28, 172, 10, 172]},
+    {
+     "scene": 5,
+     "fovDeg": 40,
+     "eye": [0.5, -4.4, 1.4],
+     "target": [0.35, 0.6, 1.05],
+     "points": [10, 176, 90, 176, 90, 250.35, 10, 250.35],
+     "effect": {"type": "speed", "angle": 4, "density": 0.35, "width": 0.5}
+    },
+    {
+     "scene": 6,
+     "fovDeg": 46,
+     "eye": [0.3, -3.2, 1.3],
+     "target": [0.02, 0.3, 1.62],
+     "points": [94, 176, 158.28, 176, 158.28, 250.35, 94, 250.35],
+     "effect": {"type": "focus", "at": [0.5, 0.45], "clear": 0.95, "density": 0.4, "width": 0.55}
+    }
+   ],
+   "texts": [
+    {
+     "balloon": "none",
+     "text": "¡POM! ¡POM! ¡CRAC!",
+     "box": [14, 16, 66, 5],
+     "size": 30,
+     "color": "#ffffff",
+     "line": "#a3201c",
+     "lineWidth": 1.2,
+     "angle": -5,
+     "font": "Bangers"
+    },
+    {"balloon": "speech", "text": "¡Llegáis tarde! ¡Y sin toalla!", "box": [112, 14, 40, 5], "tail": [120.77, 39.73]},
+    {"balloon": "speech", "text": "Graaaa…", "box": [38, 106, 24, 5], "tail": [58.9, 127.97]},
+    {"balloon": "speech", "text": "Esos hombros… Un desastre postural.", "box": [116, 105, 38, 5], "tail": [110.63, 127.03]},
+    {"balloon": "shout", "text": "¡¡ZOMBIS!!", "box": [40, 180, 36, 5], "tail": [45.72, 199.14]},
+    {"balloon": "shout", "text": "¡Postura del cadáver! ¡TODOS AL SUELO!", "box": [98, 179, 54, 5], "tail": [125.44, 210.51]}
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 1,
+   "panels": [
+    {"scene": 7, "fovDeg": 36, "eye": [0.2, -6.3, 3.0], "target": [0.0, 0.45, 0.78], "points": [10, 10, 158.28, 10, 158.28, 98, 10, 98]},
+    {"scene": 8, "fovDeg": 42, "eye": [-1.2, 0.5, 1.75], "target": [0.12, 0.62, 0.35], "points": [10, 102, 78, 102, 78, 172, 10, 172]},
+    {"scene": 9, "fovDeg": 40, "eye": [3.3, -0.7, 2.2], "target": [5.05, 2.7, 0.55], "points": [82, 102, 158.28, 102, 158.28, 172, 82, 172]},
+    {"scene": 10, "fovDeg": 33, "eye": [0.15, -3.6, 1.5], "target": [0.0, 0.2, 1.24], "points": [10, 176, 158.28, 176, 158.28, 250.35, 10, 250.35]}
+   ],
+   "texts": [
+    {"balloon": "caption", "text": "En yoga se llama shavasana. Para un zombi, es una sala llena de compañeros.", "box": [14, 14, 72, 5]},
+    {"balloon": "speech", "text": "¿Graa?", "box": [136, 17, 18, 5], "tail": [126.09, 34.24]},
+    {"balloon": "thought", "text": "No respiro. No respiro. No respiro.", "box": [13, 105, 42, 5], "tail": [36.55, 136.0]},
+    {
+     "balloon": "none",
+     "text": "¡CHAN, CHACACHÁN!",
+     "box": [88, 109, 66, 5],
+     "size": 24,
+     "color": "#ffd21f",
+     "line": "#7a1552",
+     "lineWidth": 1.2,
+     "angle": -4,
+     "font": "Bangers"
+    },
+    {"balloon": "speech", "text": "¡Rubén, el botón!", "box": [85, 124, 30, 5], "tail": [111.47, 153.56]},
+    {"balloon": "speech", "text": "¿Gra?", "box": [50, 180, 16, 5], "tail": [77.01, 199.88]},
+    {"balloon": "speech", "text": "¿Gra, gra?", "box": [20, 186, 24, 5], "tail": [49.52, 205.5]},
+    {"balloon": "shout", "text": "¡GRA, GRA, GRA!", "box": [116, 179, 36, 5], "tail": [118.15, 202.41]}
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 1,
+   "panels": [
+    {"scene": 11, "fovDeg": 34, "eye": [0.3, -6.4, 1.8], "target": [0.2, 0.3, 1.12], "points": [10, 10, 158.28, 10, 158.28, 122, 10, 122]},
+    {"scene": 12, "fovDeg": 37, "eye": [-0.35, -4.0, 1.45], "target": [0.05, 0.3, 0.92], "points": [10, 126, 80, 126, 80, 250.35, 10, 250.35]},
+    {"scene": 13, "fovDeg": 34, "eye": [0.2, -6.0, 1.7], "target": [0.0, 0.3, 1.08], "points": [84, 126, 158.28, 126, 158.28, 250.35, 84, 250.35]}
+   ],
+   "texts": [
+    {
+     "balloon": "none",
+     "text": "¡UN, DOS, TRES…!",
+     "box": [14, 17, 72, 5],
+     "size": 34,
+     "color": "#ffd21f",
+     "line": "#7a1552",
+     "lineWidth": 1.2,
+     "angle": -3,
+     "font": "Bangers"
+    },
+    {"balloon": "shout", "text": "¡GRA, GRA, GRA!", "box": [112, 15, 38, 5], "tail": [141.19, 48.52]},
+    {"balloon": "speech", "text": "¡Aprieta el abdomen! El que te quede.", "box": [14, 130, 46, 5], "tail": [21.32, 152.11]},
+    {"balloon": "speech", "text": "Soltad todo lo que ya no necesitáis.", "box": [88, 130, 44, 5], "tail": [118.93, 170.03]},
+    {"balloon": "none", "text": "¡PLOF!", "box": [86, 214, 22, 5], "size": 18, "color": "#ffffff", "line": "#4a5a3a", "lineWidth": 1, "angle": -8, "font": "Bangers"},
+    {"balloon": "caption", "text": "Desde entonces, los martes hay lista de espera.", "box": [88, 236.35, 48, 5]},
+    {"balloon": "caption", "text": "FIN", "box": [142.28, 240.85, 13, 5]}
+   ]
+  }
+ ]
+}

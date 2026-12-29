@@ -1,0 +1,7 @@
+{"name": "Cuernos de diablo", "group": "Fantasía", "layer": 66, "color": "#3a2226", "parts": [
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.052, 0.04494, 0.06], "pos": [0.165, -0.12, 0.33], "euler": [18.83333, 32.83333, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.04494, 0.0376, 0.06], "pos": [0.19579, -0.13937, 0.37772], "euler": [16.5, 22.5, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.0376, 0.02987, 0.06], "pos": [0.21781, -0.15641, 0.43087], "euler": [14.16667, 12.16667, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.02987, 0.02159, 0.06], "pos": [0.23007, -0.17109, 0.48773], "euler": [11.83333, 1.83333, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.02159, 0.0124, 0.06], "pos": [0.23195, -0.1834, 0.54643], "euler": [9.5, -8.5, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.0124, 0.0, 0.06], "pos": [0.2232, -0.1933, 0.60496], "euler": [7.16667, -18.83333, 0], "segments": 16, "both": true, "shine": 0.4}]}

@@ -1,0 +1,8 @@
+{
+ "name": "Un solo arete",
+ "group": "Gafas y joyas",
+ "layer": 70,
+ "color": "#d8b04a",
+ "shine": 0.95,
+ "parts": [{"bone": "cabeza", "shape": "torus", "dims": [0.04, 0.008, 0], "pos": [0.012, 0, -0.038], "euler": [0, 90, 0], "anchor": "lobulo", "side": "izq"}]
+}

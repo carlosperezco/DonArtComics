@@ -1,0 +1,13 @@
+{"name": "Pupitre con silla", "kind": "object", "group": "Interiores / Oficina, escuela y hospital", "nodes": [
+  {"id": 1, "name": "tablero", "pos": [0, -0.05, 0.66], "shape": "box", "dims": [0.66, 0.48, 0.03], "color": "#a5733f", "pattern": "madera"},
+  {"id": 2, "name": "cajón", "pos": [0, -0.02, 0.55], "shape": "box", "dims": [0.58, 0.38, 0.1], "color": "#7f8a94"},
+  {"id": 3, "name": "pata 1", "pos": [0.29, 0.14, 0], "shape": "cylinder", "dims": [0.014, 0.014, 0.66], "color": "#b9bec4", "segments": 28, "shine": 0.6},
+  {"id": 4, "name": "pata 2", "pos": [0.29, -0.24, 0], "shape": "cylinder", "dims": [0.014, 0.014, 0.66], "color": "#b9bec4", "segments": 28, "shine": 0.6},
+  {"id": 5, "name": "pata 3", "pos": [-0.29, 0.14, 0], "shape": "cylinder", "dims": [0.014, 0.014, 0.66], "color": "#b9bec4", "segments": 28, "shine": 0.6},
+  {"id": 6, "name": "pata 4", "pos": [-0.29, -0.24, 0], "shape": "cylinder", "dims": [0.014, 0.014, 0.66], "color": "#b9bec4", "segments": 28, "shine": 0.6},
+  {"id": 7, "name": "asiento", "pos": [0, 0.52, 0.4], "shape": "box", "dims": [0.38, 0.36, 0.022], "color": "#a5733f", "pattern": "madera"},
+  {"id": 8, "name": "respaldo", "pos": [0, 0.71, 0.58], "shape": "box", "dims": [0.38, 0.022, 0.2], "color": "#a5733f", "euler": [-8, 0, 0], "pattern": "madera"},
+  {"id": 9, "name": "pata trasera", "pos": [0.17, 0.68, 0], "shape": "cylinder", "dims": [0.012, 0.012, 0.76], "color": "#b9bec4", "segments": 28, "shine": 0.6},
+  {"id": 10, "name": "pata delantera", "pos": [0.17, 0.36, 0], "shape": "cylinder", "dims": [0.012, 0.012, 0.4], "color": "#b9bec4", "segments": 28, "shine": 0.6},
+  {"id": 11, "name": "pata trasera 2", "pos": [-0.17, 0.68, 0], "shape": "cylinder", "dims": [0.012, 0.012, 0.76], "color": "#b9bec4", "segments": 28, "shine": 0.6},
+  {"id": 12, "name": "pata delantera 2", "pos": [-0.17, 0.36, 0], "shape": "cylinder", "dims": [0.012, 0.012, 0.4], "color": "#b9bec4", "segments": 28, "shine": 0.6}]}

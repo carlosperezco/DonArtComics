@@ -1,0 +1,14 @@
+{
+ "name": "Árbol seco",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 7,
+   "alto": 8,
+   "copa": 7,
+   "tronco": 0.5
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{"name": "Banco de calle", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "banco"}, 
+  {"id": 2, "parent": 1, "name": "tabla 1", "pos": [0, -0.2, 0.44], "shape": "box", "dims": [1.8, 0.11, 0.04], "color": "#8d5f38", "pattern": "madera"}, 
+  {"id": 3, "parent": 1, "name": "tabla 2", "pos": [0, -0.07, 0.44], "shape": "box", "dims": [1.8, 0.11, 0.04], "color": "#8d5f38", "pattern": "madera"}, 
+  {"id": 4, "parent": 1, "name": "tabla 3", "pos": [0, 0.06, 0.44], "shape": "box", "dims": [1.8, 0.11, 0.04], "color": "#8d5f38", "pattern": "madera"}, 
+  {"id": 5, "parent": 1, "name": "tabla 4", "pos": [0, 0.19, 0.44], "shape": "box", "dims": [1.8, 0.11, 0.04], "color": "#8d5f38", "pattern": "madera"}, 
+  {"id": 6, "parent": 1, "name": "respaldo 1", "pos": [0, 0.28, 0.6], "shape": "box", "dims": [1.8, 0.04, 0.11], "color": "#8d5f38", "pattern": "madera", "euler": [-12, 0, 0]}, 
+  {"id": 7, "parent": 1, "name": "respaldo 2", "pos": [0, 0.31000000000000005, 0.74], "shape": "box", "dims": [1.8, 0.04, 0.11], "color": "#8d5f38", "pattern": "madera", "euler": [-12, 0, 0]}, 
+  {"id": 8, "parent": 1, "name": "respaldo 3", "pos": [0, 0.34, 0.88], "shape": "box", "dims": [1.8, 0.04, 0.11], "color": "#8d5f38", "pattern": "madera", "euler": [-12, 0, 0]}, 
+  {"id": 9, "parent": 1, "name": "pata 0.75", "pos": [0.75, 0, 0], "shape": "box", "dims": [0.06, 0.5, 0.44], "color": "#3b4247"}, 
+  {"id": 10, "parent": 1, "name": "soporte 0.75", "pos": [0.75, 0.29, 0.42], "shape": "box", "dims": [0.06, 0.05, 0.56], "color": "#3b4247", "euler": [-12, 0, 0]}, 
+  {"id": 11, "parent": 1, "name": "pata -0.75", "pos": [-0.75, 0, 0], "shape": "box", "dims": [0.06, 0.5, 0.44], "color": "#3b4247"}, 
+  {"id": 12, "parent": 1, "name": "soporte -0.75", "pos": [-0.75, 0.29, 0.42], "shape": "box", "dims": [0.06, 0.05, 0.56], "color": "#3b4247", "euler": [-12, 0, 0]}
+ ]}

@@ -1,0 +1,15 @@
+{
+ "name": "Ciprés",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 3,
+   "alto": 9,
+   "copa": 1.9,
+   "tronco": 0.3,
+   "copa_base": 0.07
+  }
+ }
+}

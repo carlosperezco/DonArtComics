@@ -1,0 +1,10 @@
+{
+ "name": "Noa",
+ "kind": "character", "group": "Gimnasio",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 166, "edad": 23, "sexo": 1, "imc": 20, "musculo": 0.45, "pecho": 0.75},
+  "colors": {"piel": "#c98d62", "pelo": "#241a1c", "ojos": "#5c4028"},
+  "wear": ["clothes/pelo-bob", {"use": "clothes/mallas", "color": "#1f5f6b"}, {"use": "clothes/camiseta-tirantes", "color": "#f07a4a"}]
+ }
+}

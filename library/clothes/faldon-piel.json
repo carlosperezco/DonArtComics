@@ -1,0 +1,11 @@
+{
+ "name": "Faldón de piel",
+ "group": "Armadura y guerreros",
+ "slot": "piernas",
+ "layer": 12,
+ "color": "#6b4a30",
+ "pattern": "cuero",
+ "thick": 0.012,
+ "cover": [["cadera", 0.0, 0.2], ["torso", 0.0, 0.2]],
+ "skirt": {"from": -0.1, "to": 0.34, "flare": 1.28, "wave": 0.022}
+}

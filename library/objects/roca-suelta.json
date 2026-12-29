@@ -1,0 +1,9 @@
+{
+ "name": "Roca",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "roca",
+  "params": {}
+ }
+}

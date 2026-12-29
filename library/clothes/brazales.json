@@ -1,0 +1,10 @@
+{
+ "name": "Brazales",
+ "group": "Armadura y guerreros",
+ "layer": 36,
+ "thick": 0.012,
+ "color": "#aeb6c2",
+ "shine": 0.93,
+ "cover": [["antebrazo", 0.1, 0.96]],
+ "add": [{"bone": "antebrazo", "pos": [0, -0.03, 0], "dims": [0.052, 0.05, 0.05], "soft": 0.012}]
+}

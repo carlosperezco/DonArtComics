@@ -1,0 +1,18 @@
+{
+ "name": "Casco abierto",
+ "group": "Armadura y guerreros",
+ "slot": "cabeza",
+ "layer": 60,
+ "area": "cabeza",
+ "color": "#aeb6c2",
+ "shine": 0.93,
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.045, 0.17], "dims": [0.405, 0.485, 0.455], "soft": 0.02},
+  {"bone": "cabeza", "pos": [0, 0.1, -0.12], "dims": [0.385, 0.42, 0.44], "soft": 0.05},
+  {"bone": "cabeza", "pos": [0, 0.05, 0.34], "dims": [0.03, 0.46, 0.34], "soft": 0.03}
+ ],
+ "cut": [
+  {"bone": "cabeza", "shape": "box", "pos": [0, -0.46, -0.27], "dims": [0.235, 0.34, 0.395], "round": 0.25, "soft": 0.02},
+  {"bone": "cabeza", "shape": "box", "pos": [0, 0, -0.66], "dims": [0.8, 0.8, 0.2], "round": 0.1, "soft": 0.02}
+ ]
+}

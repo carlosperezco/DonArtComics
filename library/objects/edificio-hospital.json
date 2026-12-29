@@ -1,0 +1,60 @@
+{
+ "name": "Hospital",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 22,
+   "fondo": 12,
+   "pisos": 5,
+   "alto_piso": 3.4,
+   "tejado": 0,
+   "alero": 0,
+   "pretil": 1,
+   "zocalo": 0.2,
+   "puerta": 2,
+   "puerta_ancho": 2.6,
+   "puerta_alto": 2.6,
+   "ventanas_frente": 7,
+   "ventanas_lados": 4,
+   "ventanas_atras": 7,
+   "ventana_ancho": 1.9,
+   "ventana_alto": 1.6,
+   "ventana_altura": 0.9,
+   "cruceta": 1,
+   "franja": 1,
+   "alfeizar": 0,
+   "alas": 3,
+   "ala_ancho": 7,
+   "ala_fondo": 5,
+   "ala_pisos": 2,
+   "porche": 1,
+   "porche_ancho": 0.35,
+   "porche_fondo": 3.4,
+   "porche_alto": 3.3,
+   "columnas": 2,
+   "rotulo_alto": 1.0,
+   "rotulo_altura": 1.0,
+   "emblema": 1,
+   "emblema_ancho": 2,
+   "emblema_altura": 0.9,
+   "emblema_lado": -0.86
+  },
+  "colors": {
+   "muro": "#f4f5f3",
+   "tejado": "#9aa3a8",
+   "detalle": "#5aa39c",
+   "emblema": "#2f9a78",
+   "rotulo": "#ffffff",
+   "zocalo": "#a9adad",
+   "vigas": "#c9d0d2"
+  },
+  "patterns": {
+   "muro": "",
+   "tejado": "",
+   "zocalo": "",
+   "vigas": ""
+  },
+  "sign": "HOSPITAL"
+ }
+}

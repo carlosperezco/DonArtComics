@@ -1,0 +1,10 @@
+{"name": "Asustando", "rig": "monstruo", "group": "Quieto", "joints": [
+  {"joint": "cuerpo", "swing": [6.0, 0]}, 
+  {"joint": "pecho", "swing": [6.0, 0]}, 
+  {"joint": "cabeza", "swing": [8.0, 0]}, 
+  {"joint": "brazo_izq", "swing": [-20.0, 74]}, 
+  {"joint": "brazo_der", "swing": [-20.0, -74]}, 
+  {"joint": "antebrazo_izq", "swing": [-34.0, 0]}, 
+  {"joint": "antebrazo_der", "swing": [-34.0, 0]}, 
+  {"joint": "mano_izq", "swing": [-30.0, 0]}, 
+  {"joint": "mano_der", "swing": [-30.0, 0]}]}

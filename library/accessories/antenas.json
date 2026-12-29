@@ -1,0 +1,4 @@
+{"name": "Antenas", "group": "Fantasía", "layer": 66, "color": "#3a3f2a", "parts": [
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.014, 0.012, 0.17804], "pos": [0.1, -0.1, 0.36], "euler": [19.69381, 17.35402, 0], "segments": 16, "both": true}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.012, 0.012, 0.16031], "pos": [0.15, -0.16, 0.52], "euler": [29.9356, 30.25644, 0], "segments": 16, "both": true}, 
+  {"bone": "cabeza", "shape": "sphere", "dims": [0.04, 0.04, 0.04], "pos": [0.225, -0.245, 0.66], "both": true}]}

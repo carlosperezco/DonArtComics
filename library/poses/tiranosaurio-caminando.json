@@ -1,0 +1,14 @@
+{"name": "Caminando", "rig": "tiranosaurio", "group": "Moverse", "joints": [
+  {"joint": "cuello", "swing": [6.0, 0]}, 
+  {"joint": "cabeza", "swing": [-4.0, 0]}, 
+  {"joint": "cola2", "swing": [0.0, 6]}, 
+  {"joint": "cola3", "swing": [0.0, 8]}, 
+  {"joint": "cola4", "swing": [0.0, 8]}, 
+  {"joint": "muslo_izq", "swing": [-16.0, 0]}, 
+  {"joint": "muslo_der", "swing": [26.0, 0]}, 
+  {"joint": "pierna_izq", "swing": [-12.0, 0]}, 
+  {"joint": "pierna_der", "swing": [12.98, 0]}, 
+  {"joint": "pata_izq", "swing": [12.49, 0]}, 
+  {"joint": "pata_der", "swing": [-38.97, 0]}, 
+  {"joint": "dedos_izq", "swing": [15.52, 0]}, 
+  {"joint": "dedos_der", "swing": [45.98, 0]}]}

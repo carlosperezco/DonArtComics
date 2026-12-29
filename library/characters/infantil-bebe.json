@@ -1,0 +1,44 @@
+{
+ "name": "Bebé (infantil)",
+ "kind": "character",
+ "group": "Estilo infantil",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "ojos": 1.35,
+   "ojos_forma": 5,
+   "nariz": 0.6,
+   "nariz_ancho": 0.75,
+   "nariz_forma": 3,
+   "labios": 0.7,
+   "boca_ancho": 0.9,
+   "mandibula": 0.9,
+   "menton": 1,
+   "cara": 1.15,
+   "cejas": 0.8,
+   "altura": 80,
+   "edad": 2,
+   "sexo": 0.2,
+   "imc": 19,
+   "musculo": 0,
+   "cm_cabeza": 32,
+   "cm_cuello": 20
+  },
+  "colors": {
+   "piel": "#f6d0b1",
+   "pelo": "#d9a860",
+   "ojos": "#4f78a8"
+  },
+  "wear": [
+   "clothes/pelo-rapado",
+   {
+    "use": "clothes/camiseta",
+    "color": "#8fcbe0"
+   },
+   {
+    "use": "clothes/pantalon-corto",
+    "color": "#f4f1ee"
+   }
+  ]
+ }
+}

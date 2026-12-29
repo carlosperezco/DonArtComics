@@ -1,0 +1,12 @@
+{"name": "Corriendo y mirando atrás", "group": "Moverse", "rig": "humano", "lift": 0.05, "joints": [
+  {"joint": "muslo_izq", "swing": [-58, 0]}, 
+  {"joint": "pantorrilla_izq", "swing": [60, 0]}, 
+  {"joint": "muslo_der", "swing": [30, 0]}, 
+  {"joint": "pantorrilla_der", "swing": [70, 0]}, 
+  {"joint": "brazo_der", "swing": [-44, -6]}, 
+  {"joint": "antebrazo_der", "swing": [-88, 0]}, 
+  {"joint": "brazo_izq", "swing": [40, 8]}, 
+  {"joint": "antebrazo_izq", "swing": [-86, 0]}, 
+  {"joint": "torso", "swing": [12, 0], "twist": 34}, 
+  {"joint": "cuello", "swing": [0, 0], "twist": 30}, 
+  {"joint": "cabeza", "swing": [-4, 0], "twist": 54}]}

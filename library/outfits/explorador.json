@@ -1,0 +1,12 @@
+{
+ "name": "Explorador", "group": "Oficios",
+ "wear": [
+  "clothes/pantalon-cargo",
+  {"use": "clothes/botas-altas", "color": "#5a3b26"},
+  {"use": "clothes/camisa-uniforme", "color": "#c9b88a"},
+  {"use": "clothes/cinturon-fino", "color": "#4a3020"},
+  "clothes/panuelo-cuello",
+  "accessories/mochila",
+  "clothes/sombrero-explorador"
+ ]
+}

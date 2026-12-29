@@ -1,0 +1,20 @@
+{
+ "name": "Salsa: vuelta",
+ "group": "Baile",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [0, 5, 0]},
+  {"joint": "torso", "swing": [-6, -10], "twist": 18},
+  {"joint": "cabeza", "swing": [-6, 8], "twist": -30},
+  {"joint": "brazo_der", "swing": [-10, -168], "twist": 40},
+  {"joint": "antebrazo_der", "swing": [-38, 0]},
+  {"joint": "brazo_izq", "swing": [-20, 72], "twist": -20},
+  {"joint": "antebrazo_izq", "swing": [-34, 0]},
+  {"joint": "muslo_izq", "swing": [-34, 6], "twist": 14},
+  {"joint": "pantorrilla_izq", "swing": [70, 0]},
+  {"joint": "pie_izq", "swing": [40, 0]},
+  {"joint": "muslo_der", "swing": [4, -4]},
+  {"joint": "pantorrilla_der", "swing": [6, 0]},
+  {"joint": "pelo1", "swing": [-20, 40]}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "name": "Cruce de dos calles", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "hormigon", "items": [
+  {"kind": "calle", "name": "Calle mayor", "material": "asfalto", "points": [-40, 0, 40, 0], "width": 9, "walk": 2.6, "lines": true, "endless": true},
+  {"kind": "calle", "name": "Calle menor", "material": "asfalto", "points": [0, -40, 0, 40], "width": 7, "walk": 2.2, "lines": true, "endless": true},
+  {"kind": "paso", "name": "Paso de cebra", "points": [-9, 0]},
+  {"kind": "paso", "name": "Paso de cebra", "points": [9, 0]},
+  {"kind": "paso", "name": "Paso de cebra", "points": [0, -10]},
+  {"kind": "paso", "name": "Paso de cebra", "points": [0, 10]}
+ ]}}
+}

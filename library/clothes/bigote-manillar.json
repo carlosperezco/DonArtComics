@@ -1,0 +1,15 @@
+{
+ "name": "Bigote de manillar",
+ "group": "Barbas y bigotes",
+ "detail": 0.6,
+ "color": "pelo",
+ "flow": "barba", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "shape": "cone", "pos": [0.015, -0.390, -0.250], "to": [0.12, -0.365, -0.285], "dims": [0.022, 0.018, 0.01], "soft": 0.012, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.12, -0.365, -0.285], "to": [0.175, -0.355, -0.292], "dims": [0.018, 0.014, 0.01], "soft": 0.01, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.175, -0.355, -0.292], "to": [0.215, -0.35, -0.262], "dims": [0.014, 0.01, 0.01], "soft": 0.01, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.215, -0.35, -0.262], "to": [0.215, -0.35, -0.225], "dims": [0.01, 0.006, 0.01], "soft": 0.01, "both": true}
+ ],
+ "cut": []
+}

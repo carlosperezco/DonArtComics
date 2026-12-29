@@ -1,0 +1,13 @@
+{"name": "Cuernos de carnero", "group": "Fantasía", "layer": 66, "color": "#8f7b5f", "parts": [
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.075, 0.06996, 0.0875], "pos": [0.21, 0.02, 0.32], "euler": [-18.83333, 70.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.06996, 0.06482, 0.0875], "pos": [0.28782, 0.04825, 0.34832], "euler": [-16.5, 90.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.06482, 0.05958, 0.0875], "pos": [0.37172, 0.0731, 0.34832], "euler": [-14.16667, 110.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.05958, 0.05422, 0.0875], "pos": [0.45144, 0.09451, 0.31931], "euler": [-11.83333, 130.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.05422, 0.04873, 0.0875], "pos": [0.51704, 0.11246, 0.26426], "euler": [-9.5, 150.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.04873, 0.04308, 0.0875], "pos": [0.56019, 0.1269, 0.18952], "euler": [-7.16667, 170.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.04308, 0.03723, 0.0875], "pos": [0.57527, 0.13781, 0.10402], "euler": [-4.83333, -170.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.03723, 0.03114, 0.0875], "pos": [0.56013, 0.14519, 0.01816], "euler": [-2.5, -150.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.03114, 0.02474, 0.0875], "pos": [0.51642, 0.149, -0.05755], "euler": [-0.16667, -130.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.02474, 0.01789, 0.0875], "pos": [0.44939, 0.14926, -0.11379], "euler": [2.16667, -110.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "capsule", "dims": [0.01789, 0.01027, 0.0875], "pos": [0.36723, 0.14595, -0.14369], "euler": [4.5, -90.0, 0], "segments": 16, "both": true, "shine": 0.4}, 
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.01027, 0.0, 0.0875], "pos": [0.28, 0.13908, -0.14369], "euler": [6.83333, -70.0, 0], "segments": 16, "both": true, "shine": 0.4}]}

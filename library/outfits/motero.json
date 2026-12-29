@@ -1,0 +1,10 @@
+{
+ "name": "Motero", "group": "Diario",
+ "wear": [
+  {"use": "clothes/vaqueros", "color": "#2c3444"},
+  "clothes/botas-altas",
+  {"use": "clothes/camiseta", "color": "#1d1f24"},
+  "clothes/cinturon-fino",
+  "clothes/chaqueta-cuero"
+ ]
+}

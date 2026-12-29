@@ -1,0 +1,9 @@
+{
+ "name": "Pelota grande de pilates",
+ "kind": "object",
+ "group": "Gimnasio",
+ "nodes": [
+  {"id": 1, "name": "pelota grande"},
+  {"id": 2, "parent": 1, "name": "pelota", "pos": [0, 0, 0], "shape": "ball", "dims": [0.325, 0.04, 0], "color": "#3aa6a0", "shine": 0.45}
+ ]
+}

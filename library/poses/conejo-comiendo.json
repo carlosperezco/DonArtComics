@@ -1,0 +1,5 @@
+{"name": "Comiendo", "rig": "conejo", "group": "Quieto", "joints": [
+  {"joint": "cuello", "swing": [40.0, 0]}, 
+  {"joint": "cabeza", "swing": [4.0, 0]}, 
+  {"joint": "oreja_izq", "swing": [-20.0, 0]}, 
+  {"joint": "oreja_der", "swing": [-20.0, 0]}]}

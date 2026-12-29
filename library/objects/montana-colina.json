@@ -1,0 +1,16 @@
+{
+ "name": "Colina verde",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "montana",
+  "params": {
+   "tipo": 1,
+   "ancho": 180,
+   "fondo": 130,
+   "alto": 22,
+   "aspereza": 0.6,
+   "nieve": 0
+  }
+ }
+}

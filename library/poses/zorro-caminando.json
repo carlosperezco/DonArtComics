@@ -1,0 +1,18 @@
+{"name": "Caminando", "rig": "zorro", "group": "Moverse", "joints": [
+  {"joint": "cuello", "swing": [6.0, 0]}, 
+  {"joint": "brazo_izq", "swing": [-10.0, 0]}, 
+  {"joint": "brazo_der", "swing": [12.0, 0]}, 
+  {"joint": "antebrazo_izq", "swing": [-7.51, 0]}, 
+  {"joint": "antebrazo_der", "swing": [16.45, 0]}, 
+  {"joint": "pata_del_izq", "swing": [-3.47, 0]}, 
+  {"joint": "pata_del_der", "swing": [-57.75, 0]}, 
+  {"joint": "dedos_del_izq", "swing": [20.98, 0]}, 
+  {"joint": "dedos_del_der", "swing": [69.31, 0]}, 
+  {"joint": "muslo_izq", "swing": [-8.0, 0]}, 
+  {"joint": "muslo_der", "swing": [12.0, 0]}, 
+  {"joint": "pierna_izq", "swing": [-5.08, 0]}, 
+  {"joint": "pierna_der", "swing": [5.76, 0]}, 
+  {"joint": "pata_tra_izq", "swing": [-12.06, 0]}, 
+  {"joint": "pata_tra_der", "swing": [-5.33, 0]}, 
+  {"joint": "dedos_tra_izq", "swing": [25.14, 0]}, 
+  {"joint": "dedos_tra_der", "swing": [17.57, 0]}]}

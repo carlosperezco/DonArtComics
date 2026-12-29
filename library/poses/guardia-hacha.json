@@ -1,0 +1,18 @@
+{
+ "name": "En guardia con hacha",
+ "group": "Combate con armas", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [12, 0], "twist": -14},
+  {"joint": "cabeza", "swing": [-4, 0], "twist": 12},
+  {"joint": "brazo_der", "swing": [-45, 14]},
+  {"joint": "antebrazo_der", "swing": [-85, 0]},
+  {"joint": "brazo_izq", "swing": [-48, -6]},
+  {"joint": "antebrazo_izq", "swing": [-62, 0]},
+  {"joint": "muslo_izq", "swing": [-38, 14], "twist": 14},
+  {"joint": "pantorrilla_izq", "swing": [46, 0]},
+  {"joint": "muslo_der", "swing": [12, -20], "twist": -20},
+  {"joint": "pantorrilla_der", "swing": [34, 0]},
+  {"joint": "pie_der", "swing": [-22, 0]},
+  {"joint": "pie_izq", "swing": [-8, 0]}
+ ]
+}

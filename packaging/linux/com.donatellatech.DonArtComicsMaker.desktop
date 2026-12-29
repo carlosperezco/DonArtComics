@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=DonArt Comics Maker
+GenericName=Comic maker
+GenericName[es]=Creador de cómics
+GenericName[it]=Creatore di fumetti
+Comment=Tell your story as a comic, without drawing skills
+Comment[es]=Cuenta tu historia en cómic, sin saber dibujar
+Comment[it]=Racconta la tua storia a fumetti, senza saper disegnare
+Exec=donart-comics-maker %f
+Icon=donart-comics-maker
+Terminal=false
+Categories=Graphics;2DGraphics;
+MimeType=application/x-donart-comic;
+Keywords=comic;manga;cómic;historieta;fumetto;

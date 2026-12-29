@@ -1,0 +1,12 @@
+{
+ "name": "Cota de malla",
+ "group": "Armadura y guerreros",
+ "slot": "torso",
+ "layer": 30,
+ "color": "#8b919c",
+ "shine": 0.45,
+ "pattern": "malla",
+ "thick": 0.009,
+ "cover": [["cadera", -0.1, 2], ["torso", -1, 1.0], ["brazo", -1, 2], ["antebrazo", -1, 0.5], ["cuello", -1, 0.35]],
+ "skirt": {"from": -0.1, "to": 0.3, "flare": 1.12}
+}

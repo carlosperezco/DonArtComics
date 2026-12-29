@@ -1,0 +1,2 @@
+{"name": "Colmillos de orco", "group": "Fantasía", "layer": 66, "color": "#efe3bf", "shine": 0.3, "parts": [
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.021, 0.003, 0.095], "pos": [0.072, -0.01, -0.002], "euler": [-12, 8, 0], "anchor": "labio", "snap": [0, -1, 0], "lift": -0.006, "both": true, "jaw": true, "segments": 14}]}

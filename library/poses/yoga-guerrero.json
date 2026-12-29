@@ -1,0 +1,20 @@
+{
+ "name": "Yoga: guerrero",
+ "group": "Yoga y pilates",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [0, 0, 0]},
+  {"joint": "muslo_izq", "rot": [0.773162, -0.340715, 0.395158, -0.360532]},
+  {"joint": "pantorrilla_izq", "swing": [64, 0]},
+  {"joint": "pie_izq", "swing": [0, 0]},
+  {"joint": "muslo_der", "swing": [2, -46], "twist": -10},
+  {"joint": "pantorrilla_der", "swing": [4, 0]},
+  {"joint": "pie_der", "rot": [0.976296, 0.0, 0.21644, 0.0]},
+  {"joint": "brazo_izq", "swing": [0, 84]},
+  {"joint": "antebrazo_izq", "swing": [-4, 0]},
+  {"joint": "brazo_der", "swing": [0, -84]},
+  {"joint": "antebrazo_der", "swing": [-4, 0]},
+  {"joint": "cuello", "swing": [0, 0], "twist": 25},
+  {"joint": "cabeza", "swing": [0, 0], "twist": 45}
+ ]
+}

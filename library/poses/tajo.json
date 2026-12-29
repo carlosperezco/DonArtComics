@@ -1,0 +1,19 @@
+{
+ "name": "Tajo descendente",
+ "group": "Combate con armas", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [30, 0], "twist": 34},
+  {"joint": "cabeza", "swing": [-18, 0], "twist": -20},
+  {"joint": "brazo_der", "swing": [-72, 14]},
+  {"joint": "antebrazo_der", "swing": [-22, 0]},
+  {"joint": "mano_der", "swing": [0, 0]},
+  {"joint": "brazo_izq", "swing": [28, 34]},
+  {"joint": "antebrazo_izq", "swing": [-60, 0]},
+  {"joint": "muslo_der", "swing": [-58, -6]},
+  {"joint": "pantorrilla_der", "swing": [64, 0]},
+  {"joint": "muslo_izq", "swing": [30, 8], "twist": 14},
+  {"joint": "pantorrilla_izq", "swing": [26, 0]},
+  {"joint": "pie_izq", "swing": [24, 0]},
+  {"joint": "pie_der", "swing": [-4, 0]}
+ ]
+}

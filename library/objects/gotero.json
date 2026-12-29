@@ -1,0 +1,9 @@
+{"name": "Gotero con ruedas", "kind": "object", "group": "Interiores / Oficina, escuela y hospital", "nodes": [
+  {"id": 1, "name": "barra", "pos": [0, 0, 0.06], "shape": "cylinder", "dims": [0.013, 0.011, 1.75], "color": "#c4c9cf", "segments": 28, "shine": 0.8},
+  {"id": 2, "name": "pata 1", "pos": [0, 0, 0.07], "shape": "capsule", "dims": [0.014, 0.011, 0.24], "color": "#c4c9cf", "euler": [0, 97, 0], "shine": 0.8},
+  {"id": 3, "name": "pata 2", "pos": [0, 0, 0.07], "shape": "capsule", "dims": [0.014, 0.011, 0.24], "color": "#c4c9cf", "euler": [0, 97, 90], "shine": 0.8},
+  {"id": 4, "name": "pata 3", "pos": [0, 0, 0.07], "shape": "capsule", "dims": [0.014, 0.011, 0.24], "color": "#c4c9cf", "euler": [0, 97, 180], "shine": 0.8},
+  {"id": 5, "name": "pata 4", "pos": [0, 0, 0.07], "shape": "capsule", "dims": [0.014, 0.011, 0.24], "color": "#c4c9cf", "euler": [0, 97, 270], "shine": 0.8},
+  {"id": 6, "name": "gancho", "pos": [0, 0, 1.8], "shape": "box", "dims": [0.22, 0.012, 0.012], "color": "#c4c9cf", "shine": 0.8},
+  {"id": 7, "name": "bolsa", "pos": [0.09, 0, 1.68], "shape": "sculpt", "dims": [1, 1, 1], "color": "#cfe6ee", "sculpt": {"cell": 0.01, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.065, 0.0225, 0.1], "round": 0.7, "soft": 0.02}]}, "shine": 0.5},
+  {"id": 8, "name": "tubo", "pos": [0.09, 0, 1.1], "shape": "cylinder", "dims": [0.004, 0.004, 0.48], "color": "#e6eef2", "segments": 8, "inked": false}]}

@@ -1,0 +1,20 @@
+{
+ "name": "Chaleco de protección",
+ "group": "Chaquetas y abrigos",
+ "slot": "chaleco",
+ "layer": 44,
+ "color": "#23262d",
+ "pattern": "tela",
+ "thick": 0.034,
+ "cover": [["torso", 0.18, 1.0], ["cadera", 0.18, 1.0]],
+ "cut": [
+  {"bone": "torso", "pos": [0, -0.09, 0.47], "dims": [0.075, 0.1, 0.1], "soft": 0.01},
+  {"bone": "torso", "pos": [0, 0.09, 0.48], "dims": [0.075, 0.1, 0.07], "soft": 0.01},
+  {"bone": "torso", "pos": [0.215, 0, 0.39], "dims": [0.082, 0.3, 0.13], "soft": 0.006, "both": true}
+ ],
+ "paint": [
+  {"bone": "torso", "pos": [0.07, -0.17, 0.235], "dims": [0.04, 0.17, 0.03], "both": true, "shade": 1.25},
+  {"bone": "torso", "pos": [0.06, -0.17, 0.12], "dims": [0.026, 0.17, 0.04], "both": true, "shade": 1.25},
+  {"bone": "torso", "pos": [0, -0.17, 0.312], "dims": [0.075, 0.17, 0.004], "color": "#3a3f49"}
+ ]
+}

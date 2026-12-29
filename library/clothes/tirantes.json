@@ -1,0 +1,13 @@
+{
+ "name": "Tirantes",
+ "group": "Complementos",
+ "layer": 28,
+ "color": "#2a1f1a",
+ "detail": 0.7,
+ "thick": 0.0185,
+ "cover": [["torso", 0.16, 1.05]],
+ "cut": [
+  {"bone": "torso", "shape": "box", "pos": [0, 0, 0.2], "dims": [0.064, 0.6, 0.6], "soft": 0.003, "round": 0.01},
+  {"bone": "torso", "shape": "box", "pos": [0.6, 0, 0.2], "dims": [0.512, 0.6, 0.6], "soft": 0.003, "both": true, "round": 0.01}
+ ]
+}

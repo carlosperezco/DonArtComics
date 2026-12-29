@@ -1,0 +1,8 @@
+{"name": "Esposas", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "esposas"}, 
+  {"id": 2, "parent": 1, "name": "aro 0.055", "pos": [0.055, 0, 0], "euler": [0, 0, 0], "shape": "torus", "dims": [0.036, 0.006, 0], "segments": 28, "color": "#c3c8cc", "shine": 0.9}, 
+  {"id": 3, "parent": 1, "name": "aro -0.055", "pos": [-0.055, 0, 0], "euler": [0, 0, 0], "shape": "torus", "dims": [0.036, 0.006, 0], "segments": 28, "color": "#c3c8cc", "shine": 0.9}, 
+  {"id": 4, "parent": 1, "name": "eslabón 0", "pos": [-0.012, 0, 0], "euler": [0, 0, 0], "shape": "torus", "dims": [0.008, 0.0025, 0], "segments": 12, "color": "#c3c8cc", "shine": 0.9}, 
+  {"id": 5, "parent": 1, "name": "eslabón 1", "pos": [0.0, 0, 0], "euler": [90, 0, 0], "shape": "torus", "dims": [0.008, 0.0025, 0], "segments": 12, "color": "#c3c8cc", "shine": 0.9}, 
+  {"id": 6, "parent": 1, "name": "eslabón 2", "pos": [0.012, 0, 0], "euler": [0, 0, 0], "shape": "torus", "dims": [0.008, 0.0025, 0], "segments": 12, "color": "#c3c8cc", "shine": 0.9}
+ ]}

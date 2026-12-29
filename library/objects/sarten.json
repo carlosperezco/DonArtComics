@@ -1,0 +1,11 @@
+{
+ "name": "Sartén",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "base", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.105, 0.13, 0.045], "color": "#2a2c31", "shine": 0.5},
+  {"id": 2, "name": "fondo", "pos": [0, 0, 0.0445], "shape": "cylinder", "dims": [0.112, 0.112, 0.002], "color": "#3d4047", "joinOutline": true},
+  {"id": 3, "name": "mango", "pos": [0, 0.13, 0.035], "euler": [-84, 0, 0], "shape": "capsule", "dims": [0.011, 0.013, 0.19], "color": "#1a1a1e"},
+  {"id": 4, "name": "recto", "pos": [0, 0.26, 0.05], "euler": [0, 0, 0]}
+ ]
+}

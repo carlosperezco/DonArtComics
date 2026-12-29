@@ -1,0 +1,38 @@
+{
+ "name": "Delantal",
+ "group": "Chaquetas y abrigos",
+ "slot": "delantal",
+ "layer": 46,
+ "color": "#f4f3ee",
+ "pattern": "tela",
+ "thick": 0.026,
+ "cover": [["cadera", -0.12, 2], ["torso", -0.12, 0.8]],
+ "skirt": {"from": -0.16, "to": 0.3, "flare": 1.05},
+ "cut": [
+  {"bone": "cadera", "shape": "box", "pos": [0, 0.27, 0], "dims": [0.6, 0.27, 0.9], "soft": 0.01, "round": 0.02},
+  {"bone": "torso", "shape": "box", "pos": [0.215, 0, 0.32], "dims": [0.13, 0.5, 0.2], "soft": 0.02, "both": true, "round": 0.1}
+ ],
+ "over": [
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.075, -0.12, 0.36],
+   "to": [0.062, -0.03, 0.468],
+   "dims": [0.007, 0.007, 0.01],
+   "soft": 0.004,
+   "both": true
+  },
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.062, -0.03, 0.468],
+   "to": [0.02, 0.075, 0.462],
+   "dims": [0.007, 0.007, 0.01],
+   "soft": 0.004,
+   "both": true
+  },
+  {"bone": "cadera", "shape": "cone", "pos": [0.12, 0.0, 0.17], "to": [0.1, 0.115, 0.17], "dims": [0.007, 0.007, 0.01], "soft": 0.004, "both": true},
+  {"bone": "cadera", "shape": "cone", "pos": [0.11, 0.1, 0.17], "to": [-0.11, 0.1, 0.17], "dims": [0.007, 0.007, 0.01], "soft": 0.004}
+ ],
+ "paint": [{"bone": "torso", "pos": [0, -0.17, -0.02], "dims": [0.085, 0.17, 0.055], "line": true}]
+}

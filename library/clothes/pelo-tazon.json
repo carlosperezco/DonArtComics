@@ -1,0 +1,15 @@
+{
+ "name": "Tazón",
+ "group": "Peinados",
+ "color": "pelo",
+ "flow": "frente", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.055, 0.16], "dims": [0.4, 0.46, 0.405], "soft": 0.03},
+  {"bone": "cabeza", "pos": [0, 0.08, 0.02], "dims": [0.39, 0.43, 0.16], "soft": 0.05}
+ ],
+ "cut": [
+  {"bone": "cabeza", "shape": "box", "pos": [0, -0.4, -0.42], "dims": [0.7, 0.42, 0.535], "soft": 0.02, "round": 0.05},
+  {"bone": "cabeza", "shape": "box", "pos": [0, 0.1, -0.75], "dims": [0.8, 0.9, 0.62], "soft": 0.03, "round": 0.05}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Vestido",
+ "group": "Vestidos y monos",
+ "slot": "piernas",
+ "layer": 24,
+ "color": "#d9a441",
+ "pattern": "tela",
+ "thick": 0.007,
+ "fold": 0.004,
+ "cover": [["cadera", -0.1, 2], ["torso", -1, 0.93], ["brazo", -1, 0.3]],
+ "skirt": {"from": -0.1, "to": 0.5, "flare": 1.45, "wave": 0.012}
+}

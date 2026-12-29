@@ -1,0 +1,15 @@
+{
+ "name": "Caminando", "group": "Moverse", "rig": "humano",
+ "joints": [
+  {"joint": "muslo_izq", "swing": [-26, 0]},
+  {"joint": "pantorrilla_izq", "swing": [8, 0]},
+  {"joint": "muslo_der", "swing": [20, 0]},
+  {"joint": "pantorrilla_der", "swing": [22, 0]},
+  {"joint": "pie_der", "euler": [18, 0, 0]},
+  {"joint": "brazo_der", "swing": [-28, -2]},
+  {"joint": "antebrazo_der", "swing": [-28, 0]},
+  {"joint": "brazo_izq", "swing": [26, 2]},
+  {"joint": "antebrazo_izq", "swing": [-14, 0]},
+  {"joint": "torso", "swing": [4, 0]}
+ ]
+}

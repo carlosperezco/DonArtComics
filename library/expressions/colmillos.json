@@ -1,0 +1,5 @@
+{
+ "name": "Colmillos",
+ "parts": [],
+ "face": {"browTilt": 0.9, "browLift": -0.2, "mouthCurve": 0.7, "mouthOpen": 0.35, "mouthWidth": 1.2, "fangs": 1, "pupil": 0.6}
+}

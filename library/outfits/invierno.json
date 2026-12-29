@@ -1,0 +1,12 @@
+{
+ "name": "Invierno", "group": "Diario",
+ "wear": [
+  "clothes/vaqueros",
+  "clothes/botas-seguridad",
+  "clothes/jersey",
+  "clothes/anorak",
+  "clothes/bufanda",
+  {"use": "clothes/guantes", "color": "#3a3029"},
+  "accessories/gorro-lana"
+ ]
+}

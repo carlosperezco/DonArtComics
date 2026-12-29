@@ -1,0 +1,11 @@
+{"name": "Silla de comedor", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "asiento", "pos": [0, 0, 0.455], "shape": "sculpt", "dims": [1, 1, 1], "color": "#c98a5a", "sculpt": {"cell": 0.014, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.22, 0.215, 0.025], "round": 0.5, "soft": 0.02}]}},
+  {"id": 2, "name": "pata 1", "pos": [0.191, 0.186, 0], "shape": "box", "dims": [0.038, 0.038, 0.44], "color": "#6b4528", "pattern": "madera"},
+  {"id": 3, "name": "pata 2", "pos": [0.191, -0.186, 0], "shape": "box", "dims": [0.038, 0.038, 0.44], "color": "#6b4528", "pattern": "madera"},
+  {"id": 4, "name": "pata 3", "pos": [-0.191, 0.186, 0], "shape": "box", "dims": [0.038, 0.038, 0.44], "color": "#6b4528", "pattern": "madera"},
+  {"id": 5, "name": "pata 4", "pos": [-0.191, -0.186, 0], "shape": "box", "dims": [0.038, 0.038, 0.44], "color": "#6b4528", "pattern": "madera"},
+  {"id": 6, "name": "montante izq", "pos": [0.191, 0.19, 0.44], "shape": "box", "dims": [0.038, 0.034, 0.5], "color": "#6b4528", "euler": [-6, 0, 0], "pattern": "madera"},
+  {"id": 7, "name": "montante der", "pos": [-0.191, 0.19, 0.44], "shape": "box", "dims": [0.038, 0.034, 0.5], "color": "#6b4528", "euler": [-6, 0, 0], "pattern": "madera"},
+  {"id": 8, "name": "travesaño 1", "pos": [0, 0.2221, 0.62], "shape": "box", "dims": [0.35, 0.018, 0.06], "color": "#a5733f", "euler": [-6, 0, 0], "pattern": "madera"},
+  {"id": 9, "name": "travesaño 2", "pos": [0, 0.2344, 0.75], "shape": "box", "dims": [0.35, 0.018, 0.06], "color": "#a5733f", "euler": [-6, 0, 0], "pattern": "madera"},
+  {"id": 10, "name": "travesaño 3", "pos": [0, 0.2458, 0.87], "shape": "box", "dims": [0.35, 0.018, 0.06], "color": "#a5733f", "euler": [-6, 0, 0], "pattern": "madera"}]}

@@ -1,0 +1,22 @@
+{
+ "name": "Colocación de dedos",
+ "group": "Voleibol", "rig": "humano",
+ "lift": 0.06,
+ "joints": [
+  {"joint": "torso", "swing": [-8, 0]},
+  {"joint": "cabeza", "swing": [-30, 0]},
+  {"joint": "brazo_izq", "swing": [-136, 8], "twist": 70},
+  {"joint": "brazo_der", "swing": [-136, -8], "twist": -70},
+  {"joint": "antebrazo_izq", "swing": [-52, 0]},
+  {"joint": "antebrazo_der", "swing": [-52, 0]},
+  {"joint": "mano_izq", "swing": [0, -34]},
+  {"joint": "mano_der", "swing": [0, 34]},
+  {"joint": "muslo_izq", "swing": [-16, 8]},
+  {"joint": "pantorrilla_izq", "swing": [26, 0]},
+  {"joint": "muslo_der", "swing": [8, -8]},
+  {"joint": "pantorrilla_der", "swing": [22, 0]},
+  {"joint": "pie_izq", "swing": [26, 0]},
+  {"joint": "pie_der", "swing": [30, 0]},
+  {"joint": "pelo1", "swing": [-16, 0]}
+ ]
+}

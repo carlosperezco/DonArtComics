@@ -1,0 +1,8 @@
+{"name": "Farola antigua", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "farola"}, 
+  {"id": 2, "parent": 1, "name": "base", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.2, 0.12, 0.6], "segments": 24, "color": "#3b4247"}, 
+  {"id": 3, "parent": 1, "name": "poste", "pos": [0, 0, 0.6], "shape": "cylinder", "dims": [0.06, 0.045, 2.5], "segments": 18, "color": "#3b4247"}, 
+  {"id": 4, "parent": 1, "name": "anillo", "pos": [0, 0, 1.2], "shape": "torus", "dims": [0.07, 0.03, 0], "segments": 24, "color": "#3b4247"}, 
+  {"id": 5, "parent": 1, "name": "farol", "lamp": {"power": 2.6, "reach": 9, "color": "#ffd08a"}, "pos": [0, 0, 3.12], "shape": "cylinder", "dims": [0.12, 0.2, 0.45], "segments": 6, "color": "#ffe9ae", "pattern": "luz"}, 
+  {"id": 6, "parent": 1, "name": "tapa", "pos": [0, 0, 3.57], "shape": "cylinder", "dims": [0.25, 0.03, 0.22], "segments": 6, "color": "#3b4247"}
+ ]}

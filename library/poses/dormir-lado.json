@@ -1,0 +1,19 @@
+{
+ "name": "Dormir de lado", "group": "Sentado, agachado y tumbado", "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [0, 90, 0]},
+  {"joint": "torso", "swing": [12, 0]},
+  {"joint": "cabeza", "swing": [14, -14]},
+  {"joint": "brazo_izq", "swing": [-104, 0], "twist": 20},
+  {"joint": "antebrazo_izq", "swing": [-112, 0]},
+  {"joint": "brazo_der", "swing": [-62, -4], "twist": -20},
+  {"joint": "antebrazo_der", "swing": [-66, 0]},
+  {"joint": "muslo_izq", "swing": [-46, 4]},
+  {"joint": "pantorrilla_izq", "swing": [70, 0]},
+  {"joint": "muslo_der", "swing": [-74, 8]},
+  {"joint": "pantorrilla_der", "swing": [88, 0]},
+  {"joint": "pie_izq", "swing": [30, 0]},
+  {"joint": "pie_der", "swing": [30, 0]},
+  {"joint": "pelo1", "swing": [0, -20]}
+ ]
+}

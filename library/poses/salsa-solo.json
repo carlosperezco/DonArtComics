@@ -1,0 +1,20 @@
+{
+ "name": "Salsa: paso suelto",
+ "group": "Baile",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [0, -8, -10]},
+  {"joint": "torso", "swing": [4, 16], "twist": 14},
+  {"joint": "cabeza", "swing": [-4, -10], "twist": -10},
+  {"joint": "brazo_izq", "swing": [-34, 30], "twist": -10},
+  {"joint": "antebrazo_izq", "swing": [-96, 0]},
+  {"joint": "brazo_der", "swing": [18, -34], "twist": 10},
+  {"joint": "antebrazo_der", "swing": [-92, 0]},
+  {"joint": "muslo_izq", "swing": [-32, 10], "twist": 14},
+  {"joint": "pantorrilla_izq", "swing": [48, 0]},
+  {"joint": "pie_izq", "swing": [14, 0]},
+  {"joint": "muslo_der", "swing": [8, -10]},
+  {"joint": "pantorrilla_der", "swing": [20, 0]},
+  {"joint": "pelo1", "swing": [-10, 20]}
+ ]
+}

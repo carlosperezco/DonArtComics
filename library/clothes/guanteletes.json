@@ -1,0 +1,23 @@
+{
+ "name": "Guanteletes",
+ "group": "Armadura y guerreros",
+ "slot": "manos",
+ "layer": 52,
+ "area": "manos",
+ "thick": 0.004,
+ "color": "#8f98a6",
+ "shine": 0.88,
+ "cover": [
+  ["mano", -1, 3],
+  ["pulgar1", -1, 9],
+  ["pulgar2", -1, 9],
+  ["indice1", -1, 9],
+  ["indice2", -1, 9],
+  ["medio1", -1, 9],
+  ["medio2", -1, 9],
+  ["anular1", -1, 9],
+  ["anular2", -1, 9],
+  ["menique1", -1, 9],
+  ["menique2", -1, 9]
+ ]
+}

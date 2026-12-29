@@ -1,0 +1,7 @@
+{"name": "De pie", "rig": "zorro", "group": "Quieto", "joints": [
+  {"joint": "antebrazo_izq", "swing": [1.0, 0]}, 
+  {"joint": "antebrazo_der", "swing": [1.0, 0]}, 
+  {"joint": "pata_del_izq", "swing": [-3.47, 0]}, 
+  {"joint": "pata_del_der", "swing": [-3.47, 0]}, 
+  {"joint": "dedos_del_izq", "swing": [2.47, 0]}, 
+  {"joint": "dedos_del_der", "swing": [2.47, 0]}]}

@@ -1,0 +1,9 @@
+{
+ "name": "Barrio con calle curva", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "cesped", "items": [
+  {"kind": "calle", "name": "Avenida", "material": "asfalto", "points": [-60, -6, -20, -5, 6, 2, 26, 16, 60, 24], "width": 8, "walk": 2.2, "lines": true, "curved": true, "endless": true},
+  {"kind": "calle", "name": "Bocacalle", "material": "asfalto", "points": [4, 1, 10, -16, 8, -40], "width": 6, "walk": 1.8, "lines": true, "curved": true},
+  {"kind": "zona", "name": "Parcela", "material": "baldosa", "points": [-22, 6, -6, 8, -8, 20, -24, 18]},
+  {"kind": "paso", "name": "Paso de cebra", "points": [-10, -3]}
+ ]}}
+}

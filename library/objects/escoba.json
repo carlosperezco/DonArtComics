@@ -1,0 +1,20 @@
+{
+ "name": "Escoba",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "palo", "pos": [0, 0, 0.24], "shape": "cylinder", "dims": [0.012, 0.012, 1.18], "color": "#b98a4e", "pattern": "madera"},
+  {"id": 2, "name": "cabezal", "pos": [0, 0, 0.2], "shape": "box", "dims": [0.3, 0.05, 0.045], "color": "#b8443a"},
+  {
+   "id": 3,
+   "name": "cerdas",
+   "pos": [0, 0, 0],
+   "shape": "box",
+   "dims": [0.31, 0.06, 0.2],
+   "color": "#d9b865",
+   "pattern": "paja",
+   "patternSize": 0.35
+  },
+  {"id": 4, "name": "recto", "pos": [0, 0, 0.86], "euler": [-24, 0, 0]}
+ ]
+}

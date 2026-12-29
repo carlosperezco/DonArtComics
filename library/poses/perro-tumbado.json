@@ -1,0 +1,10 @@
+{
+ "name": "Tumbado", "rig": "cuadrupedo",
+ "joints": [
+  {"joint": "pata_del_izq", "swing": [-74, 4]},
+  {"joint": "pata_del_der", "swing": [-74, -4]},
+  {"joint": "pata_tra_izq", "swing": [-70, 14]},
+  {"joint": "pata_tra_der", "swing": [-70, -14]},
+  {"joint": "cola", "swing": [-30, 0]}
+ ]
+}

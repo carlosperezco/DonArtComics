@@ -1,0 +1,10 @@
+{
+ "name": "Mallas deportivas",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#3a3f4c",
+ "thick": 0.0042,
+ "shine": 0.12,
+ "cover": [["cadera", -3, 0.2], ["torso", -3, 0.2], ["muslo", -1, 2], ["pantorrilla", -1, 0.84]]
+}

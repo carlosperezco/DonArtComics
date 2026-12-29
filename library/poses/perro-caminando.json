@@ -1,0 +1,9 @@
+{
+ "name": "Caminando", "rig": "cuadrupedo",
+ "joints": [
+  {"joint": "pata_del_izq", "swing": [-22, 0]},
+  {"joint": "pata_del_der", "swing": [18, 0]},
+  {"joint": "pata_tra_izq", "swing": [20, 0]},
+  {"joint": "pata_tra_der", "swing": [-20, 0]}
+ ]
+}

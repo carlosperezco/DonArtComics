@@ -1,0 +1,15 @@
+{
+ "name": "Gritando",
+ "parts": [
+  {"part": "ceja_izq", "pos": [0.225, -0.98, 0.32], "euler": [0, -22, 0]},
+  {"part": "ojo_izq", "pos": [0.375, -1.0, 0.05], "dims": [0.1, 0.05, 0.13]},
+  {"part": "boca_izq", "pos": [0, -0.98, -0.54], "euler": [0, 0, 0], "visible": false},
+  {"part": "boca2_izq", "euler": [0, 0, 0], "visible": false},
+  {"part": "ceja_der", "pos": [-0.225, -0.98, 0.32], "euler": [0, 22, 0]},
+  {"part": "ojo_der", "pos": [-0.375, -1.0, 0.05], "dims": [0.1, 0.05, 0.13]},
+  {"part": "boca_der", "pos": [0, -0.98, -0.54], "euler": [0, 0, 0], "visible": false},
+  {"part": "boca2_der", "euler": [0, 0, 0], "visible": false},
+  {"part": "boca_abierta", "visible": true, "pos": [0, -0.93, -0.62], "dims": [0.21, 0.09, 0.23]}
+ ],
+ "face": {"mouthOpen": 1, "mouthWidth": 1.12, "browTilt": 1, "browLift": -0.3, "eyeL": 0.75, "eyeR": 0.75, "teeth": 0.5}
+}

@@ -1,0 +1,13 @@
+{
+ "name": "Pantalón corto",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#2f6fb0",
+ "color2": "#ffffff",
+ "pattern": "tela",
+ "thick": 0.013,
+ "fold": 0.008,
+ "foldSize": 0.09,
+ "cover": [["cadera", -3, 0.22], ["torso", -3, 0.22], ["muslo", -1, 0.52]]
+}

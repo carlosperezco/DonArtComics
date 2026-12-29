@@ -1,0 +1,43 @@
+{
+ "name": "Torre de oficinas",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 20,
+   "fondo": 16,
+   "pisos": 16,
+   "alto_piso": 3.4,
+   "tejado": 0,
+   "alero": 0,
+   "pretil": 1,
+   "zocalo": 0.2,
+   "puerta": 2,
+   "puerta_ancho": 2.8,
+   "puerta_alto": 2.8,
+   "ventanas_frente": 5,
+   "ventanas_lados": 4,
+   "ventanas_atras": 5,
+   "ventana_ancho": 3.3,
+   "ventana_alto": 2.3,
+   "ventana_altura": 0.55,
+   "cruceta": 0,
+   "alfeizar": 0,
+   "planta_baja": 1
+  },
+  "colors": {
+   "muro": "#77868f",
+   "planta_baja": "#3e464c",
+   "tejado": "#5a6066",
+   "marco": "#39424a",
+   "cristal": "#7fa3b8",
+   "detalle": "#39424a"
+  },
+  "patterns": {
+   "muro": "",
+   "tejado": "",
+   "planta_baja": "piedra",
+   "zocalo": ""
+  }
+ }
+}

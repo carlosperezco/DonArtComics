@@ -1,0 +1,13 @@
+{
+ "name": "Sentado en el suelo", "group": "Sentado, agachado y tumbado", "rig": "humano",
+ "joints": [
+  {"joint": "muslo_izq", "swing": [-92, 14]},
+  {"joint": "pantorrilla_izq", "swing": [24, 0]},
+  {"joint": "muslo_der", "swing": [-92, -14]},
+  {"joint": "pantorrilla_der", "swing": [24, 0]},
+  {"joint": "brazo_izq", "swing": [38, 18]},
+  {"joint": "brazo_der", "swing": [38, -18]},
+  {"joint": "torso", "swing": [-12, 0]},
+  {"joint": "cabeza", "swing": [8, 0]}
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "name": "Estela de golpe", "kind": "object", "group": "Efectos de acción", "air": true,
+ "nodes": [
+  {"id": 1, "name": "arco", "shape": "arc", "dims": [1.25, 0.2, 120], "color": "#ffffff", "castShadow": false, "segments": 48, "inked": false},
+  {"id": 2, "name": "arco2", "shape": "arc", "dims": [1.02, 0.09, 100], "color": "#ffffff", "castShadow": false, "segments": 48, "inked": false}
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "name": "Suelo liso", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "cesped", "items": [
+  
+ ]}}
+}

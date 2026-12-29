@@ -1,0 +1,11 @@
+{
+ "name": "Zapatillas",
+ "group": "Calzado",
+ "slot": "pies",
+ "layer": 12,
+ "area": "pies",
+ "color": "#f2f0ea",
+ "color2": "#cc3333",
+ "thick": 0.009,
+ "cover": [["pie", -0.9, 3], ["pantorrilla", 0.95, 2]]
+}

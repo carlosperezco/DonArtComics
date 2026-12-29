@@ -1,0 +1,6 @@
+{"name": "Frutero", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "cuenco", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.07, 0.16, 0.07], "color": "#3f8a8a", "segments": 28, "shine": 0.5},
+  {"id": 2, "name": "fruta 1", "pos": [-0.06, 0.02, 0.09], "shape": "sphere", "dims": [0.045, 0.045, 0.042], "color": "#d9392f", "shine": 0.4, "segments": 20},
+  {"id": 3, "name": "fruta 2", "pos": [0.06, 0.05, 0.09], "shape": "sphere", "dims": [0.045, 0.045, 0.042], "color": "#f29a2e", "shine": 0.4, "segments": 20},
+  {"id": 4, "name": "fruta 3", "pos": [0.02, -0.06, 0.09], "shape": "sphere", "dims": [0.045, 0.045, 0.042], "color": "#7fae3a", "shine": 0.4, "segments": 20},
+  {"id": 5, "name": "fruta 4", "pos": [0, 0.02, 0.145], "shape": "sphere", "dims": [0.045, 0.045, 0.042], "color": "#d9392f", "shine": 0.4, "segments": 20}]}

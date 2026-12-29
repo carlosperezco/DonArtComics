@@ -1,0 +1,18 @@
+{
+ "name": "Apoyado en la pared", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [-10, 0, 0]},
+  {"joint": "torso", "swing": [2, 0]},
+  {"joint": "cabeza", "swing": [16, 0], "twist": -14},
+  {"joint": "brazo_izq", "swing": [-42, 6], "twist": 62},
+  {"joint": "antebrazo_izq", "swing": [-104, 0]},
+  {"joint": "brazo_der", "swing": [-34, -6], "twist": -62},
+  {"joint": "antebrazo_der", "swing": [-106, 0]},
+  {"joint": "muslo_izq", "swing": [-6, 4]},
+  {"joint": "pantorrilla_izq", "swing": [6, 0]},
+  {"joint": "muslo_der", "swing": [-54, -6]},
+  {"joint": "pantorrilla_der", "swing": [98, 0]},
+  {"joint": "pie_der", "swing": [-8, 0]},
+  {"joint": "pie_izq", "swing": [8, 0]}
+ ]
+}

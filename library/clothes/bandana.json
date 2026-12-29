@@ -1,0 +1,13 @@
+{
+ "name": "Cinta del pelo",
+ "group": "Complementos",
+ "layer": 58,
+ "area": "cabeza",
+ "color": "#e2483d",
+ "detail": 0.8,
+ "add": [{"bone": "cabeza", "pos": [0, 0.068, 0.155], "dims": [0.376, 0.44, 0.395], "soft": 0.01}],
+ "cut": [
+  {"bone": "cabeza", "shape": "box", "pos": [0, 0, 0.62], "dims": [0.9, 0.9, 0.36], "round": 0.1, "soft": 0.01},
+  {"bone": "cabeza", "shape": "box", "pos": [0, 0, -0.38], "dims": [0.9, 0.9, 0.55], "round": 0.1, "soft": 0.01}
+ ]
+}

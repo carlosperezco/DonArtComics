@@ -1,0 +1,9 @@
+{"name": "Farola", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "farola"}, 
+  {"id": 2, "parent": 1, "name": "base", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.16, 0.11, 0.5], "segments": 24, "color": "#3b4247"}, 
+  {"id": 3, "parent": 1, "name": "poste", "pos": [0, 0, 0.5], "shape": "cylinder", "dims": [0.075, 0.05, 5.6], "segments": 18, "color": "#3b4247"}, 
+  {"id": 4, "parent": 1, "name": "brazo", "pos": [0, 0.03, 6.05], "euler": [80, 0, 0], "shape": "capsule", "dims": [0.045, 0.04, 1.5], "segments": 16, "color": "#3b4247"}, 
+  {"id": 5, "parent": 1, "name": "cabeza", "pos": [0, -1.62, 6.26], "shape": "sculpt", "dims": [1, 1, 1], "color": "#3b4247", "sculpt": {"cell": 0.025, "add": [{"pos": [0, 0, 0], "dims": [0.15, 0.38, 0.1], "soft": 0.03}], "cut": [{"shape": "box", "pos": [0, 0, -0.15], "dims": [0.5, 0.6, 0.12], "round": 0, "soft": 0.03}
+ ]}}, 
+  {"id": 6, "parent": 1, "name": "bombilla", "lamp": {"power": 4.5, "reach": 14, "cone": 150, "dir": [0, 0, -1], "color": "#ffe0a8"}, "pos": [0, -1.62, 6.225], "shape": "sphere", "dims": [0.12, 0.33, 0.05], "segments": 20, "color": "#fff0c2", "pattern": "luz"}
+ ]}

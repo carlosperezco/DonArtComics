@@ -1,0 +1,51 @@
+{
+ "name": "Hotel",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 18,
+   "fondo": 13,
+   "pisos": 9,
+   "alto_piso": 3.2,
+   "tejado": 0,
+   "alero": 0,
+   "pretil": 1.1,
+   "zocalo": 0.25,
+   "puerta": 2,
+   "puerta_ancho": 2.4,
+   "puerta_alto": 2.6,
+   "ventanas_frente": 6,
+   "ventanas_lados": 4,
+   "ventanas_atras": 6,
+   "ventana_ancho": 1.2,
+   "ventana_alto": 1.7,
+   "ventana_altura": 0.75,
+   "cruceta": 1,
+   "franja": 1,
+   "planta_baja": 1,
+   "porche": 1,
+   "porche_ancho": 0.3,
+   "porche_fondo": 2.4,
+   "porche_alto": 3,
+   "columnas": 2,
+   "rotulo_alto": 1.5,
+   "rotulo_altura": 0.94
+  },
+  "colors": {
+   "muro": "#8f4a3c",
+   "planta_baja": "#cdbf9f",
+   "detalle": "#e3d6b8",
+   "rotulo": "#ffe08a",
+   "tejado": "#6f6a66",
+   "vigas": "#2f3438"
+  },
+  "patterns": {
+   "muro": "ladrillo",
+   "tejado": "",
+   "planta_baja": "piedra",
+   "vigas": ""
+  },
+  "sign": "HOTEL"
+ }
+}

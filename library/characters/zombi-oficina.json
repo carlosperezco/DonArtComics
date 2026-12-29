@@ -1,0 +1,10 @@
+{
+ "name": "Zombi de oficina",
+ "kind": "character", "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 180, "edad": 50, "sexo": 0, "imc": 21, "musculo": 0.2, "encorvado": 0.7, "ojeras": 1, "arrugas": 0.6, "parpado": 0.4},
+  "colors": {"piel": "#94a487", "pelo": "#6a665c", "ojos": "#e2dfb0"},
+  "wear": ["clothes/pelo-raya", {"use": "clothes/pantalon-vestir", "color": "#3b3e48"}, {"use": "clothes/camisa-vestir", "color": "#d8d6c4"}, {"use": "clothes/corbata", "color": "#8c3038"}, {"use": "clothes/americana", "color": "#4a4e5a"}, {"use": "clothes/zapatos-vestir", "color": "#2a2320"}]
+ }
+}

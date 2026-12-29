@@ -1,0 +1,4 @@
+{
+ "name": "Robusto",
+ "params": {"imc": 31, "musculo": 0.55, "hombros": 1.12, "cintura": 1.05}
+}

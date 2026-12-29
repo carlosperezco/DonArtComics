@@ -1,0 +1,14 @@
+{
+ "name": "Descansando en el arma",
+ "group": "Combate con armas", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [4, 0]},
+  {"joint": "brazo_der", "swing": [-34, -10]},
+  {"joint": "antebrazo_der", "swing": [-44, 0]},
+  {"joint": "brazo_izq", "swing": [6, 16]},
+  {"joint": "antebrazo_izq", "swing": [-14, 0]},
+  {"joint": "muslo_izq", "swing": [-10, 10], "twist": 12},
+  {"joint": "pantorrilla_izq", "swing": [8, 0]},
+  {"joint": "muslo_der", "swing": [2, -6], "twist": -8}
+ ]
+}

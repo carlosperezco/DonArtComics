@@ -1,0 +1,4 @@
+{
+ "name": "Muy delgado",
+ "params": {"imc": 15.5, "musculo": 0.05, "hombros": 0.92, "cintura": 0.92}
+}

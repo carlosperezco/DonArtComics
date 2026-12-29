@@ -1,0 +1,27 @@
+{
+ "name": "Cortina, raya al medio",
+ "group": "Peinados",
+ "color": "pelo",
+ "flow": "medio", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.075, 0.165], "dims": [0.365, 0.435, 0.385], "soft": 0.03},
+  {"bone": "cabeza", "pos": [0, 0.17, -0.06], "dims": [0.335, 0.3, 0.3], "soft": 0.06}
+ ],
+ "cut": [
+  {"bone": "cabeza", "pos": [0, -0.44, -0.13], "dims": [0.275, 0.36, 0.475], "soft": 0.05},
+  {"bone": "cabeza", "shape": "box", "pos": [0, -0.02, -0.36], "dims": [0.6, 0.32, 0.2], "soft": 0.05},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, -0.42, 0.47], "to": [0, 0.1, 0.575], "dims": [0.018, 0.01, 0.01], "soft": 0.012}
+ ],
+ "over": [
+  {"bone": "cabeza", "shape": "cone", "pos": [0.03, -0.24, 0.485], "to": [0.135, -0.355, 0.36], "dims": [0.05, 0.0413, 0.01], "soft": 0.028, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.135, -0.355, 0.36], "to": [0.235, -0.335, 0.17], "dims": [0.0413, 0.0327, 0.01], "soft": 0.028, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.235, -0.335, 0.17], "to": [0.275, -0.27, 0.0], "dims": [0.0327, 0.024, 0.01], "soft": 0.028, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.06, -0.22, 0.473], "to": [0.18, -0.31, 0.34], "dims": [0.05, 0.0413, 0.01], "soft": 0.028, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.18, -0.31, 0.34], "to": [0.265, -0.285, 0.15], "dims": [0.0413, 0.0327, 0.01], "soft": 0.028, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.265, -0.285, 0.15], "to": [0.295, -0.21, 0.0], "dims": [0.0327, 0.024, 0.01], "soft": 0.028, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.09, -0.2, 0.461], "to": [0.225, -0.265, 0.32], "dims": [0.05, 0.0413, 0.01], "soft": 0.028, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.225, -0.265, 0.32], "to": [0.295, -0.235, 0.13], "dims": [0.0413, 0.0327, 0.01], "soft": 0.028, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.295, -0.235, 0.13], "to": [0.315, -0.15, 0.0], "dims": [0.0327, 0.024, 0.01], "soft": 0.028, "both": true}
+ ]
+}

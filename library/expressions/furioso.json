@@ -1,0 +1,5 @@
+{
+ "name": "Furioso",
+ "parts": [],
+ "face": {"browTilt": 1.5, "browLift": -0.5, "eyeL": 0.9, "eyeR": 0.9, "pupil": 0.55, "teeth": 1, "mouthOpen": 0.5, "mouthWidth": 1.25, "fangs": 1, "vein": 1, "blush": 0.5}
+}

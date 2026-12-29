@@ -1,0 +1,12 @@
+{
+ "name": "Obrero de la construcción", "group": "Oficios",
+ "wear": [
+  "clothes/pantalon-cargo",
+  "clothes/botas-seguridad",
+  {"use": "clothes/camiseta", "color": "#5b6b7a"},
+  "clothes/chaleco-reflectante",
+  "clothes/cinturon-herramientas",
+  "clothes/guantes-trabajo",
+  "clothes/casco-obra"
+ ]
+}

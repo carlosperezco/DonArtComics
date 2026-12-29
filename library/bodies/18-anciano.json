@@ -1,0 +1,4 @@
+{
+ "name": "Anciano encorvado",
+ "params": {"altura": 160, "edad": 84, "imc": 21, "musculo": 0.05, "hombros": 0.94, "encorvado": 0.95}
+}

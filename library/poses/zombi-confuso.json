@@ -1,0 +1,19 @@
+{
+ "name": "Zombi: confuso",
+ "group": "Zombis",
+ "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [10, 8], "twist": 0},
+  {"joint": "cuello", "swing": [-6, 8]},
+  {"joint": "cabeza", "swing": [-8, 24], "twist": -14},
+  {"joint": "brazo_der", "swing": [-60, -78], "twist": 70},
+  {"joint": "antebrazo_der", "swing": [-134, 0]},
+  {"joint": "brazo_izq", "swing": [-14, 10], "twist": 0},
+  {"joint": "antebrazo_izq", "swing": [-22, 0]},
+  {"joint": "mano_izq", "swing": [30, 0]},
+  {"joint": "muslo_izq", "swing": [-6, 6]},
+  {"joint": "pantorrilla_izq", "swing": [12, 0]},
+  {"joint": "muslo_der", "swing": [2, -10], "twist": -18},
+  {"joint": "pantorrilla_der", "swing": [6, 0]}
+ ]
+}

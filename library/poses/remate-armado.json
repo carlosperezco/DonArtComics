@@ -1,0 +1,22 @@
+{
+ "name": "Remate: brazo armado",
+ "group": "Voleibol", "rig": "humano",
+ "lift": 0.42,
+ "joints": [
+  {"joint": "torso", "swing": [-24, 0], "twist": -30},
+  {"joint": "cabeza", "swing": [-6, 0], "twist": 20},
+  {"joint": "brazo_der", "swing": [-62, -84], "twist": -40},
+  {"joint": "antebrazo_der", "swing": [-96, 0]},
+  {"joint": "mano_der", "swing": [0, 10]},
+  {"joint": "brazo_izq", "swing": [-140, -6]},
+  {"joint": "antebrazo_izq", "swing": [-14, 0]},
+  {"joint": "muslo_izq", "swing": [18, 6]},
+  {"joint": "pantorrilla_izq", "swing": [74, 0]},
+  {"joint": "muslo_der", "swing": [34, -8]},
+  {"joint": "pantorrilla_der", "swing": [92, 0]},
+  {"joint": "pie_izq", "swing": [40, 0]},
+  {"joint": "pie_der", "swing": [40, 0]},
+  {"joint": "pelo1", "swing": [-40, 0]},
+  {"joint": "pelo2", "swing": [-20, 0]}
+ ]
+}

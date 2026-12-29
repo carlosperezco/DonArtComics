@@ -1,0 +1,21 @@
+{
+ "name": "Espejo de gimnasio con barra (en la pared)",
+ "kind": "object",
+ "group": "Gimnasio",
+ "nodes": [
+  {"id": 1, "name": "espejo de gimnasio"},
+  {"id": 2, "parent": 1, "name": "luna 1", "pos": [-1.02, -0.05, 0.12], "shape": "box", "dims": [1.01, 0.02, 2.15], "color": "#cbdce2", "shine": 0.9},
+  {"id": 3, "parent": 1, "name": "brillo 11", "pos": [-1.28, -0.0615, 0.85], "shape": "box", "dims": [0.035, 0.002, 0.95], "color": "#eef6fa", "euler": [0, 32, 0], "inked": false},
+  {"id": 4, "parent": 1, "name": "brillo 12", "pos": [-1.1700000000000002, -0.0615, 0.95], "shape": "box", "dims": [0.014, 0.002, 0.7], "color": "#eef6fa", "euler": [0, 32, 0], "inked": false},
+  {"id": 5, "parent": 1, "name": "luna 2", "pos": [0.0, -0.05, 0.12], "shape": "box", "dims": [1.01, 0.02, 2.15], "color": "#cbdce2", "shine": 0.9},
+  {"id": 6, "parent": 1, "name": "brillo 21", "pos": [-0.26, -0.0615, 0.85], "shape": "box", "dims": [0.035, 0.002, 0.95], "color": "#eef6fa", "euler": [0, 32, 0], "inked": false},
+  {"id": 7, "parent": 1, "name": "brillo 22", "pos": [-0.15000000000000002, -0.0615, 0.95], "shape": "box", "dims": [0.014, 0.002, 0.7], "color": "#eef6fa", "euler": [0, 32, 0], "inked": false},
+  {"id": 8, "parent": 1, "name": "luna 3", "pos": [1.02, -0.05, 0.12], "shape": "box", "dims": [1.01, 0.02, 2.15], "color": "#cbdce2", "shine": 0.9},
+  {"id": 9, "parent": 1, "name": "brillo 31", "pos": [0.76, -0.0615, 0.85], "shape": "box", "dims": [0.035, 0.002, 0.95], "color": "#eef6fa", "euler": [0, 32, 0], "inked": false},
+  {"id": 10, "parent": 1, "name": "brillo 32", "pos": [0.87, -0.0615, 0.95], "shape": "box", "dims": [0.014, 0.002, 0.7], "color": "#eef6fa", "euler": [0, 32, 0], "inked": false},
+  {"id": 11, "parent": 1, "name": "barra", "pos": [-1.5, -0.24, 1.02], "shape": "cylinder", "dims": [0.02, 0.02, 3.0], "color": "#c08a52", "euler": [0, 90, 0], "pattern": "madera"},
+  {"id": 12, "parent": 1, "name": "soporte -1.2", "pos": [-1.2, -0.12, 0.99], "shape": "box", "dims": [0.03, 0.24, 0.03], "color": "#8b8f98"},
+  {"id": 13, "parent": 1, "name": "soporte 0", "pos": [0, -0.12, 0.99], "shape": "box", "dims": [0.03, 0.24, 0.03], "color": "#8b8f98"},
+  {"id": 14, "parent": 1, "name": "soporte 1.2", "pos": [1.2, -0.12, 0.99], "shape": "box", "dims": [0.03, 0.24, 0.03], "color": "#8b8f98"}
+ ]
+}

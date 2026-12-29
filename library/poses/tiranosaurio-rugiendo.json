@@ -1,0 +1,15 @@
+{"name": "Rugiendo", "rig": "tiranosaurio", "group": "Quieto", "joints": [
+  {"joint": "cuerpo", "swing": [-12.0, 0]}, 
+  {"joint": "pecho", "swing": [-6.0, 0]}, 
+  {"joint": "cuello", "swing": [6.0, 0]}, 
+  {"joint": "cabeza", "swing": [-4.0, 0]}, 
+  {"joint": "cola", "swing": [14.0, 0]}, 
+  {"joint": "cola2", "swing": [2.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [12.0, 0]}, 
+  {"joint": "muslo_der", "swing": [12.0, 0]}, 
+  {"joint": "pierna_izq", "swing": [-8.67, 0]}, 
+  {"joint": "pierna_der", "swing": [2.43, 0]}, 
+  {"joint": "pata_izq", "swing": [-1.59, 0]}, 
+  {"joint": "pata_der", "swing": [30.33, 0]}, 
+  {"joint": "dedos_izq", "swing": [10.26, 0]}, 
+  {"joint": "dedos_der", "swing": [-32.77, 0]}]}

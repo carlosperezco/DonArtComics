@@ -1,0 +1,11 @@
+{
+ "name": "Cocinero", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/pantalon", "color": "#3a3f4c"},
+  {"use": "clothes/zapatos", "color": "#1f1b1c"},
+  "clothes/chaqueta-cocinero",
+  "clothes/panuelo-cuello",
+  "clothes/delantal",
+  "clothes/gorro-cocinero"
+ ]
+}

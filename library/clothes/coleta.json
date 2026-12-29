@@ -1,0 +1,18 @@
+{
+ "name": "Coleta",
+ "group": "Peinados",
+ "color": "pelo",
+ "flow": "atras", "tie": [0, 0.42, 0.28], "tail": "suelta", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.065, 0.15], "dims": [0.35, 0.425, 0.38], "soft": 0.03},
+  {"bone": "cabeza", "pos": [0, 0.18, -0.04], "dims": [0.325, 0.285, 0.27], "soft": 0.06},
+  {"bone": "pelo1", "pos": [0, 0.02, -0.06], "dims": [0.085, 0.085, 0.075], "soft": 0.03},
+  {"bone": "pelo1", "shape": "cone", "pos": [0, 0.05, -0.06], "to": [0, 0.16, -0.5], "dims": [0.095, 0.115, 0.01], "soft": 0.05},
+  {"bone": "pelo2", "shape": "cone", "pos": [0, 0.06, 0.05], "to": [0, 0.05, -0.58], "dims": [0.115, 0.02, 0.01], "soft": 0.05}
+ ],
+ "cut": [
+  {"bone": "cabeza", "shape": "ellipsoid", "pos": [0, -0.44, -0.13], "dims": [0.275, 0.36, 0.475], "soft": 0.05},
+  {"bone": "cabeza", "shape": "box", "pos": [0, -0.02, -0.36], "dims": [0.6, 0.32, 0.2], "soft": 0.05}
+ ]
+}

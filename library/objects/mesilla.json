@@ -1,0 +1,11 @@
+{"name": "Mesilla de noche", "kind": "object", "group": "Interiores / Dormitorio y juguetes", "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0.12], "shape": "box", "dims": [0.45, 0.38, 0.4], "color": "#a5733f", "pattern": "madera"},
+  {"id": 2, "name": "tapa", "pos": [0, 0, 0.52], "shape": "box", "dims": [0.49, 0.42, 0.025], "color": "#6b4528", "pattern": "madera"},
+  {"id": 3, "name": "pata 1", "pos": [0.195, 0.16, 0], "shape": "box", "dims": [0.04, 0.04, 0.12], "color": "#6b4528"},
+  {"id": 4, "name": "pata 2", "pos": [0.195, -0.16, 0], "shape": "box", "dims": [0.04, 0.04, 0.12], "color": "#6b4528"},
+  {"id": 5, "name": "pata 3", "pos": [-0.195, 0.16, 0], "shape": "box", "dims": [0.04, 0.04, 0.12], "color": "#6b4528"},
+  {"id": 6, "name": "pata 4", "pos": [-0.195, -0.16, 0], "shape": "box", "dims": [0.04, 0.04, 0.12], "color": "#6b4528"},
+  {"id": 7, "name": "cajón de arriba", "pos": [0, -0.2, 0.33], "shape": "box", "dims": [0.412, 0.02, 0.172], "color": "#a5733f", "pattern": "madera"},
+  {"id": 8, "name": "cajón de arriba · tirador", "pos": [0, -0.022, 0.084], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 7, "shine": 0.7},
+  {"id": 9, "name": "cajón de abajo", "pos": [0, -0.2, 0.14], "shape": "box", "dims": [0.412, 0.02, 0.172], "color": "#a5733f", "pattern": "madera"},
+  {"id": 10, "name": "cajón de abajo · tirador", "pos": [0, -0.022, 0.084], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 9, "shine": 0.7}]}

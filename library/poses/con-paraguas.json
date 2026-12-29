@@ -1,0 +1,8 @@
+{"name": "De pie con paraguas", "group": "De pie", "rig": "humano", "joints": [
+  {"joint": "muslo_izq", "swing": [-3, 4]}, 
+  {"joint": "muslo_der", "swing": [3, -4]}, 
+  {"joint": "brazo_der", "swing": [-34, -6]}, 
+  {"joint": "antebrazo_der", "swing": [-114, 0]}, 
+  {"joint": "brazo_izq", "swing": [2, 6]}, 
+  {"joint": "antebrazo_izq", "swing": [-14, 0]}
+ ]}

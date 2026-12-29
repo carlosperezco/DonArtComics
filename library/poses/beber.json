@@ -1,0 +1,23 @@
+{
+ "name": "Beber de una taza", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [-4, 0]},
+  {"joint": "cabeza", "swing": [-8, 0]},
+  {"joint": "brazo_der", "swing": [-63, -7], "twist": -27},
+  {"joint": "antebrazo_der", "swing": [-129, 0]},
+  {"joint": "brazo_izq", "swing": [4, 6]},
+  {"joint": "antebrazo_izq", "swing": [-16, 0]},
+  {"joint": "muslo_izq", "swing": [-8, 6], "twist": 8},
+  {"joint": "pantorrilla_izq", "swing": [8, 0]},
+  {"joint": "indice1_der", "euler": [-42, 0, 0]},
+  {"joint": "indice2_der", "euler": [-62, 0, 0]},
+  {"joint": "medio1_der", "euler": [-42, 0, 0]},
+  {"joint": "medio2_der", "euler": [-62, 0, 0]},
+  {"joint": "anular1_der", "euler": [-42, 0, 0]},
+  {"joint": "anular2_der", "euler": [-62, 0, 0]},
+  {"joint": "menique1_der", "euler": [-42, 0, 0]},
+  {"joint": "menique2_der", "euler": [-62, 0, 0]},
+  {"joint": "pulgar1_der", "swing": [-22, 34]},
+  {"joint": "pulgar2_der", "swing": [-15, 30]}
+ ]
+}

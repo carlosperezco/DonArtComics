@@ -1,0 +1,17 @@
+{"name": "Reloj de pared (a 1,8 m)", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "caja", "pos": [0, 0.02, 1.95], "shape": "cylinder", "dims": [0.16, 0.16, 0.035], "color": "#c23f38", "euler": [90, 0, 0], "segments": 40},
+  {"id": 2, "name": "esfera", "pos": [0, -0.0155, 1.95], "shape": "cylinder", "dims": [0.135, 0.135, 0.004], "color": "#fdfcf6", "euler": [90, 0, 0], "segments": 40, "inked": false},
+  {"id": 3, "name": "hora 12", "pos": [0.0, -0.021, 2.065], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 0, 0], "inked": false},
+  {"id": 4, "name": "hora 1", "pos": [0.0575, -0.021, 2.0496], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 30, 0], "inked": false},
+  {"id": 5, "name": "hora 2", "pos": [0.0996, -0.021, 2.0075], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 60, 0], "inked": false},
+  {"id": 6, "name": "hora 3", "pos": [0.115, -0.021, 1.95], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 90, 0], "inked": false},
+  {"id": 7, "name": "hora 4", "pos": [0.0996, -0.021, 1.8925], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 120, 0], "inked": false},
+  {"id": 8, "name": "hora 5", "pos": [0.0575, -0.021, 1.8504], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 150, 0], "inked": false},
+  {"id": 9, "name": "hora 6", "pos": [0.0, -0.021, 1.835], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 180, 0], "inked": false},
+  {"id": 10, "name": "hora 7", "pos": [-0.0575, -0.021, 1.8504], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 210, 0], "inked": false},
+  {"id": 11, "name": "hora 8", "pos": [-0.0996, -0.021, 1.8925], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 240, 0], "inked": false},
+  {"id": 12, "name": "hora 9", "pos": [-0.115, -0.021, 1.95], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 270, 0], "inked": false},
+  {"id": 13, "name": "hora 10", "pos": [-0.0996, -0.021, 2.0075], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 300, 0], "inked": false},
+  {"id": 14, "name": "hora 11", "pos": [-0.0575, -0.021, 2.0496], "shape": "box", "dims": [0.006, 0.002, 0.016], "color": "#26282d", "euler": [0, 330, 0], "inked": false},
+  {"id": 15, "name": "aguja corta", "pos": [0, -0.023, 1.95], "shape": "box", "dims": [0.01, 0.002, 0.065], "color": "#26282d", "euler": [0, -55, 0], "inked": false},
+  {"id": 16, "name": "aguja larga", "pos": [0, -0.025, 1.95], "shape": "box", "dims": [0.007, 0.002, 0.1], "color": "#26282d", "euler": [0, 60, 0], "inked": false}]}

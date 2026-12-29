@@ -1,0 +1,15 @@
+{
+ "name": "Arbusto con flores",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 6,
+   "alto": 1.2,
+   "copa": 1.7,
+   "adorno": 1,
+   "variacion": 5
+  }
+ }
+}

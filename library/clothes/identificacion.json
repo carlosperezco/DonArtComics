@@ -1,0 +1,29 @@
+{
+ "name": "Tarjeta de identificación",
+ "group": "Complementos",
+ "layer": 56,
+ "color": "#f4f4f0",
+ "parts": [
+  {
+   "bone": "torso",
+   "shape": "box",
+   "dims": [0.052, 0.006, 0.036],
+   "pos": [0.085, 0, 0.235],
+   "euler": [0, 0, 0],
+   "snap": [0, -1, 0],
+   "lift": 0.009,
+   "onClothes": true
+  },
+  {
+   "bone": "torso",
+   "shape": "box",
+   "dims": [0.052, 0.007, 0.01],
+   "pos": [0.085, 0, 0.262],
+   "euler": [0, 0, 0],
+   "snap": [0, -1, 0],
+   "lift": 0.009,
+   "onClothes": true,
+   "color": "#2f6fb0"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"name": "Cola de gato", "group": "Fantasía", "layer": 68, "color": "pelo", "parts": [
+  {"bone": "cadera", "shape": "capsule", "dims": [0.03, 0.032, 0.14422], "pos": [0, 0.1, 0.02], "euler": [-56.30993, 180.0, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.032, 0.032, 0.16248], "pos": [0, 0.22, -0.06], "euler": [-59.50127, -165.96376, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.032, 0.032, 0.13416], "pos": [-0.02, 0.36, -0.14], "euler": [-63.43495, -90.0, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.032, 0.032, 0.14595], "pos": [-0.08, 0.48, -0.14], "euler": [-33.24025, -34.99202, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.032, 0.031, 0.14457], "pos": [-0.15, 0.56, -0.04], "euler": [-7.95197, -12.09476, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.031, 0.026, 0.12369], "pos": [-0.18, 0.58, 0.1], "euler": [-0.0, 14.03624, 0], "segments": 16}]}

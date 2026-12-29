@@ -1,0 +1,16 @@
+{
+ "name": "Brazo de zombi suelto",
+ "kind": "object",
+ "group": "Cuentos y fantasía",
+ "nodes": [
+  {"id": 1, "name": "brazo suelto"},
+  {"id": 2, "parent": 1, "name": "manga", "pos": [0, 0.05, 0.06], "shape": "capsule", "dims": [0.062, 0.055, 0.2], "color": "#b98a3c", "euler": [90, 0, 0]},
+  {"id": 3, "parent": 1, "name": "brazo", "pos": [0, -0.13, 0.05], "shape": "capsule", "dims": [0.045, 0.032, 0.34], "color": "#8fa693", "euler": [90, 0, 0]},
+  {"id": 4, "parent": 1, "name": "palma", "pos": [0, -0.53, 0.035], "shape": "box", "dims": [0.085, 0.1, 0.03], "color": "#8fa693"},
+  {"id": 5, "parent": 1, "name": "dedo 1", "pos": [-0.032, -0.57, 0.05], "shape": "capsule", "dims": [0.011, 0.009, 0.075], "color": "#8fa693", "euler": [70, 0, 10.5]},
+  {"id": 6, "parent": 1, "name": "dedo 2", "pos": [-0.011, -0.57, 0.05], "shape": "capsule", "dims": [0.011, 0.009, 0.075], "color": "#8fa693", "euler": [76, 0, 3.5]},
+  {"id": 7, "parent": 1, "name": "dedo 3", "pos": [0.010000000000000002, -0.57, 0.05], "shape": "capsule", "dims": [0.011, 0.009, 0.075], "color": "#8fa693", "euler": [82, 0, -3.5]},
+  {"id": 8, "parent": 1, "name": "dedo 4", "pos": [0.031, -0.57, 0.05], "shape": "capsule", "dims": [0.011, 0.009, 0.075], "color": "#8fa693", "euler": [88, 0, -10.5]},
+  {"id": 9, "parent": 1, "name": "pulgar", "pos": [0.045, -0.51, 0.05], "shape": "capsule", "dims": [0.012, 0.01, 0.06], "color": "#8fa693", "euler": [70, 0, 50]}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Bloqueo en la red",
+ "group": "Voleibol", "rig": "humano",
+ "lift": 0.38,
+ "joints": [
+  {"joint": "torso", "swing": [6, 0]},
+  {"joint": "cabeza", "swing": [-14, 0]},
+  {"joint": "brazo_izq", "swing": [-172, -4], "twist": 90},
+  {"joint": "brazo_der", "swing": [-172, 4], "twist": -90},
+  {"joint": "antebrazo_izq", "swing": [-6, 0]},
+  {"joint": "antebrazo_der", "swing": [-6, 0]},
+  {"joint": "mano_izq", "swing": [0, 8]},
+  {"joint": "mano_der", "swing": [0, -8]},
+  {"joint": "muslo_izq", "swing": [-8, 6]},
+  {"joint": "pantorrilla_izq", "swing": [30, 0]},
+  {"joint": "muslo_der", "swing": [4, -6]},
+  {"joint": "pantorrilla_der", "swing": [38, 0]},
+  {"joint": "pie_izq", "swing": [36, 0]},
+  {"joint": "pie_der", "swing": [36, 0]},
+  {"joint": "pelo1", "swing": [-34, 0]}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "name": "Falda larga",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#7a4a6a",
+ "pattern": "tela",
+ "thick": 0.017,
+ "cover": [["cadera", 0.02, 0.26], ["torso", 0.02, 0.26]],
+ "skirt": {"from": -0.04, "to": 0.78, "flare": 1.55, "wave": 0.016}
+}

@@ -1,0 +1,31 @@
+{
+ "name": "Pata de palo (sin pierna desde la rodilla)",
+ "group": "Piratas",
+ "layer": 70,
+ "color": "#8a5a34",
+ "pattern": "madera",
+ "patternSize": 0.4,
+ "parts": [
+  {
+   "bone": "muslo",
+   "shape": "cylinder",
+   "dims": [0.072, 0.06, 0.09],
+   "pos": [0, 0, -0.06],
+   "euler": [0, 0, 0],
+   "color": "#4a3022",
+   "pattern": "cuero",
+   "side": "der",
+   "end": true
+  },
+  {
+   "bone": "muslo",
+   "shape": "cylinder",
+   "dims": [0.04, 0.024, 0.4],
+   "pos": [0, 0, 0.0],
+   "euler": [0, 0, 0],
+   "side": "der",
+   "end": true,
+   "length": "suelo"
+  }
+ ]
+}

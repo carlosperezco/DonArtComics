@@ -1,0 +1,28 @@
+{
+ "name": "Pirata",
+ "kind": "character", "group": "Aventura",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 181, "edad": 48, "sexo": 0, "imc": 25, "musculo": 0.6, "mandibula": 1.15, "cejas": 1.4, "barba": 0.55, "nariz": 1.15, "ojo_izq": 2},
+  "colors": {"piel": "#c98f68", "pelo": "#2a1d18", "ojos": "#5a4a2c"},
+  "missing": ["mano_izq", "pantorrilla_der"],
+  "wear": [
+   {"use": "clothes/pantalon-corto", "color": "#5a4636"},
+   "clothes/cinturon",
+   "clothes/hebilla",
+   "accessories/panuelo-pirata",
+   "accessories/parche",
+   "accessories/arete-uno",
+   "accessories/garfio",
+   "accessories/pata-palo",
+   "accessories/bigote"
+  ],
+  "marks": [
+   {"use": "marks/ancla", "bone": "brazo_der", "along": 0.55, "around": 40, "size": 9},
+   {"use": "marks/banda-trenza", "bone": "antebrazo_der", "along": 0.35, "size": 5},
+   {"use": "marks/golondrina", "bone": "torso", "along": 0.8, "around": 0, "size": 11},
+   {"use": "marks/cicatriz-puntos", "bone": "torso", "along": 0.42, "around": 30, "size": 13, "turn": 35},
+   {"use": "marks/cicatriz", "bone": "cabeza", "along": 0.4, "around": -38, "size": 7, "turn": -12}
+  ]
+ }
+}

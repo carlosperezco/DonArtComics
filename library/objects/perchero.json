@@ -1,0 +1,10 @@
+{"name": "Perchero de pie", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "barra", "pos": [0, 0, 0.04], "shape": "cylinder", "dims": [0.022, 0.02, 1.7], "color": "#6b4528", "segments": 28},
+  {"id": 2, "name": "pata 1", "pos": [0, 0, 0.1], "shape": "capsule", "dims": [0.02, 0.014, 0.26], "color": "#6b4528", "euler": [0, 112, 0]},
+  {"id": 3, "name": "pata 2", "pos": [0, 0, 0.1], "shape": "capsule", "dims": [0.02, 0.014, 0.26], "color": "#6b4528", "euler": [0, 112, 120]},
+  {"id": 4, "name": "pata 3", "pos": [0, 0, 0.1], "shape": "capsule", "dims": [0.02, 0.014, 0.26], "color": "#6b4528", "euler": [0, 112, 240]},
+  {"id": 5, "name": "gancho 1", "pos": [0, 0, 1.62], "shape": "capsule", "dims": [0.012, 0.01, 0.18], "color": "#6b4528", "euler": [0, 48, 20]},
+  {"id": 6, "name": "gancho 2", "pos": [0, 0, 1.62], "shape": "capsule", "dims": [0.012, 0.01, 0.18], "color": "#6b4528", "euler": [0, 48, 110]},
+  {"id": 7, "name": "gancho 3", "pos": [0, 0, 1.62], "shape": "capsule", "dims": [0.012, 0.01, 0.18], "color": "#6b4528", "euler": [0, 48, 200]},
+  {"id": 8, "name": "gancho 4", "pos": [0, 0, 1.62], "shape": "capsule", "dims": [0.012, 0.01, 0.18], "color": "#6b4528", "euler": [0, 48, 290]},
+  {"id": 9, "name": "remate", "pos": [0, 0, 1.76], "shape": "sphere", "dims": [0.035, 0.035, 0.035], "color": "#6b4528"}]}

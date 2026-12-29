@@ -1,0 +1,2 @@
+{"name": "Aureola", "group": "Fantasía", "layer": 66, "color": "#ffe79a", "parts": [
+  {"bone": "cabeza", "shape": "torus", "dims": [0.3, 0.022, 0], "pos": [0, 0.04, 0.62], "euler": [-8, 0, 0], "pattern": "luz", "segments": 48}]}

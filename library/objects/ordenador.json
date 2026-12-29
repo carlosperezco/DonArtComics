@@ -1,0 +1,8 @@
+{"name": "Ordenador de mesa", "kind": "object", "group": "Interiores / Oficina, escuela y hospital", "nodes": [
+  {"id": 1, "name": "pie", "pos": [0, 0.05, 0], "shape": "box", "dims": [0.22, 0.16, 0.012], "color": "#b9bec4"},
+  {"id": 2, "name": "cuello", "pos": [0, 0.09, 0.0], "shape": "box", "dims": [0.05, 0.03, 0.18], "color": "#b9bec4"},
+  {"id": 3, "name": "monitor", "pos": [0, 0.06, 0.12], "shape": "box", "dims": [0.56, 0.03, 0.35], "color": "#26282d"},
+  {"id": 4, "name": "pantalla", "pos": [0, 0.043, 0.135], "shape": "box", "dims": [0.54, 0.006, 0.32], "color": "#5b9ad0", "shine": 0.6},
+  {"id": 5, "name": "teclado", "pos": [0, -0.2, 0], "shape": "box", "dims": [0.42, 0.14, 0.018], "color": "#3a3f47"},
+  {"id": 6, "name": "teclas", "pos": [0, -0.2, 0.018], "shape": "box", "dims": [0.39, 0.115, 0.006], "color": "#565d67"},
+  {"id": 7, "name": "ratón", "pos": [0.29, -0.2, 0.012], "shape": "sphere", "dims": [0.032, 0.052, 0.02], "color": "#3a3f47", "segments": 20}]}

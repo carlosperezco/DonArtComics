@@ -1,0 +1,53 @@
+{
+ "name": "Escuela",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 20,
+   "fondo": 9,
+   "pisos": 2,
+   "alto_piso": 3.3,
+   "tejado": 1,
+   "tejado_alto": 2.4,
+   "alero": 0.6,
+   "zocalo": 0.45,
+   "puerta": 1,
+   "puerta_ancho": 2,
+   "puerta_alto": 2.5,
+   "ventanas_frente": 6,
+   "ventanas_lados": 2,
+   "ventanas_atras": 7,
+   "ventana_ancho": 1.7,
+   "ventana_alto": 1.7,
+   "ventana_altura": 0.8,
+   "cruceta": 2,
+   "alas": 3,
+   "ala_ancho": 7,
+   "ala_fondo": 5,
+   "ala_pisos": 2,
+   "porche": 2,
+   "porche_ancho": 0.28,
+   "porche_fondo": 2,
+   "columnas": 2,
+   "porche_alto": 3.2,
+   "rotulo_alto": 0.36,
+   "rotulo_altura": 0.885,
+   "mastil": 1
+  },
+  "colors": {
+   "muro": "#e9c98b",
+   "tejado": "#a5482f",
+   "rotulo": "#6b2f22",
+   "marco": "#fdf8ea",
+   "puerta": "#3f6f8e",
+   "detalle": "#fdf8ea",
+   "bandera": "#2f7fb5"
+  },
+  "patterns": {
+   "muro": "yeso",
+   "puerta": ""
+  },
+  "sign": "ESCUELA"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "name": "Pensativo", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "brazo_der", "swing": [-48, 8], "twist": -38},
+  {"joint": "antebrazo_der", "swing": [-128, 0]},
+  {"joint": "brazo_izq", "swing": [-34, 4], "twist": 58},
+  {"joint": "antebrazo_izq", "swing": [-88, 0]},
+  {"joint": "cabeza", "swing": [10, 0], "twist": -10}
+ ]
+}

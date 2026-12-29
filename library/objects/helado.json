@@ -1,0 +1,8 @@
+{
+ "name": "Helado", "kind": "object", "group": "Playa y deporte",
+ "nodes": [
+  {"id": 1, "name": "cucurucho", "pos": [0, 0, -0.05], "shape": "cylinder", "dims": [0.012, 0.036, 0.13], "color": "#d9a45e", "pattern": "madera", "patternSize": 0.12},
+  {"id": 2, "parent": 1, "name": "bola1", "pos": [0, 0, 0.15], "shape": "sphere", "dims": [0.042, 0.042, 0.038], "color": "#f3a7b5"},
+  {"id": 3, "parent": 2, "name": "bola2", "pos": [0, 0, 0.052], "shape": "sphere", "dims": [0.038, 0.038, 0.036], "color": "#fbf3dc", "joinOutline": true}
+ ]
+}

@@ -1,0 +1,4 @@
+{"name": "Mesa auxiliar redonda", "kind": "object", "group": "Interiores / Sala", "nodes": [
+  {"id": 1, "name": "tablero", "pos": [0, 0, 0.52], "shape": "cylinder", "dims": [0.24, 0.24, 0.025], "color": "#a5733f", "segments": 28, "pattern": "madera"},
+  {"id": 2, "name": "pie", "pos": [0, 0, 0.02], "shape": "cylinder", "dims": [0.022, 0.022, 0.5], "color": "#6b4528", "segments": 28},
+  {"id": 3, "name": "base", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.16, 0.14, 0.02], "color": "#6b4528", "segments": 28}]}

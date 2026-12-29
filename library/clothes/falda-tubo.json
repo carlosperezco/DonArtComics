@@ -1,0 +1,11 @@
+{
+ "name": "Falda de tubo",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#3a3f4c",
+ "pattern": "tela",
+ "thick": 0.017,
+ "cover": [["cadera", 0.02, 0.26], ["torso", 0.02, 0.26]],
+ "skirt": {"from": -0.04, "to": 0.44, "flare": 0.98}
+}

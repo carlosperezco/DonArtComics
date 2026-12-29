@@ -1,0 +1,16 @@
+{
+ "name": "Gorro de lana",
+ "group": "Sombreros y cascos",
+ "slot": "cabeza",
+ "layer": 60,
+ "area": "cabeza",
+ "covers": true,
+ "color": "#3f6ea8",
+ "pattern": "punto",
+ "detail": 0.9,
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.055, 0.2], "dims": [0.405, 0.485, 0.455], "soft": 0.02},
+  {"bone": "cabeza", "pos": [0, 0.055, 0.69], "dims": [0.09, 0.09, 0.09], "soft": 0.04}
+ ],
+ "cut": [{"bone": "cabeza", "shape": "box", "pos": [0, 0, -0.34], "dims": [1, 1, 0.5], "round": 0.05, "soft": 0.01}]
+}

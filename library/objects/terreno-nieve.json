@@ -1,0 +1,6 @@
+{
+ "name": "Nieve", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "nieve", "items": [
+  {"kind": "calle", "name": "Rodada", "material": "tierra", "points": [-50, -4, -10, -2, 20, 4, 60, 3], "width": 3, "walk": 0, "lines": false, "curved": true, "endless": true}
+ ]}}
+}

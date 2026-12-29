@@ -1,0 +1,24 @@
+{
+ "name": "Parche en el ojo",
+ "group": "Piratas",
+ "layer": 70,
+ "area": "cabeza",
+ "color": "#1c1a1d",
+ "detail": 0.7,
+ "parts": [
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.092, 0.03, 0.082],
+   "pos": [0, -0.375, -0.005],
+   "euler": [0, 0, 18],
+   "anchor": "ojo",
+   "side": "izq"
+  }
+ ],
+ "add": [{"bone": "cabeza", "pos": [0, 0.045, 0.135], "dims": [0.352, 0.44, 0.388], "soft": 0.01}],
+ "cut": [
+  {"bone": "cabeza", "shape": "box", "pos": [0, 0, 0.56], "dims": [0.9, 0.9, 0.4], "euler": [0, -24, 0], "round": 0.05, "soft": 0.004},
+  {"bone": "cabeza", "shape": "box", "pos": [0, 0, -0.28], "dims": [0.9, 0.9, 0.4], "euler": [0, -24, 0], "round": 0.05, "soft": 0.004}
+ ]
+}

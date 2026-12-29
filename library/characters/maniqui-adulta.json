@@ -1,0 +1,10 @@
+{
+ "name": "Mujer",
+ "kind": "character", "group": "Personas",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 166, "edad": 31, "sexo": 1, "imc": 22},
+  "colors": {"piel": "#efc2a0", "pelo": "#7a3b22", "ojos": "#4c6a4a"},
+  "wear": ["clothes/melena", "clothes/vestido", {"use": "clothes/zapatos", "color": "#8a4a34"}]
+ }
+}

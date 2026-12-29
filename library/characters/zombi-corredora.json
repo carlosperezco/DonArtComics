@@ -1,0 +1,10 @@
+{
+ "name": "Zombi corredora",
+ "kind": "character", "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 169, "edad": 32, "sexo": 1, "imc": 18, "musculo": 0.3, "encorvado": 0.5, "ojeras": 1, "parpado": 0.5, "pecho": 0.75},
+  "colors": {"piel": "#8fa693", "pelo": "#7a4a2c", "ojos": "#e2dfb0"},
+  "wear": ["clothes/pelo-revuelto", {"use": "clothes/mallas", "color": "#4a4458"}, {"use": "clothes/camiseta", "color": "#b98a3c"}, "clothes/deportivas"]
+ }
+}

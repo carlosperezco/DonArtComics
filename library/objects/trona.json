@@ -1,0 +1,10 @@
+{"name": "Trona de bebé", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "asiento", "pos": [0, 0, 0.52], "shape": "box", "dims": [0.32, 0.3, 0.03], "color": "#a5733f", "pattern": "madera"},
+  {"id": 2, "name": "respaldo", "pos": [0, 0.145, 0.55], "shape": "box", "dims": [0.32, 0.025, 0.34], "color": "#8fcbe0", "euler": [-8, 0, 0]},
+  {"id": 3, "name": "pata 1", "pos": [0.24, 0.24, 0], "shape": "cylinder", "dims": [0.018, 0.018, 0.54], "color": "#a5733f", "euler": [9, -9, 0]},
+  {"id": 4, "name": "pata 2", "pos": [0.24, -0.24, 0], "shape": "cylinder", "dims": [0.018, 0.018, 0.54], "color": "#a5733f", "euler": [-9, -9, 0]},
+  {"id": 5, "name": "pata 3", "pos": [-0.24, 0.24, 0], "shape": "cylinder", "dims": [0.018, 0.018, 0.54], "color": "#a5733f", "euler": [9, 9, 0]},
+  {"id": 6, "name": "pata 4", "pos": [-0.24, -0.24, 0], "shape": "cylinder", "dims": [0.018, 0.018, 0.54], "color": "#a5733f", "euler": [-9, 9, 0]},
+  {"id": 7, "name": "bandeja", "pos": [0, -0.24, 0.74], "shape": "sculpt", "dims": [1, 1, 1], "color": "#f4f1ea", "sculpt": {"cell": 0.01, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.22, 0.14, 0.015], "round": 0.6, "soft": 0.02}]}},
+  {"id": 8, "name": "brazo", "pos": [0.165, -0.04, 0.56], "shape": "box", "dims": [0.025, 0.26, 0.18], "color": "#a5733f", "pattern": "madera"},
+  {"id": 9, "name": "brazo 2", "pos": [-0.165, -0.04, 0.56], "shape": "box", "dims": [0.025, 0.26, 0.18], "color": "#a5733f", "pattern": "madera"}]}

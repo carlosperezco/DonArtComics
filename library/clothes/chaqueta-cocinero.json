@@ -1,0 +1,32 @@
+{
+ "name": "Chaqueta de cocinero",
+ "group": "Camisas y camisetas",
+ "slot": "torso",
+ "layer": 24,
+ "color": "#f4f3ee",
+ "pattern": "tela",
+ "thick": 0.019,
+ "fold": 0.003,
+ "foldSize": 0.08,
+ "cover": [["cadera", -0.03, 2], ["torso", -0.03, 1.04], ["cuello", -1, 0.62], ["brazo", -1, 2], ["antebrazo", -1, 0.95]],
+ "paint": [
+  {
+   "bone": "torso",
+   "pos": [0, -0.17, 0],
+   "dims": [0.1, 0.17, 0.1],
+   "path": [0.075, 0.43, 0.075, -0.12, 0.071, -0.12, 0.071, 0.43],
+   "edge": false,
+   "shade": 0.88
+  },
+  {"bone": "torso", "pos": [0.048, -0.17, 0.36], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#2a2a2e"},
+  {"bone": "torso", "pos": [0.048, -0.17, 0.28], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#2a2a2e"},
+  {"bone": "torso", "pos": [0.048, -0.17, 0.2], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#2a2a2e"},
+  {"bone": "torso", "pos": [0.048, -0.17, 0.12], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#2a2a2e"},
+  {"bone": "torso", "pos": [-0.048, -0.17, 0.36], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#2a2a2e"},
+  {"bone": "torso", "pos": [-0.048, -0.17, 0.28], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#2a2a2e"},
+  {"bone": "torso", "pos": [-0.048, -0.17, 0.2], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#2a2a2e"},
+  {"bone": "torso", "pos": [-0.048, -0.17, 0.12], "dims": [0.0085, 0.17, 0.0085], "shape": "ellipsoid", "color": "#2a2a2e"},
+  {"bone": "antebrazo", "from": 0.8, "to": 0.96, "shade": 0.94}
+ ],
+ "skirt": {"from": -0.07, "to": 0.055, "flare": 1.03}
+}

@@ -1,0 +1,15 @@
+{
+ "name": "Sauce llorón",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 4,
+   "alto": 8,
+   "copa": 8,
+   "tronco": 0.6,
+   "copa_base": 0.36
+  }
+ }
+}

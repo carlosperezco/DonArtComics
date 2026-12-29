@@ -1,0 +1,11 @@
+{"name": "Despacho", "kind": "object", "group": "Interiores / Habitaciones amuebladas", "building": {"kind": "habitacion", "params": {"ancho": 4.6, "fondo": 3.8, "ventanas_fondo": 1, "ventana_ancho": 2, "cruceta": 0, "cortinas": 3, "puertas_izquierda": 1, "puerta_sitio": 1}, "colors": {"pared": "#e7e4dc", "pared_fondo": "#e7e4dc", "cortina": "#d8d3c6"}}, "instances": [
+  {"asset": "objects/escritorio", "name": "Escritorio", "pos": [0.1, 0.25, 0], "euler": [0, 0, 180]},
+  {"asset": "objects/silla-oficina", "name": "Silla de oficina", "pos": [0.1, 0.95, 0]},
+  {"asset": "objects/ordenador", "name": "Ordenador de mesa", "pos": [0.1, 0.25, 0.745], "euler": [0, 0, 180]},
+  {"asset": "objects/estanteria", "name": "Estantería con libros", "pos": [2.13, 0.9, 0], "euler": [0, 0, -90]},
+  {"asset": "objects/archivador", "name": "Archivador", "pos": [1.98, -0.35, 0], "euler": [0, 0, -90]},
+  {"asset": "objects/planta-maceta", "name": "Planta en maceta", "pos": [-1.9, 1.6, 0]},
+  {"asset": "objects/silla-comedor", "name": "Silla de comedor", "pos": [-0.4, -0.85, 0], "euler": [0, 0, 160]},
+  {"asset": "objects/silla-comedor", "name": "Silla de comedor 2", "pos": [0.6, -0.85, 0], "euler": [0, 0, -160]},
+  {"asset": "objects/reloj-pared", "name": "Reloj de pared", "pos": [0.7, -0.02, 0], "parent": "pared izquierda"},
+  {"asset": "objects/lampara-techo", "name": "Lámpara de techo", "pos": [0, -0.2, 0.0]}]}

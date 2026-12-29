@@ -1,0 +1,19 @@
+{
+ "name": "Volcán",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "montana",
+  "params": {
+   "tipo": 3,
+   "ancho": 360,
+   "fondo": 360,
+   "alto": 140,
+   "aspereza": 0.6,
+   "nieve": 0.18
+  },
+  "colors": {
+   "roca": "#6b5f5a"
+  }
+ }
+}

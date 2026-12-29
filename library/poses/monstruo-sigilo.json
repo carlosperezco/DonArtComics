@@ -1,0 +1,15 @@
+{"name": "Andando de puntillas", "rig": "monstruo", "group": "Moverse", "joints": [
+  {"joint": "cuerpo", "swing": [18.0, 0]}, 
+  {"joint": "cabeza", "swing": [6.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [-58.0, 0]}, 
+  {"joint": "muslo_der", "swing": [-14.0, 0]}, 
+  {"joint": "pierna_izq", "swing": [72.0, 0]}, 
+  {"joint": "pierna_der", "swing": [34.0, 0]}, 
+  {"joint": "pie_izq", "swing": [10.0, 0]}, 
+  {"joint": "pie_der", "swing": [-20.0, 0]}, 
+  {"joint": "brazo_izq", "swing": [-56.0, -16]}, 
+  {"joint": "brazo_der", "swing": [-56.0, 16]}, 
+  {"joint": "antebrazo_izq", "swing": [-70.0, 0]}, 
+  {"joint": "antebrazo_der", "swing": [-70.0, 0]}, 
+  {"joint": "mano_izq", "swing": [50.0, 0]}, 
+  {"joint": "mano_der", "swing": [50.0, 0]}]}

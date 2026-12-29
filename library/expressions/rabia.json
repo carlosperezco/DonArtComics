@@ -1,0 +1,5 @@
+{
+ "name": "Rabia",
+ "parts": [],
+ "face": {"browTilt": 1.4, "browLift": -0.8, "teeth": 1, "mouthOpen": 0.18, "mouthWidth": 1.25, "mouthCurve": -0.4, "eyeL": 0.75, "eyeR": 0.75}
+}

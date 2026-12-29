@@ -1,0 +1,24 @@
+{
+ "name": "Mirar el móvil", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [6, 0]},
+  {"joint": "cuello", "swing": [10, 0]},
+  {"joint": "cabeza", "swing": [22, 0], "twist": -6},
+  {"joint": "brazo_der", "swing": [-36, 2], "twist": -22},
+  {"joint": "antebrazo_der", "swing": [-94, 0], "twist": -65},
+  {"joint": "brazo_izq", "swing": [4, 8]},
+  {"joint": "antebrazo_izq", "swing": [-24, 0]},
+  {"joint": "muslo_der", "swing": [-14, -8], "twist": -10},
+  {"joint": "pantorrilla_der", "swing": [16, 0]},
+  {"joint": "indice1_der", "euler": [-42, 0, 0]},
+  {"joint": "indice2_der", "euler": [-62, 0, 0]},
+  {"joint": "medio1_der", "euler": [-42, 0, 0]},
+  {"joint": "medio2_der", "euler": [-62, 0, 0]},
+  {"joint": "anular1_der", "euler": [-42, 0, 0]},
+  {"joint": "anular2_der", "euler": [-62, 0, 0]},
+  {"joint": "menique1_der", "euler": [-42, 0, 0]},
+  {"joint": "menique2_der", "euler": [-62, 0, 0]},
+  {"joint": "pulgar1_der", "swing": [-22, 34]},
+  {"joint": "pulgar2_der", "swing": [-15, 30]}
+ ]
+}

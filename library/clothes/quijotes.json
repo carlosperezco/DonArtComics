@@ -1,0 +1,9 @@
+{
+ "name": "Quijotes",
+ "group": "Armadura y guerreros",
+ "layer": 34,
+ "thick": 0.014,
+ "color": "#aeb6c2",
+ "shine": 0.93,
+ "cover": [["muslo", 0.3, 0.93]]
+}

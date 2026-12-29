@@ -1,0 +1,17 @@
+{
+ "name": "Cerca", "kind": "object", "group": "Calle y patio",
+ "nodes": [
+  {"id": 1, "name": "larguero1", "pos": [0, 0, 0.25], "shape": "box", "dims": [4, 0.05, 0.12], "color": "#ffffff"},
+  {"id": 2, "name": "larguero2", "pos": [0, 0, 0.65], "shape": "box", "dims": [4, 0.05, 0.12], "color": "#ffffff"},
+  {"id": 3, "name": "tabla0", "pos": [-1.8, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"},
+  {"id": 4, "name": "tabla1", "pos": [-1.4, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"},
+  {"id": 5, "name": "tabla2", "pos": [-1.0, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"},
+  {"id": 6, "name": "tabla3", "pos": [-0.5999999999999999, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"},
+  {"id": 7, "name": "tabla4", "pos": [-0.19999999999999996, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"},
+  {"id": 8, "name": "tabla5", "pos": [0.19999999999999996, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"},
+  {"id": 9, "name": "tabla6", "pos": [0.6000000000000003, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"},
+  {"id": 10, "name": "tabla7", "pos": [1.0000000000000002, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"},
+  {"id": 11, "name": "tabla8", "pos": [1.4000000000000001, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"},
+  {"id": 12, "name": "tabla9", "pos": [1.8, -0.05, 0], "shape": "box", "dims": [0.16, 0.05, 0.95], "color": "#ffffff"}
+ ]
+}

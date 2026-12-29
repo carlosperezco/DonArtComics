@@ -1,0 +1,13 @@
+{"name": "En el suelo, apoyado en el codo", "group": "Sentado, agachado y tumbado", "rig": "humano", "joints": [
+  {"joint": "cadera", "swing": [-52, 0]}, 
+  {"joint": "torso", "swing": [10, 0]}, 
+  {"joint": "cabeza", "swing": [12, 0]}, 
+  {"joint": "brazo_izq", "swing": [52, 14]}, 
+  {"joint": "antebrazo_izq", "swing": [-70, 0]}, 
+  {"joint": "brazo_der", "swing": [46, -22]}, 
+  {"joint": "antebrazo_der", "swing": [-50, 0]}, 
+  {"joint": "muslo_izq", "swing": [-58, 14]}, 
+  {"joint": "pantorrilla_izq", "swing": [76, 0]}, 
+  {"joint": "muslo_der", "swing": [-30, -14]}, 
+  {"joint": "pantorrilla_der", "swing": [18, 0]}
+ ]}

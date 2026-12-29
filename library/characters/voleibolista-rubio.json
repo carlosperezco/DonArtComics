@@ -1,0 +1,10 @@
+{
+ "name": "Jugador rubio",
+ "kind": "character", "group": "Deportistas",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 187, "edad": 27, "sexo": 0, "imc": 23, "musculo": 0.65},
+  "colors": {"piel": "#e3ad84", "pelo": "#c9a05a", "ojos": "#4a7a9a"},
+  "wear": ["clothes/pelo-corto", "clothes/banador", {"use": "clothes/munequeras", "color": "#e2483d"}]
+ }
+}

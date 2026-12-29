@@ -1,0 +1,11 @@
+{"name": "Dormitorio", "kind": "object", "group": "Interiores / Habitaciones amuebladas", "building": {"kind": "habitacion", "params": {"ancho": 4.8, "fondo": 4.2, "ventanas_fondo": 0, "ventanas_derecha": 1, "ventana_ancho": 1.7, "puertas_izquierda": 1, "puerta_sitio": 1, "cortinas": 1}, "colors": {"pared": "#e9e1d6", "pared_fondo": "#8aa0b3", "cortina": "#dfe6ea"}}, "instances": [
+  {"asset": "objects/cama-doble", "name": "Cama doble", "pos": [0, 1.02, 0]},
+  {"asset": "objects/mesilla", "name": "Mesilla de noche", "pos": [-1.12, 1.86, 0]},
+  {"asset": "objects/mesilla", "name": "Mesilla de noche 2", "pos": [1.12, 1.86, 0]},
+  {"asset": "objects/lampara-mesa", "name": "Lámpara de mesa", "pos": [-1.12, 1.84, 0.545]},
+  {"asset": "objects/lampara-mesa", "name": "Lámpara de mesa 2", "pos": [1.12, 1.84, 0.545]},
+  {"asset": "objects/armario", "name": "Armario de dos puertas", "pos": [-2.08, 1.25, 0], "euler": [0, 0, 90]},
+  {"asset": "objects/comoda", "name": "Cómoda con espejo", "pos": [2.13, -1.35, 0], "euler": [0, 0, -90]},
+  {"asset": "objects/alfombra", "name": "Alfombra", "pos": [0, -1.05, 0]},
+  {"asset": "objects/cuadro-paisaje", "name": "Cuadro: paisaje", "pos": [0, -0.02, 0.15], "parent": "pared fondo"},
+  {"asset": "objects/lampara-techo", "name": "Lámpara de techo", "pos": [0, -0.6, 0.0]}]}

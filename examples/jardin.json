@@ -1,0 +1,41 @@
+{
+ "title": "Jardín de prueba",
+ "scenes": [{
+  "name": "Jardín",
+  "skyTop": "#8cc4e8", "skyBottom": "#eaf5fa",
+  "cameras": [
+   {"name": "Plano general", "eye": [7, -13, 3.4], "target": [0.2, -2, 1.5], "fovDeg": 38},
+   {"name": "Plano medio", "eye": [2.2, -9.2, 1.25], "target": [0.1, -5.2, 0.75], "fovDeg": 36},
+   {"name": "Superior", "eye": [0, -3, 30], "target": [0, -3, 0], "ortho": true, "orthoHeight": 16},
+   {"name": "Lateral", "eye": [30, -3, 2.5], "target": [0, -3, 2.5], "ortho": true, "orthoHeight": 9}
+  ],
+  "lights": [{"name": "Sol", "toLight": [0.75, -0.7, 1.0], "intensity": 1}],
+  "instances": [
+   {"asset": "objects/cesped"},
+   {"asset": "objects/casa"},
+   {"asset": "objects/arbol", "pos": [-5.6, -1.5, 0]},
+   {"asset": "objects/arbol", "pos": [6.2, 3.5, 0], "euler": [0, 0, 70]},
+   {"asset": "objects/cerca", "pos": [-3.2, -6.6, 0]},
+   {"asset": "characters/maniqui-nino", "name": "Niño", "pos": [0.5, -5.4, 0], "euler": [0, 0, 20],
+    "joints": [{"joint": "brazo_izq", "euler": [0, 125, 0]}, {"joint": "antebrazo_izq", "euler": [0, 35, 0]},
+               {"joint": "muslo_der", "euler": [-18, 0, 0]}, {"joint": "muslo_izq", "euler": [12, 0, 0]}]},
+   {"asset": "characters/maniqui-adulto", "name": "Adulto", "pos": [-0.8, -4.3, 0], "euler": [0, 0, 15],
+    "joints": [{"joint": "brazo_der", "euler": [0, 30, 0]}, {"joint": "antebrazo_der", "euler": [0, -75, 0]}]},
+   {"asset": "characters/perro", "name": "Perro", "pos": [1.5, -5.6, 0], "euler": [0, 0, -50]}
+  ]
+ }],
+ "cover": {"panel": {"camera": 1, "distance": 4.6},
+  "texts": [{"balloon": "none", "text": "JARDÍN", "font": "Bangers", "size": 92, "lineWidth": 1.6, "box": [10, 10, 148, 20], "angle": 4}]},
+ "pages": [
+  {"texts": [
+    {"balloon": "caption", "text": "Domingo por la mañana…", "box": [13, 13, 42, 5]},
+    {"balloon": "speech", "text": "¡Hola! ¿Jugamos?", "box": [48, 94, 32, 5], "tail": [57, 118]},
+    {"balloon": "thought", "text": "Quiero una galleta", "box": [90, 100, 36, 5], "tail": [97, 142]},
+    {"balloon": "shout", "text": "¡Ven aquí!", "box": [42, 176, 38, 5], "tail": [48, 200]},
+    {"balloon": "whisper", "text": "…ya voy", "box": [94, 176, 30, 5], "tail": [112, 193]},
+    {"balloon": "none", "text": "¡GUAU!", "size": 34, "box": [112, 212, 44, 10], "angle": 12}],
+   "rows": 3, "cols": 2, "merge": [[0, 0, 1, 2]],
+   "panels": [{"camera": 0, "distance": 12}, {"camera": 1, "distance": 4.6}, {"camera": 3, "style": "boceto", "line": "natural"},
+              {"camera": 1, "distance": 4.6, "style": "noir", "line": "curved"}, {"camera": 1, "distance": 4.6, "style": "manga", "feather": 8}]}
+ ]
+}

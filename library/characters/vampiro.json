@@ -1,0 +1,48 @@
+{
+ "name": "Vampiro",
+ "kind": "character",
+ "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 186,
+   "edad": 42,
+   "sexo": 0,
+   "imc": 20.5,
+   "musculo": 0.25,
+   "menton": 1.15,
+   "cejas_forma": 3,
+   "nariz_forma": 2,
+   "ojeras": 0.7
+  },
+  "colors": {
+   "piel": "#d9d3d2",
+   "pelo": "#17151a",
+   "ojos": "#b3202a"
+  },
+  "wear": [
+   "clothes/pelo-atras",
+   "accessories/colmillos-vampiro",
+   {
+    "use": "clothes/camisa-vestir",
+    "color": "#f4f1ee"
+   },
+   {
+    "use": "clothes/chaleco",
+    "color": "#6b1a24"
+   },
+   {
+    "use": "clothes/pantalon-vestir",
+    "color": "#1c1a20"
+   },
+   {
+    "use": "clothes/zapatos-vestir",
+    "color": "#121114"
+   },
+   {
+    "use": "clothes/capa",
+    "color": "#2a0f16"
+   }
+  ]
+ }
+}

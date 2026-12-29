@@ -1,0 +1,13 @@
+{
+ "name": "Hombreras",
+ "group": "Armadura y guerreros",
+ "layer": 48,
+ "color": "#aeb6c2",
+ "shine": 0.93,
+ "add": [
+  {"bone": "brazo", "pos": [0.012, 0, 0.035], "dims": [0.092, 0.098, 0.088], "soft": 0.012, "euler": [0, 8, 0]},
+  {"bone": "brazo", "pos": [0.012, 0, 0.095], "dims": [0.08, 0.086, 0.07], "soft": 0.004},
+  {"bone": "brazo", "pos": [0.01, 0, 0.14], "dims": [0.072, 0.077, 0.058], "soft": 0.004}
+ ],
+ "cut": [{"bone": "brazo", "shape": "box", "pos": [-0.115, 0, 0.1], "dims": [0.075, 0.2, 0.2], "soft": 0.012}]
+}

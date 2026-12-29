@@ -1,0 +1,17 @@
+{
+ "name": "Golpe desde arriba",
+ "group": "Combate con armas", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [-14, 0], "twist": -8},
+  {"joint": "cabeza", "swing": [6, 0]},
+  {"joint": "brazo_der", "swing": [-165, 6]},
+  {"joint": "antebrazo_der", "swing": [-62, 0]},
+  {"joint": "brazo_izq", "swing": [-158, -6]},
+  {"joint": "antebrazo_izq", "swing": [-62, 0]},
+  {"joint": "muslo_izq", "swing": [-42, 6]},
+  {"joint": "pantorrilla_izq", "swing": [40, 0]},
+  {"joint": "muslo_der", "swing": [24, -8], "twist": -15},
+  {"joint": "pantorrilla_der", "swing": [22, 0]},
+  {"joint": "pie_der", "swing": [-20, 0]}
+ ]
+}

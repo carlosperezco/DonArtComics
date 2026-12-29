@@ -1,0 +1,17 @@
+{
+ "name": "Camiseta de tirantes",
+ "group": "Camisas y camisetas",
+ "slot": "torso",
+ "layer": 20,
+ "color": "#f2f0ea",
+ "pattern": "tela",
+ "thick": 0.014,
+ "fold": 0.0015,
+ "foldSize": 0.07,
+ "cover": [["cadera", 0.145, 2], ["torso", 0.145, 1.02]],
+ "cut": [
+  {"bone": "torso", "pos": [0, -0.12, 0.42], "dims": [0.058, 0.14, 0.12], "soft": 0.01},
+  {"bone": "torso", "pos": [0, 0.12, 0.44], "dims": [0.056, 0.14, 0.09], "soft": 0.01},
+  {"bone": "torso", "pos": [0.215, 0, 0.355], "dims": [0.122, 0.3, 0.175], "soft": 0.01, "both": true}
+ ]
+}

@@ -1,0 +1,15 @@
+{"name": "Atento", "rig": "caballo", "group": "Quieto", "joints": [
+  {"joint": "cuello", "swing": [-14.0, 0]}, 
+  {"joint": "cuello2", "swing": [-6.0, 0]}, 
+  {"joint": "cabeza", "swing": [6.0, 0]}, 
+  {"joint": "cola", "swing": [22.0, 0]}, 
+  {"joint": "cola2", "swing": [10.0, 0]}, 
+  {"joint": "antebrazo_izq", "swing": [6.98, 0]}, 
+  {"joint": "antebrazo_der", "swing": [3.54, 0]}, 
+  {"joint": "cana_del_izq", "swing": [-15.89, 0]}, 
+  {"joint": "cana_del_der", "swing": [-13.11, 0]}, 
+  {"joint": "casco_del_izq", "swing": [8.91, 0]}, 
+  {"joint": "casco_del_der", "swing": [9.56, 0]}, 
+  {"joint": "pierna_der", "swing": [-0.24, 0]}, 
+  {"joint": "cana_tra_der", "swing": [13.96, 0]}, 
+  {"joint": "casco_tra_der", "swing": [-13.72, 0]}]}

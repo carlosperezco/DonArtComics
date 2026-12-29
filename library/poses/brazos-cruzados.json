@@ -1,0 +1,9 @@
+{
+ "name": "Brazos cruzados", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "brazo_izq", "swing": [-42, 6], "twist": 62},
+  {"joint": "antebrazo_izq", "swing": [-104, 0]},
+  {"joint": "brazo_der", "swing": [-34, -6], "twist": -62},
+  {"joint": "antebrazo_der", "swing": [-106, 0]}
+ ]
+}

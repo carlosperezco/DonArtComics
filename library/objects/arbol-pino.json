@@ -1,0 +1,15 @@
+{
+ "name": "Pino",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 2,
+   "alto": 11,
+   "copa": 5,
+   "tronco": 0.4,
+   "copa_base": 0.14
+  }
+ }
+}

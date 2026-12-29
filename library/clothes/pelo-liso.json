@@ -1,0 +1,27 @@
+{
+ "name": "Muy largo y liso",
+ "group": "Peinados",
+ "detail": 0.9,
+ "color": "pelo",
+ "flow": "raya", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.075, 0.165], "dims": [0.365, 0.435, 0.385], "soft": 0.03},
+  {"bone": "cabeza", "pos": [0, 0.17, -0.06], "dims": [0.335, 0.3, 0.3], "soft": 0.06},
+  {"bone": "cabeza", "pos": [0, 0.17, -0.1], "dims": [0.375, 0.31, 0.42], "soft": 0.08},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.24, 0.08, 0.16], "to": [0.31, 0.12, -1.45], "dims": [0.1, 0.085, 0.01], "soft": 0.1, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.15, 0.27, 0.16], "to": [0.18, 0.28, -1.45], "dims": [0.13, 0.11, 0.01], "soft": 0.1, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, 0.3, 0.1], "to": [0, 0.31, -1.45], "dims": [0.14, 0.12, 0.01], "soft": 0.1}
+ ],
+ "cut": [
+  {"bone": "cabeza", "pos": [0, -0.47, -0.14], "dims": [0.268, 0.38, 0.485], "soft": 0.04},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, -0.42, 0.47], "to": [0, 0.1, 0.575], "dims": [0.016, 0.01, 0.01], "soft": 0.012}
+ ],
+ "over": [
+  {"bone": "cabeza", "shape": "cone", "pos": [0.335, 0.0, 0.12], "to": [0.345, -0.03, -1.2], "dims": [0.055, 0.05, 0.01], "soft": 0.04, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.04, -0.25, 0.47], "to": [0.18, -0.335, 0.33], "dims": [0.055, 0.0563, 0.01], "soft": 0.05, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.18, -0.335, 0.33], "to": [0.285, -0.25, 0.08], "dims": [0.0563, 0.0575, 0.01], "soft": 0.05, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.285, -0.25, 0.08], "to": [0.325, -0.13, -0.3], "dims": [0.0575, 0.0587, 0.01], "soft": 0.05, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.325, -0.13, -0.3], "to": [0.33, -0.1, -0.8], "dims": [0.0587, 0.06, 0.01], "soft": 0.05, "both": true}
+ ]
+}

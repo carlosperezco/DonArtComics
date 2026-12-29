@@ -1,0 +1,18 @@
+{
+ "name": "Carpeta con pinza",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "tabla", "pos": [0, 0.004, 0], "shape": "box", "dims": [0.23, 0.006, 0.32], "color": "#9a6a3a", "pattern": "madera"},
+  {"id": 2, "name": "papel", "pos": [0, -0.0, 0.012], "shape": "box", "dims": [0.205, 0.002, 0.275], "color": "#f6f5f0"},
+  {"id": 3, "name": "pinza", "pos": [0, -0.003, 0.293], "shape": "box", "dims": [0.09, 0.014, 0.025], "color": "#9aa1ab", "shine": 0.7},
+  {"id": 4, "name": "linea0", "pos": [0, -0.0015, 0.06], "shape": "box", "dims": [0.16, 0.001, 0.003], "color": "#8a8f98"},
+  {"id": 5, "name": "linea1", "pos": [0, -0.0015, 0.09], "shape": "box", "dims": [0.16, 0.001, 0.003], "color": "#8a8f98"},
+  {"id": 6, "name": "linea2", "pos": [0, -0.0015, 0.12], "shape": "box", "dims": [0.16, 0.001, 0.003], "color": "#8a8f98"},
+  {"id": 7, "name": "linea3", "pos": [0, -0.0015, 0.15], "shape": "box", "dims": [0.16, 0.001, 0.003], "color": "#8a8f98"},
+  {"id": 8, "name": "linea4", "pos": [0, -0.0015, 0.18], "shape": "box", "dims": [0.16, 0.001, 0.003], "color": "#8a8f98"},
+  {"id": 9, "name": "linea5", "pos": [0, -0.0015, 0.21], "shape": "box", "dims": [0.16, 0.001, 0.003], "color": "#8a8f98"},
+  {"id": 10, "name": "recto", "pos": [-0.03, 0.016, 0.05], "euler": [-35, 0, 180]},
+  {"id": 11, "name": "recto_izq", "pos": [0.03, 0.016, 0.05], "euler": [-35, 0, 180]}
+ ]
+}

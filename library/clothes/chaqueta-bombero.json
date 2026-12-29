@@ -1,0 +1,27 @@
+{
+ "name": "Chaqueta de bombero",
+ "group": "Chaquetas y abrigos",
+ "slot": "abrigo",
+ "layer": 40,
+ "color": "#2e3138",
+ "pattern": "tela",
+ "thick": 0.03,
+ "fold": 0.005,
+ "foldSize": 0.09,
+ "cover": [["cadera", -0.03, 2], ["torso", -0.03, 1.05], ["cuello", -1, 0.7], ["brazo", -1, 2], ["antebrazo", -1, 0.95]],
+ "paint": [
+  {"bone": "torso", "from": 0.42, "to": 0.52, "color": "#d7e23a"},
+  {"bone": "torso", "from": 0.448, "to": 0.492, "color": "#d9dde0"},
+  {"bone": "cadera", "from": -0.13, "to": -0.03, "color": "#d7e23a"},
+  {"bone": "cadera", "from": -0.10200000000000001, "to": -0.058, "color": "#d9dde0"},
+  {"bone": "torso", "from": -0.13, "to": -0.03, "color": "#d7e23a"},
+  {"bone": "torso", "from": -0.10200000000000001, "to": -0.058, "color": "#d9dde0"},
+  {"bone": "brazo", "from": 0.62, "to": 0.8, "color": "#d7e23a"},
+  {"bone": "brazo", "from": 0.6704, "to": 0.7496, "color": "#d9dde0"},
+  {"bone": "antebrazo", "from": 0.6, "to": 0.78, "color": "#d7e23a"},
+  {"bone": "antebrazo", "from": 0.6504, "to": 0.7296, "color": "#d9dde0"},
+  {"bone": "torso", "pos": [0, -0.17, 0.18], "dims": [0.018, 0.17, 0.34], "shade": 0.8},
+  {"bone": "torso", "pos": [0.085, -0.17, 0.31], "dims": [0.034, 0.17, 0.036], "line": true, "both": true}
+ ],
+ "skirt": {"from": -0.07, "to": 0.085, "flare": 1.03}
+}

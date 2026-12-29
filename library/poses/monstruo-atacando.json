@@ -1,0 +1,12 @@
+{"name": "Atacando", "rig": "monstruo", "group": "Moverse", "joints": [
+  {"joint": "cuerpo", "swing": [14.0, 0]}, 
+  {"joint": "cabeza", "swing": [-6.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [-34.0, 0]}, 
+  {"joint": "muslo_der", "swing": [20.0, 0]}, 
+  {"joint": "pierna_izq", "swing": [26.0, 0]}, 
+  {"joint": "pierna_der", "swing": [14.0, 0]}, 
+  {"joint": "pie_der", "swing": [-14.0, 0]}, 
+  {"joint": "brazo_izq", "swing": [-46.0, 74]}, 
+  {"joint": "brazo_der", "swing": [-64.0, 4]}, 
+  {"joint": "antebrazo_izq", "swing": [-40.0, 0]}, 
+  {"joint": "antebrazo_der", "swing": [-46.0, 0]}]}

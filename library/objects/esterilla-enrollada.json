@@ -1,0 +1,12 @@
+{
+ "name": "Esterilla enrollada",
+ "kind": "object",
+ "group": "Gimnasio",
+ "nodes": [
+  {"id": 1, "name": "esterilla enrollada"},
+  {"id": 2, "parent": 1, "name": "rollo", "pos": [-0.32, 0, 0.075], "shape": "cylinder", "dims": [0.075, 0.075, 0.64], "color": "#7c5cb0", "euler": [0, 90, 0]},
+  {"id": 3, "parent": 1, "name": "centro", "pos": [-0.322, 0, 0.075], "shape": "cylinder", "dims": [0.045, 0.045, 0.644], "color": "#5f4390", "euler": [0, 90, 0]},
+  {"id": 4, "parent": 1, "name": "cinta -0.17", "pos": [-0.17, 0, 0.075], "shape": "cylinder", "dims": [0.078, 0.078, 0.03], "color": "#f0ece2", "euler": [0, 90, 0]},
+  {"id": 5, "parent": 1, "name": "cinta 0.14", "pos": [0.14, 0, 0.075], "shape": "cylinder", "dims": [0.078, 0.078, 0.03], "color": "#f0ece2", "euler": [0, 90, 0]}
+ ]
+}

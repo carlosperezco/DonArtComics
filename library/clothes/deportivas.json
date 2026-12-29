@@ -1,0 +1,14 @@
+{
+ "name": "Zapatillas deportivas",
+ "group": "Calzado",
+ "slot": "pies",
+ "layer": 12,
+ "area": "pies",
+ "color": "#e8503a",
+ "thick": 0.011,
+ "cover": [["pie", -0.9, 3], ["pantorrilla", 0.95, 2]],
+ "paint": [
+  {"bone": "pie", "pos": [0, 0.08, 0.079], "dims": [0.3, 0.5, 0.026], "color": "#f6f4ee"},
+  {"bone": "pie", "pos": [0, 0.075, 0.03], "dims": [0.3, 0.012, 0.05], "euler": [-25, 0, 0], "color": "#f6f4ee"}
+ ]
+}

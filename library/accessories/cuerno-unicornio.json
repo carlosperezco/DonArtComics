@@ -1,0 +1,2 @@
+{"name": "Cuerno de unicornio", "group": "Fantasía", "layer": 66, "color": "#ecd18a", "parts": [
+  {"bone": "cabeza", "shape": "cylinder", "dims": [0.045, 0.001, 0.44944], "pos": [0, -0.3, 0.3], "euler": [20.85446, 0.0, 0], "segments": 16, "shine": 0.6}]}

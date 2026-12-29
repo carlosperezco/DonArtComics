@@ -1,0 +1,965 @@
+{
+ "title": "Un dragón en casa",
+ "author": "Carlos N. Perez Montenegro",
+ "style": "infantil",
+ "scenes": [
+  {
+   "name": "El hallazgo",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, -0.01], "euler": [0, 0, 0]},
+    {"asset": "objects/edificio-casa-rural", "name": "Casa", "pos": [-2.2, 7.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/arbol-frondoso", "name": "Árbol", "pos": [4.6, 4.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/arbusto-flores", "name": "Arbusto", "pos": [1.6, 3.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [-6.4, 3.0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-7, 9.5, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-0.55, -0.1, 0],
+     "euler": [0, 0, 25],
+     "face": "ilusionado",
+     "hand_der": "senalando",
+     "hand_izq": "relajada",
+     "pose": "senalando"
+    },
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [0.75, 0.05, 0],
+     "euler": [0, 0, -25],
+     "face": "sorpresa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "asustado"
+    },
+    {"asset": "objects/huevo-dragon", "name": "Huevo", "pos": [0.12, -0.45, 0], "euler": [0, 0, 10]}
+   ]
+  },
+  {
+   "name": "No es una pelota",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, -0.01], "euler": [0, 0, 0]},
+    {"asset": "objects/edificio-casa-rural", "name": "Casa", "pos": [-2.2, 7.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/arbol-frondoso", "name": "Árbol", "pos": [4.6, 4.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/arbusto-flores", "name": "Arbusto", "pos": [1.6, 3.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [-6.4, 3.0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-7, 9.5, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [0.45, -0.1, 0],
+     "euler": [0, 0, -20],
+     "face": "duda",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "pensativo"
+    },
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-0.5, 0.0, 0],
+     "euler": [0, 0, 20],
+     "face": "confundido",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "no-se"
+    },
+    {"asset": "objects/huevo-dragon", "name": "Huevo", "pos": [0, -0.42, 0], "euler": [0, 0, 30]}
+   ]
+  },
+  {
+   "name": "En el cuarto",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/cuarto-infantil", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-0.55, -0.55, 0],
+     "euler": [0, 0, 50],
+     "face": "ilusionado",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "de-rodillas"
+    },
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [1.3, -0.6, 0],
+     "euler": [0, 0, -55],
+     "face": "sorpresa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "de-rodillas"
+    },
+    {"asset": "objects/huevo-dragon", "name": "Huevo", "pos": [0.36, -0.3, 0.012], "euler": [0, 0, -20]}
+   ]
+  },
+  {
+   "name": "Nace Chispa",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/cuarto-infantil", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-0.75, -0.45, 0],
+     "euler": [0, 0, 50],
+     "face": "atonito",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "sentado-suelo"
+    },
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [1.45, -0.45, 0],
+     "euler": [0, 0, -50],
+     "face": "atonito",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "asustado"
+    },
+    {"asset": "objects/huevo-roto", "name": "Cáscara", "pos": [0.45, 0.05, 0.012], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/dragoncito",
+     "name": "Chispa",
+     "pos": [0.3, -0.35, 0.012],
+     "euler": [0, 0, 28],
+     "pose": "dragon-alas-abiertas",
+     "size": 0.24,
+     "gesture": "02-contento"
+    }
+   ]
+  },
+  {
+   "name": "Un secreto",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/cuarto-infantil", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-0.35, -0.5, 0],
+     "euler": [0, 0, 35],
+     "face": "ilusionado",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "abrazar"
+    },
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [0.75, -0.45, 0],
+     "euler": [0, 0, -20],
+     "face": "preocupado",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "hablar"
+    }
+   ]
+  },
+  {
+   "name": "Achís",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {
+     "asset": "objects/cuarto-infantil",
+     "name": "Habitación",
+     "pos": [0, 0, 0],
+     "euler": [0, 0, 0],
+     "building": {"params": {"alto": 3.6}},
+     "hide": ["Lámpara de techo"]
+    },
+    {
+     "asset": "characters/dragoncito",
+     "name": "Chispa",
+     "pos": [-0.75, -0.35, 0.012],
+     "euler": [0, 0, 75],
+     "pose": "dragon-sentado",
+     "size": 0.26,
+     "gesture": "04-rugiendo"
+    },
+    {"asset": "objects/fuego-aliento", "name": "Fuego", "pos": [0, -0.35, 0.6], "euler": [0, 0, 78], "size": 0.22},
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [1.35, 0.1, 0],
+     "euler": [0, 0, -60],
+     "face": "horrorizado",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "esquiva"
+    },
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-1.45, 0.35, 0],
+     "euler": [0, 0, 60],
+     "face": "miedo",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "cubrirse"
+    }
+   ]
+  },
+  {
+   "name": "El desayuno",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/sala-cocina", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-mama",
+     "name": "Mamá",
+     "pos": [0.28, 0.98, 0],
+     "euler": [0, 0, 176],
+     "face": "sonrisa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "cocinar"
+    },
+    {"asset": "objects/sarten", "name": "Sartén", "pos": [0.14, 1.72, 0.89], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-abuelo",
+     "name": "Abuelo",
+     "pos": [-0.9, -0.55, 0.1],
+     "euler": [0, 0, 90],
+     "face": "impasible",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "sentado"
+    },
+    {
+     "asset": "characters/infantil-papa",
+     "name": "Papá",
+     "pos": [0.7, -0.55, 0.1],
+     "euler": [0, 0, -90],
+     "face": "duda",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "sentado"
+    }
+   ]
+  },
+  {
+   "name": "La nevera",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {
+     "asset": "objects/sala-cocina",
+     "name": "Habitación",
+     "pos": [0, 0, 0],
+     "euler": [0, 0, 0],
+     "joints": [{"joint": "puerta de abajo", "euler": [0, 0, 112]}],
+     "hide": ["Mesa redonda con mantel", "Silla de comedor", "Silla de comedor 2", "Silla de comedor 3", "Taza", "Vajilla para una persona"]
+    },
+    {
+     "asset": "characters/dragoncito",
+     "name": "Chispa",
+     "pos": [-2.05, 0.98, 0.0],
+     "euler": [0, 0, 150],
+     "pose": "dragon-sentado",
+     "size": 0.25,
+     "gesture": "14-comiendo"
+    }
+   ]
+  },
+  {
+   "name": "Un cocodrilo",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/sala-cocina", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-mama",
+     "name": "Mamá",
+     "pos": [-0.3, 0.55, 0],
+     "euler": [0, 0, 75],
+     "face": "gritando",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "asustado"
+    },
+    {
+     "asset": "characters/infantil-papa",
+     "name": "Papá",
+     "pos": [0.55, -0.0, 0],
+     "euler": [0, 0, 70],
+     "face": "atonito",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "brazos-arriba"
+    }
+   ]
+  },
+  {
+   "name": "Se llama Chispa",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {
+     "asset": "objects/sala-cocina",
+     "name": "Habitación",
+     "pos": [0, 0, 0],
+     "euler": [0, 0, 0],
+     "joints": [{"joint": "puerta de abajo", "euler": [0, 0, 112]}],
+     "hide": ["Mesa redonda con mantel", "Silla de comedor", "Silla de comedor 2", "Silla de comedor 3", "Taza", "Vajilla para una persona"]
+    },
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-0.9, 0.75, 0],
+     "euler": [0, 0, -10],
+     "face": "timido",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "explicar"
+    },
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [-0.1, 0.7, 0],
+     "euler": [0, 0, -5],
+     "face": "sonrisa-feliz",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "relajado"
+    },
+    {
+     "asset": "characters/dragoncito",
+     "name": "Chispa",
+     "pos": [-1.75, 0.75, 0],
+     "euler": [0, 0, 40],
+     "pose": "dragon-sentado",
+     "size": 0.27,
+     "gesture": "02-contento"
+    }
+   ]
+  },
+  {
+   "name": "Reunión familiar",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/sala", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-papa",
+     "name": "Papá",
+     "pos": [-0.62, 1.6, 0.14],
+     "euler": [0, 0, 0],
+     "face": "serio",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "sentado"
+    },
+    {
+     "asset": "characters/infantil-mama",
+     "name": "Mamá",
+     "pos": [0.0, 1.6, 0.14],
+     "euler": [0, 0, 0],
+     "face": "desconfiado",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "sentado-piernas-cruzadas"
+    },
+    {
+     "asset": "characters/infantil-abuelo",
+     "name": "Abuelo",
+     "pos": [0.62, 1.6, 0.14],
+     "euler": [0, 0, 0],
+     "face": "duda",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "sentado"
+    },
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-1.05, -0.75, 0],
+     "euler": [0, 0, 160],
+     "face": "preocupado",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "explicar"
+    },
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [1.05, -0.75, 0],
+     "euler": [0, 0, -160],
+     "face": "triste",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "relajado"
+    },
+    {
+     "asset": "characters/dragoncito",
+     "name": "Chispa",
+     "pos": [0.05, -0.95, 0],
+     "euler": [0, 0, 180],
+     "pose": "dragon-sentado",
+     "size": 0.27,
+     "gesture": "09-triste"
+    }
+   ]
+  },
+  {
+   "name": "Se va la luz",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/comedor", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "objects/tarta",
+     "name": "Tarta",
+     "pos": [0.2, -0.1, 0.755],
+     "euler": [0, 0, 0],
+     "hide": ["llama 1", "llama 2", "llama 3", "llama 4", "llama 5", "luz de las velas"]
+    },
+    {
+     "asset": "characters/infantil-abuelo",
+     "name": "Abuelo",
+     "pos": [0.2, 0.95, 0],
+     "euler": [0, 0, 0],
+     "face": "sorpresa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "relajado"
+    },
+    {
+     "asset": "characters/infantil-mama",
+     "name": "Mamá",
+     "pos": [-0.65, 0.95, 0],
+     "euler": [0, 0, 10],
+     "face": "preocupado",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "no-se"
+    },
+    {
+     "asset": "characters/infantil-papa",
+     "name": "Papá",
+     "pos": [1.05, 0.95, 0],
+     "euler": [0, 0, -10],
+     "face": "duda",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "no-se"
+    }
+   ],
+   "weather": {"night": 0.93}
+  },
+  {
+   "name": "Las velas",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/comedor", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "objects/tarta",
+     "name": "Tarta",
+     "pos": [0.35, -0.1, 0.755],
+     "euler": [0, 0, 0],
+     "hide": ["llama 1", "llama 2", "llama 3", "llama 4", "llama 5"]
+    },
+    {
+     "asset": "characters/dragoncito",
+     "name": "Chispa",
+     "pos": [-0.62, -0.12, 0.755],
+     "euler": [0, 0, 82],
+     "pose": "dragon-escupiendo-fuego",
+     "size": 0.26,
+     "gesture": "04-rugiendo"
+    },
+    {"asset": "objects/fuego-aliento", "name": "Fuego", "pos": [-0.02, -0.1, 1.17], "euler": [0, 0, 84], "size": 0.13}
+   ],
+   "weather": {"night": 0.93},
+   "lamps": true
+  },
+  {
+   "name": "Uno pequeño sí cabe",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/comedor", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/tarta", "name": "Tarta", "pos": [0.2, -0.1, 0.755], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/infantil-abuelo",
+     "name": "Abuelo",
+     "pos": [0.2, 0.95, 0],
+     "euler": [0, 0, 0],
+     "face": "risa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "celebrar"
+    },
+    {
+     "asset": "characters/infantil-mama",
+     "name": "Mamá",
+     "pos": [-0.62, 0.95, 0],
+     "euler": [0, 0, 12],
+     "face": "sonrisa-feliz",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "relajado"
+    },
+    {
+     "asset": "characters/infantil-papa",
+     "name": "Papá",
+     "pos": [1.0, 0.95, 0],
+     "euler": [0, 0, -12],
+     "face": "risa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "chocar-manos"
+    },
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-1.35, 0.35, 0],
+     "euler": [0, 0, 50],
+     "face": "risa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "brazos-arriba"
+    },
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [1.75, 0.35, 0],
+     "euler": [0, 0, -50],
+     "face": "alegria",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "brazos-arriba"
+    },
+    {
+     "asset": "characters/dragoncito",
+     "name": "Chispa",
+     "pos": [-0.28, -0.22, 0.755],
+     "euler": [0, 0, 40],
+     "pose": "dragon-sentado",
+     "size": 0.17,
+     "gesture": "02-contento"
+    }
+   ],
+   "weather": {"night": 0.93},
+   "lamps": true
+  },
+  {
+   "name": "Un año después",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/cesped", "name": "Césped", "pos": [0, 0, -0.01], "euler": [0, 0, 0]},
+    {"asset": "objects/edificio-casa-rural", "name": "Casa", "pos": [-2.2, 7.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/arbol-frondoso", "name": "Árbol", "pos": [4.6, 4.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/arbusto-flores", "name": "Arbusto", "pos": [1.6, 3.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/arbusto", "name": "Arbusto 2", "pos": [-6.4, 3.0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/cerca", "name": "Cerca", "pos": [-7, 9.5, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/dragon-verde",
+     "name": "Chispa",
+     "pos": [4.1, 1.0, 0],
+     "euler": [0, 0, -62],
+     "pose": "dragon-tumbado",
+     "gesture": "02-contento"
+    },
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-1.0, -2.6, 0],
+     "euler": [0, 0, 60],
+     "face": "risa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "saludando"
+    },
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [-0.1, -3.0, 0],
+     "euler": [0, 0, 30],
+     "face": "alegria",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "celebrar"
+    },
+    {
+     "asset": "characters/infantil-papa",
+     "name": "Papá",
+     "pos": [-3.3, 1.2, 0],
+     "euler": [0, 0, 30],
+     "face": "avergonzado",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "brazos-en-jarras"
+    },
+    {
+     "asset": "characters/infantil-mama",
+     "name": "Mamá",
+     "pos": [-2.4, 1.3, 0],
+     "euler": [0, 0, 25],
+     "face": "sonrisa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "relajado"
+    }
+   ]
+  },
+  {
+   "name": "Portada",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {
+     "asset": "objects/sala",
+     "name": "Habitación",
+     "pos": [0, 0, 0],
+     "euler": [0, 0, 0],
+     "building": {"params": {"alto": 4.6}},
+     "hide": ["Lámpara de techo"]
+    },
+    {
+     "asset": "characters/dragoncito",
+     "name": "Chispa",
+     "pos": [0.05, -0.05, 0.42],
+     "euler": [0, 0, 28],
+     "pose": "dragon-alas-abiertas",
+     "size": 0.34,
+     "gesture": "02-contento"
+    },
+    {
+     "asset": "characters/infantil-nino",
+     "name": "Leo",
+     "pos": [-1.0, -0.35, 0],
+     "euler": [0, 0, 25],
+     "face": "risa",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "brazos-arriba"
+    },
+    {
+     "asset": "characters/infantil-nina",
+     "name": "Mia",
+     "pos": [1.05, -0.35, 0],
+     "euler": [0, 0, -22],
+     "face": "alegria",
+     "hand_der": "relajada",
+     "hand_izq": "relajada",
+     "pose": "celebrar"
+    }
+   ]
+  },
+  {
+   "name": "Contraportada",
+   "skyTop": "#8cc8ee",
+   "skyBottom": "#e6f4fa",
+   "lights": [{"name": "Sol", "toLight": [0.35, -0.8, 0.8]}],
+   "instances": [
+    {"asset": "objects/cuarto-infantil", "name": "Habitación", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/huevo-roto", "name": "Cáscara", "pos": [1.05, -0.95, 0.0], "euler": [0, 0, 20]},
+    {
+     "asset": "characters/dragoncito",
+     "name": "Chispa",
+     "pos": [0.35, -0.4, 0.012],
+     "euler": [0, 0, 60],
+     "pose": "dragon-tumbado",
+     "size": 0.28,
+     "gesture": "08-dormido"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "panel": {"scene": 15, "fovDeg": 36, "eye": [0.735, -7.199, 2.31], "target": [0.039, -0.241, 1.614]},
+  "texts": [
+   {
+    "balloon": "none",
+    "text": "UN DRAGÓN",
+    "box": [10, 12, 148, 5],
+    "size": 78,
+    "font": "Bangers",
+    "color": "#7fe0a0",
+    "line": "#2f3a5a",
+    "lineWidth": 2.2,
+    "angle": -3
+   },
+   {
+    "balloon": "none",
+    "text": "EN CASA",
+    "box": [30, 46, 112, 5],
+    "size": 78,
+    "font": "Bangers",
+    "color": "#ffd21f",
+    "line": "#2f3a5a",
+    "lineWidth": 2.2,
+    "angle": -3
+   }
+  ]
+ },
+ "back": {
+  "panel": {"scene": 16, "fovDeg": 36, "eye": [0.701, -5.25, 3.039], "target": [0.451, -0.248, 0.939]},
+  "texts": [
+   {
+    "balloon": "caption",
+    "text": "Leo y Mia encuentran en el jardín una pelota que no es una pelota. Está calentita, se mueve… y tiene hambre.",
+    "box": [24, 20, 120, 5],
+    "size": 14,
+    "align": 1
+   },
+   {"balloon": "caption", "text": "Cómic de ejemplo hecho con DonArt Comics Maker", "box": [44, 243, 80, 5], "size": 9, "align": 1}
+  ]
+ },
+ "pages": [
+  {
+   "rows": 3,
+   "cols": 1,
+   "panels": [
+    {
+     "scene": 0,
+     "fovDeg": 40,
+     "eye": [0.882, -4.294, 1.77],
+     "target": [0.299, 0.562, 1.284],
+     "points": [10, 10.0, 158.28, 10.0, 158.28, 135.72, 10, 135.72]
+    },
+    {
+     "scene": 1,
+     "fovDeg": 32,
+     "eye": [0.737, -2.662, 1.104],
+     "target": [0.48, -0.096, 1.053],
+     "points": [10, 139.72, 79.58, 139.72, 71.58, 250.35, 10, 250.35]
+    },
+    {
+     "scene": 2,
+     "fovDeg": 30,
+     "eye": [0.845, -6.171, 3.368],
+     "target": [0.375, -0.291, 1.134],
+     "points": [83.58, 139.72, 158.27, 139.72, 158.27, 250.35, 75.58, 250.35]
+    }
+   ],
+   "texts": [
+    {"balloon": "caption", "text": "Sábado por la mañana, en el jardín…", "box": [14, 14.0, 58, 5]},
+    {"balloon": "shout", "text": "¡Mia, mira!\n¡Una pelota rarísima!", "box": [16, 30.0, 50, 5], "tail": [46.69, 73.37]},
+    {"balloon": "speech", "text": "Las pelotas no están calentitas.", "box": [13, 143.72, 42, 5], "tail": [40.97, 192.24]},
+    {
+     "balloon": "none",
+     "text": "¡CRAC!",
+     "box": [101.58, 144.72, 42, 5],
+     "size": 40,
+     "color": "#ffd21f",
+     "line": "#4a342e",
+     "lineWidth": 1.2,
+     "angle": -6,
+     "font": "Bangers"
+    },
+    {"balloon": "speech", "text": "¡Se mueve!", "box": [129.58, 163.72, 26, 5], "tail": [146.67, 205.58]}
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 1,
+   "panels": [
+    {
+     "scene": 3,
+     "fovDeg": 38,
+     "effect": {"type": "focus", "at": [0.5, 0.5], "clear": 0.95, "density": 0.35, "width": 0.55, "color": "#ffe27a"},
+     "eye": [0.894, -4.517, 1.365],
+     "target": [0.401, -0.412, 0.708],
+     "points": [10, 10.0, 158.28, 10.0, 158.28, 149.03, 10, 149.03]
+    },
+    {
+     "scene": 4,
+     "fovDeg": 34,
+     "eye": [0.544, -4.662, 1.356],
+     "target": [0.208, -0.463, 1.23],
+     "points": [10, 153.03, 81.1, 153.03, 73.1, 250.35, 10, 250.35]
+    },
+    {
+     "scene": 5,
+     "fovDeg": 30,
+     "eye": [0.51, -6.733, 3.842],
+     "target": [-0.054, 0.317, 1.446],
+     "points": [85.1, 153.03, 158.28, 153.03, 158.28, 250.35, 77.1, 250.35]
+    }
+   ],
+   "texts": [
+    {
+     "balloon": "none",
+     "text": "¡MIIIU!",
+     "box": [66, 18.0, 46, 5],
+     "size": 46,
+     "color": "#7fe0a0",
+     "line": "#2f4a3a",
+     "lineWidth": 1.3,
+     "angle": -5,
+     "font": "Bangers"
+    },
+    {"balloon": "shout", "text": "¡Es un dragón!", "box": [13, 157.03, 32, 5], "tail": [25.21, 199.61]},
+    {"balloon": "whisper", "text": "¡Chsss! ¡Que nos oye mamá!", "box": [42, 170.03, 38, 5], "tail": [64.07, 199.72]},
+    {
+     "balloon": "none",
+     "text": "¡ACHÍS!",
+     "box": [99.1, 158.03, 46, 5],
+     "size": 38,
+     "color": "#ff7a1f",
+     "line": "#4a342e",
+     "lineWidth": 1.2,
+     "angle": 5,
+     "font": "Bangers"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 1,
+   "panels": [
+    {
+     "scene": 6,
+     "fovDeg": 42,
+     "eye": [0.221, -3.338, 1.168],
+     "target": [-0.115, 0.019, 0.765],
+     "points": [10, 10.0, 158.28, 10.0, 158.28, 91.14, 10, 91.14]
+    },
+    {
+     "scene": 7,
+     "fovDeg": 36,
+     "eye": [-0.806, -2.037, 1.174],
+     "target": [-2.045, 0.913, 0.761],
+     "points": [10, 95.14, 78.14, 95.14, 86.14, 172.59, 10, 172.59]
+    },
+    {
+     "scene": 8,
+     "fovDeg": 36,
+     "effect": {"type": "focus", "at": [0.4, 0.55], "clear": 0.9, "density": 0.4, "width": 0.55},
+     "eye": [-1.431, -1.669, 1.335],
+     "target": [0.06, 0.318, 1.295],
+     "points": [82.14, 95.14, 158.28, 95.14, 158.28, 172.59, 90.14, 172.59]
+    },
+    {
+     "scene": 9,
+     "fovDeg": 38,
+     "eye": [-0.632, -2.177, 1.116],
+     "target": [-0.98, 0.723, 0.884],
+     "points": [10, 176.59, 158.28, 176.59, 158.28, 250.35, 10, 250.35]
+    }
+   ],
+   "texts": [
+    {"balloon": "caption", "text": "En la cocina…", "box": [14, 14.0, 30, 5]},
+    {"balloon": "speech", "text": "¿No oléis a quemado?", "box": [110, 15.0, 40, 5], "tail": [119.05, 30.21]},
+    {"balloon": "speech", "text": "Yo llevo años sin oler nada.", "box": [50, 14.0, 44, 5], "tail": [58.35, 32.73]},
+    {
+     "balloon": "none",
+     "text": "¡ÑAM, ÑAM!",
+     "box": [32, 100.14, 50, 5],
+     "size": 28,
+     "color": "#ffffff",
+     "line": "#2f4a3a",
+     "lineWidth": 1.1,
+     "angle": 6,
+     "font": "Bangers"
+    },
+    {"balloon": "shout", "text": "¡¡Un cocodrilo en la nevera!!", "box": [87.14, 99.14, 58, 5], "tail": [104.73, 120.63]},
+    {"balloon": "speech", "text": "No es un cocodrilo, mamá. Se llama Chispa.", "box": [40, 180.59, 56, 5], "tail": [82.04, 200.61]},
+    {"balloon": "speech", "text": "¡Y se lo ha comido todo!", "box": [110, 186.59, 42, 5], "tail": [122.95, 200.64]}
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 1,
+   "panels": [
+    {
+     "scene": 10,
+     "fovDeg": 42,
+     "eye": [1.062, -3.774, 1.465],
+     "target": [-0.18, 0.366, 0.637],
+     "points": [10, 10.0, 94.15, 10.0, 86.15, 87.45, 10, 87.45]
+    },
+    {
+     "scene": 11,
+     "fovDeg": 36,
+     "eye": [0.433, -3.407, 1.893],
+     "target": [0.214, 0.985, 1.542],
+     "points": [98.15, 10.0, 158.28, 10.0, 158.28, 87.45, 90.15, 87.45]
+    },
+    {
+     "scene": 12,
+     "fovDeg": 34,
+     "eye": [-0.077, -3.846, 1.551],
+     "target": [-0.265, -0.084, 1.175],
+     "points": [10, 91.45, 70.12, 91.45, 78.12, 168.9, 10, 168.9]
+    },
+    {
+     "scene": 13,
+     "fovDeg": 42,
+     "eye": [0.518, -4.221, 1.781],
+     "target": [0.23, 0.584, 1.205],
+     "points": [74.12, 91.45, 158.28, 91.45, 158.28, 168.9, 82.12, 168.9]
+    },
+    {
+     "scene": 14,
+     "fovDeg": 42,
+     "eye": [0.335, -6.528, 1.92],
+     "target": [1.021, 0.339, 0.821],
+     "points": [10, 172.9, 158.28, 172.9, 158.28, 250.35, 10, 250.35]
+    }
+   ],
+   "texts": [
+    {"balloon": "speech", "text": "En esta casa no cabe un dragón.", "box": [15, 14.0, 50, 5], "tail": [46.25, 27.91]},
+    {
+     "balloon": "none",
+     "text": "¡CLIC!",
+     "box": [93.15, 13.0, 28, 5],
+     "size": 26,
+     "color": "#ffffff",
+     "line": "#23304a",
+     "lineWidth": 1,
+     "angle": -6,
+     "font": "Bangers"
+    },
+    {"balloon": "speech", "text": "¡Se fue la luz! ¿Y las velas de la tarta?", "box": [110.15, 26.0, 44, 5], "tail": [126.5, 45.01]},
+    {
+     "balloon": "none",
+     "text": "¡FUUUF!",
+     "box": [26, 97.45, 44, 5],
+     "size": 34,
+     "color": "#ffd21f",
+     "line": "#4a342e",
+     "lineWidth": 1.2,
+     "angle": -4,
+     "font": "Bangers"
+    },
+    {"balloon": "speech", "text": "Bueno… uno pequeño sí cabe.", "box": [94.12, 95.45, 46, 5], "tail": [104.21, 118.96]},
+    {"balloon": "caption", "text": "Un año después…", "box": [14, 176.9, 34, 5]},
+    {"balloon": "speech", "text": "Pequeño, dijimos.", "box": [14, 189.9, 34, 5], "tail": [27.05, 197.99]},
+    {"balloon": "caption", "text": "FIN", "box": [140, 238.9, 16, 5]}
+   ]
+  }
+ ]
+}

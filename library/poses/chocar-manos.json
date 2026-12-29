@@ -1,0 +1,16 @@
+{
+ "name": "Chocar los cinco",
+ "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [-2, 0], "twist": 18},
+  {"joint": "brazo_der", "swing": [-138, -10]},
+  {"joint": "antebrazo_der", "swing": [-34, 0]},
+  {"joint": "brazo_izq", "swing": [10, 18]},
+  {"joint": "antebrazo_izq", "swing": [-40, 0]},
+  {"joint": "muslo_der", "swing": [-16, -6]},
+  {"joint": "pantorrilla_der", "swing": [10, 0]},
+  {"joint": "muslo_izq", "swing": [10, 6]},
+  {"joint": "pantorrilla_izq", "swing": [8, 0]},
+  {"joint": "pie_izq", "swing": [14, 0]}
+ ]
+}

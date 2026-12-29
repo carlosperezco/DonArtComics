@@ -1,0 +1,20 @@
+{
+ "name": "Vaqueros",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#3d5a86",
+ "pattern": "tela",
+ "thick": 0.0135,
+ "fold": 0.002,
+ "foldSize": 0.08,
+ "cover": [["cadera", -3, 0.2], ["torso", -3, 0.2], ["muslo", -1, 2], ["pantorrilla", -1, 0.95]],
+ "paint": [
+  {"bone": "cadera", "from": 0.145, "to": 0.21, "shade": 0.9},
+  {"bone": "cadera", "pos": [0.09, -0.17, 0.055], "dims": [0.04, 0.17, 0.0012], "edge": false, "color": "#c99a55", "both": true},
+  {"bone": "cadera", "pos": [0.075, 0.17, -0.03], "dims": [0.034, 0.17, 0.04], "line": true, "both": true},
+  {"bone": "cadera", "pos": [0, -0.17, 0.095], "dims": [0.008, 0.17, 0.008], "shape": "ellipsoid", "color": "#c8a24a"},
+  {"bone": "pantorrilla", "from": 0.9, "to": 0.96, "shade": 0.9},
+  {"bone": "cadera", "pos": [0, -0.17, 0.045], "dims": [0.002, 0.17, 0.035], "line": true}
+ ]
+}

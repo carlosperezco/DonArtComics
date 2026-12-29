@@ -1,0 +1,10 @@
+{
+ "name": "Deporte", "group": "Diario",
+ "wear": [
+  "clothes/pantalon-chandal",
+  "clothes/deportivas",
+  {"use": "clothes/camiseta-tirantes", "color": "#e2483d"},
+  "clothes/munequeras",
+  "clothes/bandana"
+ ]
+}

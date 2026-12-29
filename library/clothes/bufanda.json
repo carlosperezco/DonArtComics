@@ -1,0 +1,16 @@
+{
+ "name": "Bufanda",
+ "group": "Complementos",
+ "slot": "cuello",
+ "layer": 43,
+ "color": "#b8443a",
+ "color2": "#e8d9b0",
+ "pattern": "punto",
+ "thick": 0.05,
+ "detail": 0.8,
+ "cover": [["cuello", 0.1, 0.95]],
+ "add": [
+  {"bone": "torso", "pos": [0, -0.01, 0.462], "dims": [0.112, 0.112, 0.034], "soft": 0.02},
+  {"bone": "torso", "shape": "cone", "pos": [0.045, -0.105, 0.44], "to": [0.06, -0.15, 0.3], "dims": [0.034, 0.022, 0.01], "soft": 0.02}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Traje de gala", "group": "Ocasiones",
+ "wear": [
+  {"use": "clothes/pantalon-vestir", "color": "#15161a"},
+  "clothes/zapatos-vestir",
+  "clothes/camisa-vestir",
+  "clothes/pajarita",
+  {"use": "clothes/chaleco", "color": "#e8e6de"},
+  {"use": "clothes/americana", "color": "#15161a"},
+  "clothes/chistera"
+ ]
+}

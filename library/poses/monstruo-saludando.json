@@ -1,0 +1,6 @@
+{"name": "Saludando", "rig": "monstruo", "group": "Quieto", "joints": [
+  {"joint": "cabeza", "swing": [0.0, 0], "twist": 14}, 
+  {"joint": "brazo_izq", "swing": [0.0, 70]}, 
+  {"joint": "brazo_der", "swing": [0.0, 32]}, 
+  {"joint": "antebrazo_izq", "swing": [-10.0, 34]}, 
+  {"joint": "antebrazo_der", "swing": [-16.0, 0]}]}

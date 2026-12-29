@@ -1,0 +1,5 @@
+{"name": "Brazos abajo", "rig": "monstruo", "group": "Quieto", "joints": [
+  {"joint": "brazo_izq", "swing": [0.0, -34]}, 
+  {"joint": "brazo_der", "swing": [0.0, 34]}, 
+  {"joint": "antebrazo_izq", "swing": [-14.0, 0]}, 
+  {"joint": "antebrazo_der", "swing": [-14.0, 0]}]}

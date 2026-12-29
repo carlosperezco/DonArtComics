@@ -1,0 +1,6 @@
+{
+ "name": "Calle empedrada", "kind": "object", "group": "Calle y patio", "section": "terreno",
+ "nodes": [
+  {"id": 1, "name": "suelo", "shape": "plane", "dims": [160, 160, 0], "color": "#a89c8a", "castShadow": false, "locked": true, "pattern": "adoquin"}
+ ]
+}

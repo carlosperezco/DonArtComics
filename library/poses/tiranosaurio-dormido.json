@@ -1,0 +1,14 @@
+{"name": "Dormido", "rig": "tiranosaurio", "group": "Quieto", "joints": [
+  {"joint": "cuello", "swing": [52.0, 0]}, 
+  {"joint": "cabeza", "swing": [-34.0, 0]}, 
+  {"joint": "cola", "swing": [-10.0, 0]}, 
+  {"joint": "cola2", "swing": [4.0, 0]}, 
+  {"joint": "cola3", "swing": [4.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [-52.0, 0]}, 
+  {"joint": "muslo_der", "swing": [-52.0, 0]}, 
+  {"joint": "pierna_izq", "swing": [90.76, 0]}, 
+  {"joint": "pierna_der", "swing": [93.99, 0]}, 
+  {"joint": "pata_izq", "swing": [-49.41, 0]}, 
+  {"joint": "pata_der", "swing": [-43.19, 0]}, 
+  {"joint": "dedos_izq", "swing": [10.65, 0]}, 
+  {"joint": "dedos_der", "swing": [1.2, 0]}]}

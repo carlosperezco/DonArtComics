@@ -1,0 +1,6 @@
+{"name": "Garras", "group": "Fantasía", "layer": 66, "color": "#2a2226", "shine": 0.5, "parts": [
+  {"bone": "indice2", "shape": "cylinder", "dims": [0.0072, 0.0006, 0.034], "pos": [0, -0.002, -0.045], "euler": [10, 0, 0], "both": true, "segments": 10, "end": true}, 
+  {"bone": "medio2", "shape": "cylinder", "dims": [0.0072, 0.0006, 0.034], "pos": [0, -0.002, -0.045], "euler": [10, 0, 0], "both": true, "segments": 10, "end": true}, 
+  {"bone": "anular2", "shape": "cylinder", "dims": [0.0072, 0.0006, 0.034], "pos": [0, -0.002, -0.045], "euler": [10, 0, 0], "both": true, "segments": 10, "end": true}, 
+  {"bone": "menique2", "shape": "cylinder", "dims": [0.0072, 0.0006, 0.034], "pos": [0, -0.002, -0.045], "euler": [10, 0, 0], "both": true, "segments": 10, "end": true}, 
+  {"bone": "pulgar2", "shape": "cylinder", "dims": [0.0072, 0.0006, 0.034], "pos": [0, -0.002, -0.045], "euler": [10, 0, 0], "both": true, "segments": 10, "end": true}]}

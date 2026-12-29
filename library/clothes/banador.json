@@ -1,0 +1,13 @@
+{
+ "name": "Bañador corto",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#2f6fb0",
+ "color2": "#ffffff",
+ "pattern": "flores",
+ "thick": 0.014,
+ "fold": 0.008,
+ "foldSize": 0.09,
+ "cover": [["cadera", -3, 0.17], ["torso", -3, 0.17], ["muslo", -1, 0.62]]
+}

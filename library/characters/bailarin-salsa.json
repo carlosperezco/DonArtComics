@@ -1,0 +1,10 @@
+{
+ "name": "Rubén (salsa)",
+ "kind": "character", "group": "Gimnasio",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 178, "edad": 34, "sexo": 0, "imc": 23, "musculo": 0.5},
+  "colors": {"piel": "#a86f49", "pelo": "#1b181a", "ojos": "#3a2618"},
+  "wear": ["clothes/pelo-tupe", "clothes/barba-perilla", {"use": "clothes/pantalon-vestir", "color": "#efe9dc"}, {"use": "clothes/camisa", "color": "#f2b632"}, {"use": "clothes/zapatos-vestir", "color": "#5b3a26"}]
+ }
+}

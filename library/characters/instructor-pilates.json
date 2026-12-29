@@ -1,0 +1,10 @@
+{
+ "name": "Marcos (pilates)",
+ "kind": "character", "group": "Gimnasio",
+ "rig": "humano",
+ "body": {
+  "params": {"altura": 182, "edad": 48, "sexo": 0, "imc": 24, "musculo": 0.75},
+  "colors": {"piel": "#d8a07a", "pelo": "#2b2320", "ojos": "#4a3626"},
+  "wear": ["clothes/pelo-rapado", "clothes/bigote-manillar", {"use": "clothes/mallas", "color": "#26282e"}, {"use": "clothes/camiseta-tirantes", "color": "#2f8f94"}]
+ }
+}

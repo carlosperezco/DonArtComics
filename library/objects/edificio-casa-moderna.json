@@ -1,0 +1,51 @@
+{
+ "name": "Casa moderna",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 11,
+   "fondo": 8,
+   "pisos": 2,
+   "alto_piso": 3,
+   "tejado": 0,
+   "alero": 0.5,
+   "pretil": 0,
+   "tejado_grueso": 0.28,
+   "zocalo": 0.2,
+   "puerta": 0,
+   "puerta_ancho": 1.1,
+   "puerta_alto": 2.4,
+   "cuarterones": 0,
+   "ventanas_frente": 2,
+   "ventanas_lados": 2,
+   "ventanas_atras": 3,
+   "ventana_ancho": 2.4,
+   "ventana_alto": 1.7,
+   "ventana_altura": 0.6,
+   "cruceta": 0,
+   "alfeizar": 0,
+   "alas": 2,
+   "ala_ancho": 4.6,
+   "ala_fondo": 2.2,
+   "ala_pisos": 1,
+   "garajes": 0,
+   "planta_baja": 1
+  },
+  "colors": {
+   "muro": "#f1f0ec",
+   "planta_baja": "#8d6d50",
+   "tejado": "#4a4d52",
+   "marco": "#34373c",
+   "puerta": "#7a4f30",
+   "zocalo": "#8e8f90",
+   "detalle": "#4a4d52"
+  },
+  "patterns": {
+   "planta_baja": "madera",
+   "tejado": "",
+   "zocalo": "",
+   "muro": "yeso"
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{"name": "Planeando", "rig": "ave", "group": "Volar", "lift": 0.35, "swaps": {"ala_abierta_izq": true, "punta_abierta_izq": true, "ala_abierta_der": true, "punta_abierta_der": true, "ala_plegada_izq": false, "ala_plegada_der": false}, "joints": [
+  {"joint": "cuerpo", "swing": [38.0, 0]}, 
+  {"joint": "cuello", "swing": [22.0, 0]}, 
+  {"joint": "cabeza", "swing": [-20.0, 0]}, 
+  {"joint": "cola", "swing": [14.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [40.0, 0]}, 
+  {"joint": "muslo_der", "swing": [40.0, 0]}, 
+  {"joint": "pata_izq", "swing": [52.0, 0]}, 
+  {"joint": "pata_der", "swing": [52.0, 0]}, 
+  {"joint": "dedos_izq", "swing": [-30.0, 0]}, 
+  {"joint": "dedos_der", "swing": [-30.0, 0]}, 
+  {"joint": "ala_izq", "swing": [0.0, -10]}, 
+  {"joint": "ala_der", "swing": [0.0, 10]}, 
+  {"joint": "ala2_izq", "swing": [0.0, -6]}, 
+  {"joint": "ala2_der", "swing": [0.0, 6]}]}

@@ -1,0 +1,11 @@
+{
+ "name": "Escarpes",
+ "group": "Armadura y guerreros",
+ "slot": "pies",
+ "layer": 34,
+ "area": "pies",
+ "thick": 0.009,
+ "color": "#aeb6c2",
+ "shine": 0.93,
+ "cover": [["pie", -0.9, 3], ["pantorrilla", 0.95, 2]]
+}

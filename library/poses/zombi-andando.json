@@ -1,0 +1,22 @@
+{
+ "name": "Zombi: andando",
+ "group": "Zombis",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [6, 0, 0]},
+  {"joint": "torso", "swing": [12, -8], "twist": 6},
+  {"joint": "cuello", "swing": [-8, 12]},
+  {"joint": "cabeza", "swing": [-16, 22], "twist": 10},
+  {"joint": "brazo_izq", "swing": [-94, 4], "twist": 0},
+  {"joint": "antebrazo_izq", "swing": [-8, 0]},
+  {"joint": "mano_izq", "rot": [0.953717, 0.300706, 0.0, 0.0]},
+  {"joint": "brazo_der", "swing": [-80, -6], "twist": 0},
+  {"joint": "antebrazo_der", "swing": [-20, 0]},
+  {"joint": "mano_der", "rot": [0.953717, 0.300706, 0.0, 0.0]},
+  {"joint": "muslo_izq", "swing": [-28, 4]},
+  {"joint": "pantorrilla_izq", "swing": [18, 0]},
+  {"joint": "muslo_der", "swing": [18, -8], "twist": -22},
+  {"joint": "pantorrilla_der", "swing": [16, 0]},
+  {"joint": "pie_der", "swing": [18, 0]}
+ ]
+}

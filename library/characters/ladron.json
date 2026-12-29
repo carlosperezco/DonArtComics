@@ -1,0 +1,39 @@
+{
+ "name": "El Gato (ladrón)",
+ "kind": "character",
+ "group": "Ciudad",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 177,
+   "edad": 31,
+   "sexo": 0,
+   "imc": 21.5,
+   "musculo": 0.35
+  },
+  "colors": {
+   "piel": "#e0ab86",
+   "pelo": "#3b2a20",
+   "ojos": "#4f6b4a"
+  },
+  "wear": [
+   "clothes/pelo-revuelto",
+   "clothes/barba-perilla",
+   "clothes/vaqueros",
+   "clothes/deportivas",
+   "clothes/camiseta-rayas",
+   {
+    "use": "clothes/chaqueta-cuero",
+    "color": "#2a2a2e"
+   },
+   {
+    "use": "clothes/guantes",
+    "color": "#1c1c1e"
+   },
+   {
+    "use": "accessories/gorro-lana",
+    "color": "#1d1e22"
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Teléfono móvil",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0], "shape": "box", "dims": [0.072, 0.009, 0.148], "color": "#1d1f24", "shine": 0.6},
+  {
+   "id": 2,
+   "name": "pantalla",
+   "pos": [0, -0.0052, 0.006],
+   "shape": "box",
+   "dims": [0.066, 0.0015, 0.136],
+   "color": "#8fc3de",
+   "joinOutline": true,
+   "shine": 0.5
+  },
+  {"id": 3, "name": "agarre", "pos": [0, 0.01, 0.055], "euler": [0, 0, -90]},
+  {"id": 4, "name": "agarre_izq", "pos": [0, 0.01, 0.055], "euler": [0, 0, 90]}
+ ]
+}

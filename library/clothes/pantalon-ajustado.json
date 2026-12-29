@@ -1,0 +1,9 @@
+{
+ "name": "Pantalón ajustado",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#3a3f4c",
+ "thick": 0.004,
+ "cover": [["cadera", -3, 0.27], ["torso", -3, 0.27], ["muslo", -1, 2], ["pantorrilla", -1, 0.9]]
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Dar la mano", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [10, 0], "twist": 14},
+  {"joint": "cabeza", "swing": [-4, 0], "twist": -10},
+  {"joint": "brazo_der", "swing": [-38, 2]},
+  {"joint": "antebrazo_der", "swing": [-40, 0]},
+  {"joint": "brazo_izq", "swing": [8, 6]},
+  {"joint": "antebrazo_izq", "swing": [-14, 0]},
+  {"joint": "muslo_der", "swing": [-26, -4]},
+  {"joint": "pantorrilla_der", "swing": [18, 0]},
+  {"joint": "muslo_izq", "swing": [12, 6], "twist": 10},
+  {"joint": "pantorrilla_izq", "swing": [8, 0]},
+  {"joint": "pie_izq", "swing": [12, 0]},
+  {"joint": "indice1_der", "euler": [22, 0, 0]},
+  {"joint": "indice2_der", "euler": [24, 0, 0]},
+  {"joint": "medio1_der", "euler": [24, 0, 0]},
+  {"joint": "medio2_der", "euler": [24, 0, 0]},
+  {"joint": "anular1_der", "euler": [28, 0, 0]},
+  {"joint": "anular2_der", "euler": [24, 0, 0]},
+  {"joint": "menique1_der", "euler": [32, 0, 0]},
+  {"joint": "menique2_der", "euler": [24, 0, 0]},
+  {"joint": "pulgar1_der", "swing": [8, -8]},
+  {"joint": "pulgar2_der", "swing": [0, 0]}
+ ]
+}

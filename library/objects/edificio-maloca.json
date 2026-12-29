@@ -1,0 +1,38 @@
+{
+ "name": "Maloca amazónica",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 15,
+   "fondo": 11,
+   "pisos": 1,
+   "alto_piso": 2,
+   "tejado": 2,
+   "tejado_alto": 7,
+   "alero": 0.8,
+   "tejado_grueso": 0.35,
+   "entramado": 1,
+   "zocalo": 0.1,
+   "puerta": 3,
+   "puerta_ancho": 1.4,
+   "puerta_alto": 1.75,
+   "ventanas_frente": 0,
+   "ventanas_lados": 0,
+   "ventanas_atras": 0,
+   "puertas_atras": 1
+  },
+  "colors": {
+   "muro": "#a07c4f",
+   "tejado": "#a68a57",
+   "vigas": "#6e4f31",
+   "marco": "#6e4f31",
+   "zocalo": "#8d7452"
+  },
+  "patterns": {
+   "muro": "madera",
+   "tejado": "paja",
+   "zocalo": ""
+  }
+ }
+}

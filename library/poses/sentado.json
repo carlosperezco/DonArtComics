@@ -1,0 +1,13 @@
+{
+ "name": "Sentado en silla", "group": "Sentado, agachado y tumbado", "rig": "humano",
+ "joints": [
+  {"joint": "muslo_izq", "swing": [-88, 5]},
+  {"joint": "pantorrilla_izq", "swing": [88, 0]},
+  {"joint": "muslo_der", "swing": [-88, -5]},
+  {"joint": "pantorrilla_der", "swing": [88, 0]},
+  {"joint": "brazo_izq", "swing": [-26, 4]},
+  {"joint": "antebrazo_izq", "swing": [-48, 0]},
+  {"joint": "brazo_der", "swing": [-26, -4]},
+  {"joint": "antebrazo_der", "swing": [-48, 0]}
+ ]
+}

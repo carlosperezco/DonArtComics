@@ -1,0 +1,12 @@
+{"name": "Mirando atrás", "rig": "tiranosaurio", "group": "Quieto", "joints": [
+  {"joint": "pecho", "swing": [0.0, 10]}, 
+  {"joint": "cuello", "swing": [0.0, 30]}, 
+  {"joint": "cabeza", "swing": [0.0, 36]}, 
+  {"joint": "cola2", "swing": [0.0, 12]}, 
+  {"joint": "cola3", "swing": [0.0, 12]}, 
+  {"joint": "pierna_izq", "swing": [-3.44, 0]}, 
+  {"joint": "pierna_der", "swing": [4.63, 0]}, 
+  {"joint": "pata_izq", "swing": [-3.9, 0]}, 
+  {"joint": "pata_der", "swing": [11.92, 0]}, 
+  {"joint": "dedos_izq", "swing": [7.34, 0]}, 
+  {"joint": "dedos_der", "swing": [-16.56, 0]}]}

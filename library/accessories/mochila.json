@@ -1,0 +1,17 @@
+{
+ "name": "Mochila",
+ "group": "Complementos",
+ "layer": 55,
+ "color": "#4f7a4a",
+ "pattern": "tela",
+ "parts": [
+  {"bone": "torso", "shape": "box", "dims": [0.3, 0.15, 0.4], "pos": [0, 0.215, 0.02], "euler": [0, 0, 0]},
+  {"bone": "torso", "shape": "box", "dims": [0.24, 0.06, 0.17], "pos": [0, 0.31, 0.04], "euler": [0, 0, 0], "color": "#3c5f39"}
+ ],
+ "thick": 0.024,
+ "cover": [["torso", 0.3, 1.05]],
+ "cut": [
+  {"bone": "torso", "shape": "box", "pos": [0, 0, 0.2], "dims": [0.075, 0.5, 0.6], "round": 0.05, "soft": 0.004},
+  {"bone": "torso", "shape": "box", "pos": [0.32, 0, 0.2], "dims": [0.195, 0.5, 0.6], "round": 0.05, "soft": 0.004, "both": true}
+ ]
+}

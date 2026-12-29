@@ -1,0 +1,23 @@
+{
+ "name": "Moño alto",
+ "group": "Peinados",
+ "detail": 0.85,
+ "color": "pelo",
+ "flow": "atras", "tie": [0, 0.1, 0.5], "tail": "mono", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.075, 0.165], "dims": [0.347, 0.417, 0.367], "soft": 0.03},
+  {"bone": "cabeza", "pos": [0, 0.17, -0.06], "dims": [0.317, 0.282, 0.3], "soft": 0.06},
+  {"bone": "cabeza", "pos": [0, 0.1, 0.6], "dims": [0.165, 0.165, 0.13], "soft": 0.02},
+  {"bone": "cabeza", "pos": [0.03, 0.07, 0.66], "dims": [0.12, 0.12, 0.09], "soft": 0.012},
+  {"bone": "cabeza", "pos": [0, 0.1, 0.52], "dims": [0.11, 0.11, 0.05], "soft": 0.03}
+ ],
+ "cut": [
+  {"bone": "cabeza", "pos": [0, -0.44, -0.13], "dims": [0.275, 0.36, 0.475], "soft": 0.05},
+  {"bone": "cabeza", "shape": "box", "pos": [0, -0.02, -0.36], "dims": [0.6, 0.32, 0.2], "soft": 0.05}
+ ],
+ "over": [
+  {"bone": "cabeza", "shape": "cone", "pos": [0.235, -0.24, 0.22], "to": [0.285, -0.25, 0.03], "dims": [0.022, 0.014, 0.01], "soft": 0.01, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.285, -0.25, 0.03], "to": [0.275, -0.27, -0.2], "dims": [0.014, 0.006, 0.01], "soft": 0.01, "both": true}
+ ]
+}

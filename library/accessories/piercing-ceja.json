@@ -1,0 +1,29 @@
+{
+ "name": "Piercing en la ceja",
+ "group": "Gafas y joyas",
+ "layer": 70,
+ "color": "#c9d1da",
+ "shine": 0.95,
+ "parts": [
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.0095, 0.0095, 0.0095],
+   "pos": [0, 0, 0.018],
+   "euler": [0, 0, 0],
+   "anchor": "ceja",
+   "snap": [0.3, -1, 0],
+   "side": "izq"
+  },
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.0095, 0.0095, 0.0095],
+   "pos": [0, 0, -0.022],
+   "euler": [0, 0, 0],
+   "anchor": "ceja",
+   "snap": [0.3, -1, 0],
+   "side": "izq"
+  }
+ ]
+}

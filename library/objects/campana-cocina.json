@@ -1,0 +1,3 @@
+{"name": "Campana de cocina (a 1,6 m)", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "faldón", "pos": [0, -0.24, 1.62], "shape": "slab", "dims": [1, 0.48, 1], "color": "#c4c9cf", "outline": [[-0.3, 0, 0.3, 0, 0.3, 0.05, 0.12, 0.22, -0.12, 0.22, -0.3, 0.05]], "shine": 0.7},
+  {"id": 2, "name": "tubo", "pos": [0, 0.1, 1.84], "shape": "box", "dims": [0.24, 0.24, 0.8], "color": "#c4c9cf", "shine": 0.7}]}

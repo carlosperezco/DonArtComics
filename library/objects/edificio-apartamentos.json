@@ -1,0 +1,44 @@
+{
+ "name": "Bloque de apartamentos",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 14,
+   "fondo": 12,
+   "pisos": 8,
+   "alto_piso": 3,
+   "tejado": 0,
+   "alero": 0,
+   "pretil": 0.9,
+   "zocalo": 0.2,
+   "puerta": 2,
+   "puerta_ancho": 1.8,
+   "puerta_alto": 2.4,
+   "ventanas_frente": 4,
+   "ventanas_lados": 3,
+   "ventanas_atras": 4,
+   "ventana_ancho": 1.5,
+   "ventana_alto": 1.5,
+   "ventana_altura": 0.85,
+   "cruceta": 1,
+   "balcon": 2,
+   "planta_baja": 1,
+   "columnas": 2
+  },
+  "colors": {
+   "muro": "#d8cfbf",
+   "planta_baja": "#8d8578",
+   "baranda": "#4b545a",
+   "tejado": "#7d7b78",
+   "vigas": "#c7bdaa",
+   "marco": "#f0eee8"
+  },
+  "patterns": {
+   "muro": "yeso",
+   "tejado": "",
+   "planta_baja": "piedra",
+   "vigas": ""
+  }
+ }
+}

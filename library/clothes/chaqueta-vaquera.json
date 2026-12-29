@@ -1,0 +1,41 @@
+{
+ "name": "Chaqueta vaquera",
+ "group": "Chaquetas y abrigos",
+ "slot": "abrigo",
+ "layer": 40,
+ "color": "#4a6f9c",
+ "pattern": "tela",
+ "thick": 0.021,
+ "fold": 0.005,
+ "foldSize": 0.07,
+ "cover": [["cadera", 0.03, 2], ["torso", 0.03, 1.05], ["cuello", -1, 0.25], ["brazo", -1, 2], ["antebrazo", -1, 0.95]],
+ "cut": [
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.05, 0.52], "to": [0, -0.095, 0.42], "dims": [0.056, 0.04816, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.095, 0.42], "to": [0, -0.14, 0.31], "dims": [0.04816, 0.04, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.14, 0.31], "to": [0, -0.15, -0.06], "dims": [0.04, 0.024, 0.01], "soft": 0.008}
+ ],
+ "paint": [
+  {
+   "bone": "torso",
+   "pos": [0, -0.17, 0],
+   "dims": [0.1, 0.17, 0.1],
+   "path": [0.026, 0.36, 0.036, 0.405, 0.078, 0.43, 0.066, 0.475, 0.04, 0.47],
+   "both": true,
+   "shade": 0.9
+  },
+  {
+   "bone": "torso",
+   "pos": [0.082, -0.17, 0.285],
+   "dims": [0.1, 0.17, 0.1],
+   "path": [-0.036, 0.016, 0.036, 0.016, 0.036, 0, 0, -0.014, -0.036, 0],
+   "both": true,
+   "shade": 0.9
+  },
+  {"bone": "torso", "pos": [0.082, -0.17, 0.24], "dims": [0.032, 0.17, 0.045], "line": true, "both": true},
+  {"bone": "torso", "pos": [0.06, -0.17, 0.09], "dims": [0.0012, 0.17, 0.1], "edge": false, "color": "#c99a55", "both": true},
+  {"bone": "torso", "pos": [0.105, -0.17, 0.09], "dims": [0.0012, 0.17, 0.1], "edge": false, "color": "#c99a55", "both": true},
+  {"bone": "torso", "from": 0.03, "to": 0.1, "shade": 0.9},
+  {"bone": "cadera", "from": 0.03, "to": 0.1, "shade": 0.9},
+  {"bone": "antebrazo", "from": 0.88, "to": 0.96, "shade": 0.9}
+ ]
+}

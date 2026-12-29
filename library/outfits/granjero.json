@@ -1,0 +1,9 @@
+{
+ "name": "Granjero", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/botas-agua", "color": "#4a5a3a"},
+  {"use": "clothes/camisa", "color": "#a8483a"},
+  "clothes/peto-trabajo",
+  "clothes/sombrero-paja"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "Horrorizado",
+ "parts": [
+  {"part": "ceja_izq", "pos": [0.225, -0.98, 0.48000000000000004], "euler": [0, 20, 0]},
+  {"part": "ojo_izq", "pos": [0.375, -1.0, 0.05], "dims": [0.12, 0.05, 0.21]},
+  {"part": "boca_izq", "pos": [0, -0.98, -0.54], "euler": [0, 0, 0], "visible": false},
+  {"part": "boca2_izq", "euler": [0, 0, 0], "visible": false},
+  {"part": "ceja_der", "pos": [-0.225, -0.98, 0.48000000000000004], "euler": [0, -20, 0]},
+  {"part": "ojo_der", "pos": [-0.375, -1.0, 0.05], "dims": [0.12, 0.05, 0.21]},
+  {"part": "boca_der", "pos": [0, -0.98, -0.54], "euler": [0, 0, 0], "visible": false},
+  {"part": "boca2_der", "euler": [0, 0, 0], "visible": false},
+  {"part": "boca_abierta", "visible": true, "pos": [0, -0.93, -0.58], "dims": [0.19, 0.08, 0.08]}
+ ],
+ "face": {"eyeL": 1.5, "eyeR": 1.5, "pupil": 0.4, "browTilt": -0.8, "browLift": 1.5, "mouthOpen": 1, "mouthWidth": 0.8, "mouthCurve": -0.6, "sweat": 1}
+}

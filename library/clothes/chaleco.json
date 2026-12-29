@@ -1,0 +1,24 @@
+{
+ "name": "Chaleco",
+ "group": "Chaquetas y abrigos",
+ "slot": "chaleco",
+ "layer": 30,
+ "color": "#4a4f5c",
+ "pattern": "tela",
+ "thick": 0.015,
+ "cover": [["cadera", 0.02, 2], ["torso", 0.02, 1.03]],
+ "cut": [
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.05, 0.52], "to": [0, -0.095, 0.42], "dims": [0.07, 0.060200000000000004, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.095, 0.42], "to": [0, -0.14, 0.31], "dims": [0.060200000000000004, 0.038, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.14, 0.31], "to": [0, -0.15, 0.19], "dims": [0.038, 0.006, 0.01], "soft": 0.008},
+  {"bone": "torso", "pos": [0.2, 0, 0.39], "dims": [0.078, 0.3, 0.125], "soft": 0.006, "both": true}
+ ],
+ "paint": [
+  {"bone": "torso", "pos": [0, -0.17, 0.07], "dims": [0.0015, 0.17, 0.12], "line": true},
+  {"bone": "torso", "pos": [0, -0.17, 0.165], "dims": [0.007, 0.17, 0.007], "shape": "ellipsoid", "color": "#1d2028"},
+  {"bone": "torso", "pos": [0, -0.17, 0.115], "dims": [0.007, 0.17, 0.007], "shape": "ellipsoid", "color": "#1d2028"},
+  {"bone": "torso", "pos": [0, -0.17, 0.065], "dims": [0.007, 0.17, 0.007], "shape": "ellipsoid", "color": "#1d2028"},
+  {"bone": "torso", "pos": [0, -0.17, 0.015], "dims": [0.007, 0.17, 0.007], "shape": "ellipsoid", "color": "#1d2028"},
+  {"bone": "torso", "pos": [0.075, -0.17, 0.06], "dims": [0.03, 0.17, 0.006], "both": true, "shade": 0.84}
+ ]
+}

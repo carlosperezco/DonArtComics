@@ -1,0 +1,11 @@
+{
+ "name": "Manos en la cintura", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "brazo_izq", "swing": [18, 48], "twist": 88},
+  {"joint": "antebrazo_izq", "swing": [-96, 0]},
+  {"joint": "brazo_der", "swing": [18, -48], "twist": -88},
+  {"joint": "antebrazo_der", "swing": [-96, 0]},
+  {"joint": "muslo_izq", "swing": [0, 8]},
+  {"joint": "muslo_der", "swing": [0, -8]}
+ ]
+}

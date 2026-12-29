@@ -1,0 +1,15 @@
+{
+ "name": "Sentado, manos sobre la mesa", "group": "Sentado, agachado y tumbado", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [8, 0]},
+  {"joint": "cabeza", "swing": [10, 0]},
+  {"joint": "muslo_izq", "swing": [-90, 7]},
+  {"joint": "muslo_der", "swing": [-90, -7]},
+  {"joint": "pantorrilla_izq", "swing": [88, 0]},
+  {"joint": "pantorrilla_der", "swing": [88, 0]},
+  {"joint": "brazo_izq", "swing": [-40, 4], "twist": 8},
+  {"joint": "brazo_der", "swing": [-40, -4], "twist": -8},
+  {"joint": "antebrazo_izq", "swing": [-54, 0]},
+  {"joint": "antebrazo_der", "swing": [-54, 0]}
+ ]
+}

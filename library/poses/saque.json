@@ -1,0 +1,17 @@
+{
+ "name": "Saque",
+ "group": "Voleibol", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [-14, 0], "twist": -26},
+  {"joint": "cabeza", "swing": [-24, 0], "twist": 14},
+  {"joint": "brazo_izq", "swing": [-150, 6]},
+  {"joint": "antebrazo_izq", "swing": [-8, 0]},
+  {"joint": "brazo_der", "swing": [-96, -78]},
+  {"joint": "antebrazo_der", "swing": [-98, 0]},
+  {"joint": "muslo_izq", "swing": [-24, 6]},
+  {"joint": "pantorrilla_izq", "swing": [14, 0]},
+  {"joint": "muslo_der", "swing": [18, -8], "twist": -20},
+  {"joint": "pantorrilla_der", "swing": [14, 0]},
+  {"joint": "pie_der", "swing": [-6, 0]}
+ ]
+}

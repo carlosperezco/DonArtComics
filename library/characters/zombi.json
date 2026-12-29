@@ -1,0 +1,39 @@
+{
+ "name": "Zombi",
+ "kind": "character",
+ "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 178,
+   "edad": 45,
+   "sexo": 0,
+   "imc": 18,
+   "musculo": 0.2,
+   "encorvado": 0.8,
+   "ojeras": 1,
+   "arrugas": 0.7,
+   "parpado": 0.5
+  },
+  "colors": {
+   "piel": "#8f9f84",
+   "pelo": "#4b463c",
+   "ojos": "#d9d8b8"
+  },
+  "wear": [
+   "clothes/pelo-revuelto",
+   {
+    "use": "clothes/camisa",
+    "color": "#7d8494"
+   },
+   {
+    "use": "clothes/vaqueros",
+    "color": "#4b5260"
+   },
+   {
+    "use": "clothes/zapatos",
+    "color": "#3a2f28"
+   }
+  ]
+ }
+}

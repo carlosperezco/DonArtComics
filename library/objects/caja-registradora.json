@@ -1,0 +1,5 @@
+{"name": "Mostrador con caja", "kind": "object", "group": "Interiores / Oficina, escuela y hospital", "nodes": [
+  {"id": 1, "name": "mostrador", "pos": [0, 0, 0], "shape": "box", "dims": [1.8, 0.6, 0.98], "color": "#a5733f", "pattern": "madera"},
+  {"id": 2, "name": "tapa", "pos": [0, -0.03, 0.98], "shape": "box", "dims": [1.92, 0.74, 0.045], "color": "#6b4528", "pattern": "madera"},
+  {"id": 3, "name": "caja", "pos": [0.45, 0.05, 1.025], "shape": "box", "dims": [0.4, 0.36, 0.14], "color": "#26282d"},
+  {"id": 4, "name": "pantalla", "pos": [0.45, 0.02, 1.17], "shape": "box", "dims": [0.28, 0.03, 0.2], "color": "#4b5a66", "euler": [-16, 0, 0], "shine": 0.5}]}

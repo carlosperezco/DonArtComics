@@ -1,0 +1,27 @@
+{
+ "name": "Casco de bombero",
+ "group": "Sombreros y cascos",
+ "slot": "cabeza",
+ "layer": 60,
+ "area": "cabeza",
+ "covers": true,
+ "detail": 0.75,
+ "color": "#b8302a",
+ "shine": 0.6,
+ "add": [
+  {"bone": "cabeza", "pos": [0, 0.055, 0.21], "dims": [0.425, 0.5, 0.45], "soft": 0.02},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, -0.4, 0.4], "to": [0, 0.42, 0.52], "dims": [0.03, 0.03, 0.01], "soft": 0.03},
+  {"bone": "cabeza", "pos": [0, 0.09, 0.215], "dims": [0.52, 0.68, 0.036], "soft": 0.03}
+ ],
+ "cut": [{"bone": "cabeza", "shape": "box", "pos": [0, 0, -0.305], "dims": [1, 1, 0.5], "soft": 0.01, "round": 0.05}],
+ "paint": [
+  {
+   "bone": "cabeza",
+   "pos": [0, -0.6, 0.4],
+   "dims": [0.1, 0.45, 0.1],
+   "path": [-0.085, 0.102, 0.0, 0.1275, 0.085, 0.102, 0.085, -0.0085, 0.051, -0.085, 0.0, -0.1224, -0.051, -0.085, -0.085, -0.0085],
+   "color": "#d8b04a"
+  },
+  {"bone": "cabeza", "pos": [0, 0, 0.265], "dims": [1, 2, 0.01999999999999999], "color": "#d7e23a"}
+ ]
+}

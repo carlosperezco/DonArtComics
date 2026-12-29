@@ -1,0 +1,19 @@
+{
+ "name": "Aretes de bola",
+ "group": "Gafas y joyas",
+ "layer": 70,
+ "color": "#d8b04a",
+ "shine": 0.95,
+ "parts": [
+  {
+   "bone": "cabeza",
+   "shape": "sphere",
+   "dims": [0.02, 0.02, 0.02],
+   "pos": [0, 0, 0],
+   "euler": [0, 0, 0],
+   "anchor": "lobulo",
+   "snap": [1, -0.2, 0],
+   "both": true
+  }
+ ]
+}

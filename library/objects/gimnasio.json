@@ -1,0 +1,21 @@
+{
+ "name": "Gimnasio",
+ "kind": "object",
+ "group": "Interiores / Habitaciones amuebladas",
+ "building": {"kind": "habitacion", "params": {"ancho": 14, "fondo": 9, "alto": 3.5, "ventanas_fondo": 0, "ventanas_derecha": 3, "ventana_ancho": 1.7, "ventana_alto": 1.8, "ventana_altura": 0.9, "puertas_izquierda": 1, "puerta": 1, "puerta_ancho": 1.9, "puerta_alto": 2.3, "friso": 1.0, "cortinas": 0}, "colors": {"pared": "#f3efe6", "pared_fondo": "#f2dfc0", "friso": "#6fa9a4", "puerta": "#4d7f86", "suelo": "#d2a56c"}, "patterns": {"suelo": "parquet"}},
+ "instances": [
+  {"asset": "objects/espejo-gimnasio", "name": "Espejo de gimnasio", "pos": [4.6, 0, 0], "parent": "pared fondo"},
+  {"asset": "objects/espejo-gimnasio", "name": "Espejo de gimnasio 2", "pos": [-4.6, 0, 0], "parent": "pared fondo"},
+  {"asset": "objects/reloj-pared", "name": "Reloj de pared", "pos": [0, -0.02, 0.95], "parent": "pared fondo"},
+  {"asset": "objects/altavoz", "name": "Altavoz", "pos": [6.45, 3.9, 0], "euler": [0, 0, -25]},
+  {"asset": "objects/mancuernas", "name": "Mancuernas", "pos": [-2.1, 4.2, 0]},
+  {"asset": "objects/pelota-pilates", "name": "Pelota grande", "pos": [-6.4, 3.9, 0]},
+  {"asset": "objects/esterilla-enrollada", "name": "Esterilla enrollada", "pos": [1.5, 4.25, 0]},
+  {"asset": "objects/esterilla-enrollada", "name": "Esterilla enrollada 2", "pos": [1.55, 4.08, 0], "euler": [0, 0, 6]},
+  {"asset": "objects/cuadro-abstracto", "name": "Cuadro", "pos": [-1.5, -0.02, 0], "parent": "pared fondo"},
+  {"asset": "objects/cuadro-paisaje", "name": "Cuadro 2", "pos": [1.5, -0.02, 0], "parent": "pared fondo"},
+  {"asset": "objects/bloques-yoga", "name": "Bloques de yoga", "pos": [2.35, 4.2, 0]},
+  {"asset": "objects/planta-maceta", "name": "Planta en maceta", "pos": [-0.95, 4.1, 0]},
+  {"asset": "objects/planta-maceta", "name": "Planta en maceta 2", "pos": [0.95, 4.1, 0]}
+ ]
+}

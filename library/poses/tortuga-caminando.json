@@ -1,0 +1,7 @@
+{"name": "Caminando", "rig": "tortuga", "group": "Moverse", "lift": 0.03, "joints": [
+  {"joint": "cuello", "swing": [-6.0, 0]}, 
+  {"joint": "brazo_izq", "swing": [0.0, 24]}, 
+  {"joint": "brazo_der", "swing": [0.0, 24]}, 
+  {"joint": "pata_del_der", "swing": [24.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [0.0, -22]}, 
+  {"joint": "muslo_der", "swing": [0.0, -22]}]}

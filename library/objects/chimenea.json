@@ -1,0 +1,15 @@
+{"name": "Chimenea con fuego", "kind": "object", "group": "Interiores / Sala", "nodes": [
+  {"id": 1, "name": "pilar", "pos": [0.56, 0, 0], "shape": "box", "dims": [0.3, 0.42, 1.02], "color": "#b9b2a6", "pattern": "piedra"},
+  {"id": 2, "name": "pilar 2", "pos": [-0.56, 0, 0], "shape": "box", "dims": [0.3, 0.42, 1.02], "color": "#b9b2a6", "pattern": "piedra"},
+  {"id": 3, "name": "dintel", "pos": [0, 0, 0.78], "shape": "box", "dims": [0.84, 0.42, 0.24], "color": "#b9b2a6", "pattern": "piedra"},
+  {"id": 4, "name": "fondo", "pos": [0, 0.17, 0], "shape": "box", "dims": [0.84, 0.06, 0.8], "color": "#3a3230"},
+  {"id": 5, "name": "repisa", "pos": [0, -0.04, 1.02], "shape": "box", "dims": [1.66, 0.56, 0.07], "color": "#6b4528", "pattern": "madera"},
+  {"id": 6, "name": "campana", "pos": [0, 0.06, 1.09], "shape": "box", "dims": [1.1, 0.3, 1.5], "color": "#e8e0d0", "pattern": "yeso"},
+  {"id": 7, "name": "hogar", "pos": [0, -0.14, -0.0], "shape": "box", "dims": [1.5, 0.7, 0.045], "color": "#8d867a", "pattern": "piedra"},
+  {"id": 8, "name": "leño 1", "pos": [-0.34, 0.02, 0.07], "shape": "cylinder", "dims": [0.045, 0.04, 0.46], "color": "#5a3824", "euler": [0, 90, -14], "segments": 28, "pattern": "corteza"},
+  {"id": 9, "name": "leño 2", "pos": [-0.12, 0.07, 0.07], "shape": "cylinder", "dims": [0.045, 0.04, 0.46], "color": "#5a3824", "euler": [0, 90, 14], "segments": 28, "pattern": "corteza"},
+  {"id": 10, "name": "leño 3", "pos": [-0.22, 0.12, 0.12], "shape": "cylinder", "dims": [0.045, 0.04, 0.46], "color": "#5a3824", "euler": [0, 90, 0], "segments": 28, "pattern": "corteza"},
+  {"id": 11, "name": "llama 1", "pos": [0, 0.05, 0.1], "shape": "slab", "dims": [1, 0.01, 1], "color": "#e2561c", "outline": [[-0.2, 0, 0.2, 0, 0.24, 0.14, 0.15, 0.24, 0.17, 0.38, 0.06, 0.29, 0, 0.5, -0.07, 0.3, -0.15, 0.4, -0.14, 0.22, -0.24, 0.15]], "pattern": "luz", "inked": false, "castShadow": false},
+  {"id": 12, "name": "llama 2", "pos": [0, 0.03, 0.1], "shape": "slab", "dims": [1, 0.01, 1], "color": "#f9a125", "outline": [[-0.14, 0, 0.14, 0, 0.168, 0.098, 0.105, 0.168, 0.119, 0.266, 0.042, 0.203, 0, 0.35, -0.049, 0.21, -0.105, 0.28, -0.098, 0.154, -0.168, 0.105]], "pattern": "luz", "inked": false, "castShadow": false},
+  {"id": 13, "name": "llama 3", "pos": [0, 0.01, 0.1], "shape": "slab", "dims": [1, 0.01, 1], "color": "#fff2a8", "outline": [[-0.084, 0, 0.084, 0, 0.1008, 0.0588, 0.063, 0.1008, 0.0714, 0.1596, 0.0252, 0.1218, 0, 0.21, -0.0294, 0.126, -0.063, 0.168, -0.0588, 0.0924, -0.1008, 0.063]], "pattern": "luz", "inked": false, "castShadow": false},
+  {"id": 14, "name": "luz del fuego", "pos": [0, -0.06, 0.25], "shape": "sphere", "dims": [0.004, 0.004, 0.004], "color": "#fff0b0", "pattern": "luz", "inked": false, "castShadow": false, "lamp": {"power": 3.2, "reach": 4.5, "color": "#ff9a3c"}}]}

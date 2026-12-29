@@ -1,0 +1,14 @@
+{
+ "name": "Poncho",
+ "group": "Chaquetas y abrigos",
+ "slot": "abrigo",
+ "layer": 42,
+ "color": "#a8483a",
+ "color2": "#e6d3a0",
+ "pattern": "rayas",
+ "patternSize": 0.6,
+ "thick": 0.035,
+ "fold": 0.006,
+ "cover": [["torso", 0.3, 1.05], ["cadera", 0.3, 1.05], ["brazo", -1, 0.9]],
+ "add": [{"bone": "torso", "shape": "cone", "pos": [0, -0.02, 0.36], "to": [0, -0.02, 0.06], "dims": [0.17, 0.24, 0.01], "soft": 0.05}]
+}

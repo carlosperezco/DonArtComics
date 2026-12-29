@@ -1,0 +1,13 @@
+{
+ "name": "Sentado", "rig": "cuadrupedo",
+ "joints": [
+  {"joint": "cuerpo", "euler": [-46, 0, 0]},
+  {"joint": "pata_del_izq", "swing": [44, 0]},
+  {"joint": "pata_del_der", "swing": [44, 0]},
+  {"joint": "pata_tra_izq", "swing": [-36, 6]},
+  {"joint": "pata_tra_der", "swing": [-36, -6]},
+  {"joint": "cuello", "swing": [24, 0]},
+  {"joint": "cabeza", "swing": [18, 0]},
+  {"joint": "cola", "swing": [40, 0]}
+ ]
+}

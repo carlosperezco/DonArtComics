@@ -1,0 +1,21 @@
+{
+ "name": "Celebrar",
+ "group": "De pie y gestos", "rig": "humano",
+ "lift": 0.2,
+ "joints": [
+  {"joint": "torso", "swing": [-12, 0]},
+  {"joint": "cabeza", "swing": [-14, 0]},
+  {"joint": "brazo_izq", "swing": [-14, 146]},
+  {"joint": "brazo_der", "swing": [-14, -146]},
+  {"joint": "antebrazo_izq", "swing": [-34, 0]},
+  {"joint": "antebrazo_der", "swing": [-34, 0]},
+  {"joint": "muslo_izq", "swing": [-26, 12]},
+  {"joint": "pantorrilla_izq", "swing": [82, 0]},
+  {"joint": "muslo_der", "swing": [10, -12]},
+  {"joint": "pantorrilla_der", "swing": [88, 0]},
+  {"joint": "pie_izq", "swing": [36, 0]},
+  {"joint": "pie_der", "swing": [36, 0]},
+  {"joint": "pelo1", "swing": [-50, 0]},
+  {"joint": "pelo2", "swing": [-16, 0]}
+ ]
+}

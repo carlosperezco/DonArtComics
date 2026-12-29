@@ -1,0 +1,25 @@
+{
+ "name": "Chaleco reflectante",
+ "group": "Chaquetas y abrigos",
+ "slot": "chaleco",
+ "layer": 44,
+ "color": "#f08a24",
+ "pattern": "tela",
+ "thick": 0.026,
+ "cover": [["cadera", -0.05, 2], ["torso", -0.05, 1.04]],
+ "cut": [
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.05, 0.52], "to": [0, -0.095, 0.42], "dims": [0.07, 0.060200000000000004, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.095, 0.42], "to": [0, -0.14, 0.31], "dims": [0.060200000000000004, 0.038, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.14, 0.31], "to": [0, -0.15, 0.3], "dims": [0.038, 0.006, 0.01], "soft": 0.008},
+  {"bone": "torso", "pos": [0.215, 0, 0.39], "dims": [0.075, 0.3, 0.13], "soft": 0.006, "both": true}
+ ],
+ "paint": [
+  {"bone": "torso", "from": 0.22, "to": 0.34, "color": "#d7e23a"},
+  {"bone": "torso", "from": 0.2536, "to": 0.3064, "color": "#d9dde0"},
+  {"bone": "cadera", "from": 0.22, "to": 0.34, "color": "#d7e23a"},
+  {"bone": "cadera", "from": 0.2536, "to": 0.3064, "color": "#d9dde0"},
+  {"bone": "torso", "pos": [0.072, 0, 0.33], "dims": [0.02, 0.4, 0.1], "color": "#d7e23a", "both": true},
+  {"bone": "torso", "pos": [0.072, 0, 0.33], "dims": [0.01, 0.4, 0.1], "color": "#d9dde0", "both": true},
+  {"bone": "torso", "pos": [0, -0.17, 0.12], "dims": [0.002, 0.17, 0.22], "color": "#7a4212"}
+ ]
+}

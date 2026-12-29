@@ -1,0 +1,8 @@
+{
+ "name": "Parque con lago", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "cesped", "items": [
+  {"kind": "zona", "name": "Lago", "material": "rio", "points": [-14, 8, -3, 6, 6, 10, 9, 18, 0, 24, -12, 20], "curved": true, "edge": 0.6, "edgeMaterial": "tierra"},
+  {"kind": "calle", "name": "Paseo", "material": "grava", "points": [-50, -3, -12, -1, 8, 1, 18, 10, 20, 30, 26, 60], "width": 2.4, "walk": 0, "lines": false, "curved": true},
+  {"kind": "calle", "name": "Sendero", "material": "grava", "points": [0, 0, -2, -14, -10, -40], "width": 1.6, "walk": 0, "lines": false, "curved": true}
+ ]}}
+}

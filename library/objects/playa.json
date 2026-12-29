@@ -1,0 +1,9 @@
+{
+ "name": "Playa", "kind": "object", "group": "Naturaleza", "section": "terreno",
+ "nodes": [
+  {"id": 1, "name": "arena", "pos": [0, 0, 0], "shape": "plane", "dims": [300, 60, 0], "color": "#ecd3a2", "castShadow": false, "locked": true, "pattern": "arena"},
+  {"id": 2, "name": "orilla", "pos": [0, 31.5, 0.002], "shape": "plane", "dims": [300, 3.5, 0], "color": "#c9ad80", "castShadow": false, "locked": true, "pattern": "arena"},
+  {"id": 3, "name": "espuma", "pos": [0, 33.4, 0.01], "shape": "plane", "dims": [300, 1.2, 0], "color": "#f6fbfb", "castShadow": false, "locked": true, "pattern": "agua", "patternSize": 0.4},
+  {"id": 4, "name": "mar", "pos": [0, 433.5, 0.006], "shape": "plane", "dims": [1600, 800, 0], "color": "#2f8fae", "castShadow": false, "locked": true, "pattern": "agua", "patternSize": 1.6}
+ ]
+}

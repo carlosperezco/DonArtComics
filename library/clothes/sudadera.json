@@ -1,0 +1,38 @@
+{
+ "name": "Sudadera con capucha",
+ "group": "Camisas y camisetas",
+ "slot": "torso",
+ "layer": 22,
+ "color": "#6f7680",
+ "pattern": "tela",
+ "thick": 0.018,
+ "fold": 0.006,
+ "foldSize": 0.09,
+ "cover": [["cadera", -0.02, 2], ["torso", -0.02, 1.03], ["cuello", -1, 0.15], ["brazo", -1, 2], ["antebrazo", -1, 0.95]],
+ "add": [
+  {"bone": "torso", "pos": [0, 0.095, 0.425], "dims": [0.105, 0.072, 0.075], "soft": 0.03},
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.085, 0.05, 0.445],
+   "to": [0.045, -0.075, 0.415],
+   "dims": [0.03, 0.02, 0.01],
+   "soft": 0.02,
+   "both": true
+  }
+ ],
+ "paint": [
+  {"collar": 0.011, "shade": 0.88},
+  {
+   "bone": "torso",
+   "pos": [0, -0.17, 0.02],
+   "dims": [0.1, 0.17, 0.1],
+   "path": [-0.085, 0.0, 0.085, 0.0, 0.085, 0.045, 0.055, 0.105, -0.055, 0.105, -0.085, 0.045],
+   "line": true
+  },
+  {"bone": "torso", "pos": [0.026, -0.17, 0.355], "dims": [0.003, 0.17, 0.045], "color": "#e8e6de", "both": true},
+  {"bone": "cadera", "from": -0.03, "to": 0.04, "shade": 0.85},
+  {"bone": "torso", "from": -0.03, "to": 0.04, "shade": 0.85},
+  {"bone": "antebrazo", "from": 0.87, "to": 0.96, "shade": 0.85}
+ ]
+}

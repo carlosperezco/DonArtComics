@@ -1,0 +1,5 @@
+{"name": "Alfombra", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "alfombra", "pos": [0, 0, 0], "shape": "box", "dims": [2.2, 1.5, 0.012], "color": "#a8433a", "pattern": "tela"},
+  {"id": 2, "name": "cenefa", "pos": [0, 0, 0.012], "shape": "box", "dims": [1.96, 1.26, 0.002], "color": "#ecd9b0", "inked": false},
+  {"id": 3, "name": "centro", "pos": [0, 0, 0.014], "shape": "box", "dims": [1.84, 1.14, 0.002], "color": "#a8433a", "pattern": "tela", "inked": false},
+  {"id": 4, "name": "rombo", "pos": [0, 0, 0.018], "shape": "slab", "dims": [1, 0.002, 1], "color": "#33506e", "euler": [-90, 0, 0], "outline": [[-0.7, 0, 0, -0.42, 0.7, 0, 0, 0.42]], "inked": false}]}

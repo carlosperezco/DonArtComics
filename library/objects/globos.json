@@ -1,0 +1,10 @@
+{"name": "Globos", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "globo 1", "pos": [0, 0, 1.75], "shape": "sphere", "dims": [0.135, 0.135, 0.165], "color": "#e2574c", "shine": 0.6},
+  {"id": 2, "name": "hilo 1", "pos": [0, 0, 0.05], "shape": "cylinder", "dims": [0.0025, 0.0025, 1.53], "color": "#8a8a8a", "euler": [-0.0, 0.0, 0], "segments": 6, "inked": false},
+  {"id": 3, "name": "globo 2", "pos": [0.24, 0.06, 1.6], "shape": "sphere", "dims": [0.135, 0.135, 0.165], "color": "#f2b632", "shine": 0.6},
+  {"id": 4, "name": "hilo 2", "pos": [0, 0, 0.05], "shape": "cylinder", "dims": [0.0025, 0.0025, 1.402], "color": "#8a8a8a", "euler": [-2.453, 9.866, 0], "segments": 6, "inked": false},
+  {"id": 5, "name": "globo 3", "pos": [-0.22, 0.08, 1.58], "shape": "sphere", "dims": [0.135, 0.135, 0.165], "color": "#4f9ad8", "shine": 0.6},
+  {"id": 6, "name": "hilo 3", "pos": [0, 0, 0.05], "shape": "cylinder", "dims": [0.0025, 0.0025, 1.38], "color": "#8a8a8a", "euler": [-3.323, -9.189, 0], "segments": 6, "inked": false},
+  {"id": 7, "name": "globo 4", "pos": [0.06, 0.2, 1.95], "shape": "sphere", "dims": [0.135, 0.135, 0.165], "color": "#6ab04c", "shine": 0.6},
+  {"id": 8, "name": "hilo 4", "pos": [0, 0, 0.05], "shape": "cylinder", "dims": [0.0025, 0.0025, 1.7426], "color": "#8a8a8a", "euler": [-6.591, 1.986, 0], "segments": 6, "inked": false},
+  {"id": 9, "name": "peso", "pos": [0, 0, 0], "shape": "box", "dims": [0.08, 0.08, 0.05], "color": "#a06cd5"}]}

@@ -1,0 +1,15 @@
+{
+ "name": "Corriendo", "group": "Moverse", "rig": "humano", "lift": 0.05,
+ "joints": [
+  {"joint": "muslo_izq", "swing": [-62, 0]},
+  {"joint": "pantorrilla_izq", "swing": [62, 0]},
+  {"joint": "muslo_der", "swing": [32, 0]},
+  {"joint": "pantorrilla_der", "swing": [72, 0]},
+  {"joint": "brazo_der", "swing": [-48, -6]},
+  {"joint": "antebrazo_der", "swing": [-92, 0]},
+  {"joint": "brazo_izq", "swing": [42, 8]},
+  {"joint": "antebrazo_izq", "swing": [-92, 0]},
+  {"joint": "torso", "swing": [16, 0]},
+  {"joint": "cabeza", "swing": [-10, 0]}
+ ]
+}

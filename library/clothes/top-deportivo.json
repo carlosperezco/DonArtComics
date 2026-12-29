@@ -1,0 +1,15 @@
+{
+ "name": "Top deportivo",
+ "group": "Camisas y camisetas",
+ "slot": "torso",
+ "layer": 20,
+ "color": "#2a9d8f",
+ "thick": 0.005,
+ "shine": 0.1,
+ "cover": [["torso", 0.47, 1.02]],
+ "cut": [
+  {"bone": "torso", "pos": [0, -0.12, 0.4], "dims": [0.066, 0.14, 0.125], "soft": 0.01},
+  {"bone": "torso", "pos": [0, 0.12, 0.4], "dims": [0.066, 0.14, 0.125], "soft": 0.01},
+  {"bone": "torso", "pos": [0.185, 0, 0.375], "dims": [0.078, 0.3, 0.125], "soft": 0.01, "both": true}
+ ]
+}

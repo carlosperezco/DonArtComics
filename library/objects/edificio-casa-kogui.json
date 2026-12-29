@@ -1,0 +1,38 @@
+{
+ "name": "Casa redonda de la Sierra",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "planta": 1,
+   "ancho": 5.6,
+   "pisos": 1,
+   "alto_piso": 1.9,
+   "tejado": 1,
+   "tejado_alto": 3.4,
+   "alero": 0.6,
+   "tejado_grueso": 0.3,
+   "zocalo": 0.2,
+   "puerta": 0,
+   "cuarterones": 0,
+   "puerta_ancho": 0.8,
+   "puerta_alto": 1.55,
+   "ventanas_frente": 0,
+   "ventanas_lados": 0,
+   "ventanas_atras": 0,
+   "entramado": 1
+  },
+  "colors": {
+   "muro": "#b98f62",
+   "tejado": "#9b8252",
+   "vigas": "#5f452c",
+   "puerta": "#7b5a38",
+   "marco": "#5f452c",
+   "zocalo": "#9a9285"
+  },
+  "patterns": {
+   "muro": "yeso",
+   "tejado": "paja"
+  }
+ }
+}

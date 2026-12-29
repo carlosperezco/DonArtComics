@@ -1,0 +1,11 @@
+{
+ "name": "Señalando", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "brazo_izq", "swing": [-88, 14]},
+  {"joint": "antebrazo_izq", "swing": [-4, 0]},
+  {"joint": "brazo_der", "swing": [4, -6]},
+  {"joint": "antebrazo_der", "swing": [-30, 0]},
+  {"joint": "torso", "swing": [3, 0], "twist": -10},
+  {"joint": "cabeza", "swing": [0, 0], "twist": 8}
+ ]
+}

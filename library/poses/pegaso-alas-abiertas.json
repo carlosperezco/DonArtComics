@@ -1,0 +1,13 @@
+{"name": "De pie, alas abiertas", "rig": "pegaso", "group": "Volar", "swaps": {"pluma_brazo0_izq": true, "pluma_punta0_izq": true, "pluma_brazo1_izq": true, "pluma_punta1_izq": true, "pluma_brazo0_der": true, "pluma_punta0_der": true, "pluma_brazo1_der": true, "pluma_punta1_der": true, "ala_plegada_izq": false, "ala_plegada_der": false}, "joints": [
+  {"joint": "cuello", "swing": [-12.0, 0]}, 
+  {"joint": "cabeza", "swing": [4.0, 0]}, 
+  {"joint": "antebrazo_izq", "swing": [6.98, 0]}, 
+  {"joint": "antebrazo_der", "swing": [6.98, 0]}, 
+  {"joint": "cana_del_izq", "swing": [-15.89, 0]}, 
+  {"joint": "cana_del_der", "swing": [-15.89, 0]}, 
+  {"joint": "casco_del_izq", "swing": [8.91, 0]}, 
+  {"joint": "casco_del_der", "swing": [8.91, 0]}, 
+  {"joint": "ala_izq", "swing": [0.0, -40]}, 
+  {"joint": "ala_der", "swing": [0.0, 40]}, 
+  {"joint": "ala2_izq", "swing": [0.0, -8]}, 
+  {"joint": "ala2_der", "swing": [0.0, 8]}]}

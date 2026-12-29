@@ -1,0 +1,3 @@
+{"name": "Espejo de baño (a 1,2 m)", "kind": "object", "group": "Interiores / Baño", "nodes": [
+  {"id": 1, "name": "marco", "pos": [0, 0, 1.2], "shape": "box", "dims": [0.66, 0.03, 0.8], "color": "#f2f0ea"},
+  {"id": 2, "name": "espejo", "pos": [0, -0.017, 1.225], "shape": "box", "dims": [0.6, 0.008, 0.75], "color": "#bcd3de", "shine": 0.9}]}

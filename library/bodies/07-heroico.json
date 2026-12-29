@@ -1,0 +1,4 @@
+{
+ "name": "Heroico",
+ "params": {"imc": 28, "musculo": 1, "hombros": 1.32, "pecho": 1.2, "cintura": 0.84, "cadera": 0.92, "altura": 190}
+}

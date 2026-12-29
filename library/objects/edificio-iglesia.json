@@ -1,0 +1,48 @@
+{
+ "name": "Iglesia",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 10,
+   "fondo": 18,
+   "pisos": 1,
+   "alto_piso": 7,
+   "tejado": 1,
+   "tejado_alto": 4.6,
+   "alero": 0.45,
+   "vuelo": 0.2,
+   "hastial": 1,
+   "zocalo": 0.5,
+   "puerta": 1,
+   "puerta_arco": 1,
+   "puerta_ancho": 2.2,
+   "puerta_alto": 3.6,
+   "ventana": 1,
+   "ventanas_frente": 0,
+   "ventanas_lados": 5,
+   "ventanas_atras": 0,
+   "ventana_ancho": 1.1,
+   "ventana_alto": 3.4,
+   "ventana_altura": 2,
+   "cruceta": 2,
+   "torre": 1,
+   "torre_ancho": 4.2,
+   "torre_alto": 15,
+   "torre_remate": 6,
+   "campana": 1,
+   "cruz": 1
+  },
+  "colors": {
+   "muro": "#ece4d2",
+   "tejado": "#6f4a3c",
+   "marco": "#cbbfa6",
+   "cristal": "#5b7fb0",
+   "puerta": "#5a3521"
+  },
+  "patterns": {
+   "muro": "piedra",
+   "zocalo": "piedra"
+  }
+ }
+}

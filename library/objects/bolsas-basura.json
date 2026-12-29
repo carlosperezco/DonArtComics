@@ -1,0 +1,9 @@
+{"name": "Bolsa de basura", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "bolsas"}, 
+  {"id": 2, "parent": 1, "name": "bolsa 1", "pos": [0, 0, 0], "shape": "sculpt", "dims": [1, 1, 1], "color": "#25272b", "sculpt": {"cell": 0.022, "add": [{"pos": [0, 0, 0.24], "dims": [0.34, 0.31, 0.27], "soft": 0.05}, {"shape": "cone", "pos": [0, 0, 0.42], "to": [0.02, 0, 0.6], "dims": [0.1, 0.03, 0.01], "soft": 0.08}, {"pos": [0.03, 0, 0.66], "dims": [0.09, 0.07, 0.08], "soft": 0.03}], "rough": 0.02, "grain": 7, "seed": 0, "cut": [{"shape": "box", "pos": [0, 0, -0.3], "dims": [2, 2, 0.3], "round": 0, "soft": 0.03}
+ ]}, "shine": 0.6}, 
+  {"id": 3, "parent": 1, "name": "bolsa 2", "pos": [0.62, 0.1, 0], "shape": "sculpt", "dims": [1, 1, 1], "color": "#25272b", "sculpt": {"cell": 0.022, "add": [{"pos": [0, 0, 0.204], "dims": [0.28900000000000003, 0.2635, 0.2295], "soft": 0.05}, {"shape": "cone", "pos": [0, 0, 0.357], "to": [0.02, 0, 0.51], "dims": [0.085, 0.0255, 0.01], "soft": 0.08}, {"pos": [0.03, 0, 0.561], "dims": [0.0765, 0.059500000000000004, 0.068], "soft": 0.03}], "rough": 0.02, "grain": 7, "seed": 1, "cut": [{"shape": "box", "pos": [0, 0, -0.3], "dims": [2, 2, 0.3], "round": 0, "soft": 0.03}
+ ]}, "shine": 0.6}, 
+  {"id": 4, "parent": 1, "name": "bolsa 3", "pos": [0.28, -0.42, 0], "shape": "sculpt", "dims": [1, 1, 1], "color": "#25272b", "sculpt": {"cell": 0.022, "add": [{"pos": [0, 0, 0.18], "dims": [0.255, 0.23249999999999998, 0.2025], "soft": 0.05}, {"shape": "cone", "pos": [0, 0, 0.315], "to": [0.02, 0, 0.44999999999999996], "dims": [0.07500000000000001, 0.0225, 0.01], "soft": 0.08}, {"pos": [0.03, 0, 0.495], "dims": [0.0675, 0.052500000000000005, 0.06], "soft": 0.03}], "rough": 0.02, "grain": 7, "seed": 2, "cut": [{"shape": "box", "pos": [0, 0, -0.3], "dims": [2, 2, 0.3], "round": 0, "soft": 0.03}
+ ]}, "shine": 0.6}
+ ]}

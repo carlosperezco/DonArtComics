@@ -1,0 +1,16 @@
+{
+ "name": "Yoga: árbol",
+ "group": "Yoga y pilates",
+ "rig": "humano",
+ "joints": [
+  {"joint": "muslo_der", "swing": [0, -3]},
+  {"joint": "muslo_izq", "swing": [-34, 66], "twist": -50},
+  {"joint": "pantorrilla_izq", "swing": [132, 0]},
+  {"joint": "pie_izq", "swing": [35, 0]},
+  {"joint": "brazo_izq", "swing": [-6, 166], "twist": -60},
+  {"joint": "antebrazo_izq", "swing": [-34, 0]},
+  {"joint": "brazo_der", "swing": [-6, -166], "twist": 60},
+  {"joint": "antebrazo_der", "swing": [-34, 0]},
+  {"joint": "cabeza", "swing": [-2, 0]}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Sandalias",
+ "group": "Calzado",
+ "slot": "pies",
+ "layer": 12,
+ "area": "pies",
+ "color": "#8a5a34",
+ "pattern": "cuero",
+ "thick": 0.007,
+ "detail": 0.8,
+ "cover": [["pie", -3, 3], ["pantorrilla", 0.86, 2]],
+ "cut": [
+  {"bone": "pie", "shape": "box", "pos": [0, 0.215, 0.045], "dims": [0.2, 0.105, 0.1], "soft": 0.004, "round": 0.02},
+  {"bone": "pie", "shape": "box", "pos": [0, 0.015, 0.058], "dims": [0.2, 0.04, 0.1], "soft": 0.004, "round": 0.02},
+  {"bone": "pie", "shape": "box", "pos": [0, -0.09, -0.012], "dims": [0.2, 0.055, 0.03], "soft": 0.004, "round": 0.02}
+ ]
+}

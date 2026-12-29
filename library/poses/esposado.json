@@ -1,0 +1,10 @@
+{"name": "Manos a la espalda", "group": "De pie", "rig": "humano", "joints": [
+  {"joint": "torso", "swing": [8, 0]}, 
+  {"joint": "cabeza", "swing": [16, 0]}, 
+  {"joint": "brazo_izq", "swing": [36, 2], "twist": 40}, 
+  {"joint": "brazo_der", "swing": [36, -2], "twist": -40}, 
+  {"joint": "antebrazo_izq", "swing": [-46, 0]}, 
+  {"joint": "antebrazo_der", "swing": [-46, 0]}, 
+  {"joint": "muslo_izq", "swing": [-4, 4]}, 
+  {"joint": "muslo_der", "swing": [4, -4]}
+ ]}

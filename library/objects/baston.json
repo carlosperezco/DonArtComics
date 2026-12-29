@@ -1,0 +1,29 @@
+{
+ "name": "Bastón",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {
+   "id": 1,
+   "name": "cana",
+   "pos": [0, 0, 0.025],
+   "shape": "cylinder",
+   "dims": [0.01, 0.013, 0.8],
+   "color": "#6a4226",
+   "pattern": "madera",
+   "shine": 0.3
+  },
+  {
+   "id": 2,
+   "name": "mango",
+   "pos": [0, 0.03, 0.835],
+   "euler": [90, 0, 0],
+   "shape": "capsule",
+   "dims": [0.016, 0.014, 0.11],
+   "color": "#5a3620",
+   "shine": 0.3
+  },
+  {"id": 3, "name": "contera", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.014, 0.012, 0.035], "color": "#2a2624"},
+  {"id": 4, "name": "recto", "pos": [0, -0.022, 0.835], "euler": [-6, 0, 0]}
+ ]
+}

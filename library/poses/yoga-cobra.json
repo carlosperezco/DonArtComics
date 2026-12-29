@@ -1,0 +1,23 @@
+{
+ "name": "Yoga: cobra",
+ "group": "Yoga y pilates",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [82, 0, 0]},
+  {"joint": "torso", "rot": [0.965926, -0.258819, 0.0, 0.0]},
+  {"joint": "cuello", "swing": [-14, 0]},
+  {"joint": "cabeza", "swing": [-22, 0]},
+  {"joint": "brazo_izq", "swing": [-48, 14]},
+  {"joint": "brazo_der", "swing": [-48, -14]},
+  {"joint": "antebrazo_izq", "swing": [-16, 0]},
+  {"joint": "antebrazo_der", "swing": [-16, 0]},
+  {"joint": "mano_izq", "rot": [0.92388, -0.382683, 0.0, 0.0]},
+  {"joint": "mano_der", "rot": [0.92388, -0.382683, 0.0, 0.0]},
+  {"joint": "muslo_izq", "swing": [4, 5]},
+  {"joint": "muslo_der", "swing": [4, -5]},
+  {"joint": "pantorrilla_izq", "swing": [2, 0]},
+  {"joint": "pantorrilla_der", "swing": [2, 0]},
+  {"joint": "pie_izq", "swing": [48, 0]},
+  {"joint": "pie_der", "swing": [48, 0]}
+ ]
+}

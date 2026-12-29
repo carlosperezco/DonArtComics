@@ -1,0 +1,15 @@
+{
+ "name": "Árbol frondoso",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 0,
+   "alto": 8,
+   "copa": 6,
+   "tronco": 0.42,
+   "copa_base": 0.36
+  }
+ }
+}

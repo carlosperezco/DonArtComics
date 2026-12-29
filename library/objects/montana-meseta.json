@@ -1,0 +1,20 @@
+{
+ "name": "Meseta",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "montana",
+  "params": {
+   "tipo": 2,
+   "ancho": 240,
+   "fondo": 160,
+   "alto": 55,
+   "aspereza": 0.8,
+   "nieve": 0
+  },
+  "colors": {
+   "roca": "#a9674a",
+   "hierba": "#a79a5e"
+  }
+ }
+}

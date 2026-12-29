@@ -1,0 +1,22 @@
+{
+ "name": "Lanzarse a por el balón",
+ "group": "Voleibol", "rig": "humano",
+ "lift": 0.12,
+ "joints": [
+  {"joint": "cadera", "euler": [74, 0, 0]},
+  {"joint": "torso", "swing": [8, 0]},
+  {"joint": "cabeza", "swing": [-42, 0]},
+  {"joint": "cuello", "swing": [-20, 0]},
+  {"joint": "brazo_der", "swing": [-168, 6]},
+  {"joint": "antebrazo_der", "swing": [-6, 0]},
+  {"joint": "brazo_izq", "swing": [-140, -20]},
+  {"joint": "antebrazo_izq", "swing": [-30, 0]},
+  {"joint": "muslo_izq", "swing": [6, 12]},
+  {"joint": "pantorrilla_izq", "swing": [52, 0]},
+  {"joint": "muslo_der", "swing": [12, -10]},
+  {"joint": "pantorrilla_der", "swing": [20, 0]},
+  {"joint": "pie_izq", "swing": [40, 0]},
+  {"joint": "pie_der", "swing": [40, 0]},
+  {"joint": "pelo1", "swing": [-40, 0]}
+ ]
+}

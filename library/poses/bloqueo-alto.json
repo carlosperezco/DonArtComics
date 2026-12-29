@@ -1,0 +1,12 @@
+{"name": "Bloqueo con el antebrazo", "group": "Lucha", "rig": "humano", "joints": [
+  {"joint": "torso", "swing": [4, 6], "twist": -24}, 
+  {"joint": "cabeza", "swing": [-6, 0], "twist": 20}, 
+  {"joint": "brazo_izq", "swing": [-104, 24], "twist": 20}, 
+  {"joint": "antebrazo_izq", "swing": [-84, 0]}, 
+  {"joint": "brazo_der", "swing": [-10, -14], "twist": -10}, 
+  {"joint": "antebrazo_der", "swing": [-122, 0]}, 
+  {"joint": "muslo_izq", "swing": [-42, 12], "twist": 8}, 
+  {"joint": "pantorrilla_izq", "swing": [48, 0]}, 
+  {"joint": "muslo_der", "swing": [20, -16], "twist": -28}, 
+  {"joint": "pantorrilla_der", "swing": [30, 0]}
+ ]}

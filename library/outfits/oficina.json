@@ -1,0 +1,11 @@
+{
+ "name": "Traje de oficina", "group": "Oficios",
+ "wear": [
+  "clothes/pantalon-vestir",
+  "clothes/zapatos-vestir",
+  "clothes/camisa-vestir",
+  "clothes/cinturon-fino",
+  "clothes/corbata",
+  "clothes/americana"
+ ]
+}

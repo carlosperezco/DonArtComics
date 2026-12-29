@@ -1,0 +1,9 @@
+{
+ "name": "Líneas del campo", "kind": "object", "group": "Playa y deporte",
+ "nodes": [
+  {"id": 1, "name": "l1", "pos": [0, -4, 0], "shape": "box", "dims": [16, 0.06, 0.012], "color": "#2d6fb5", "castShadow": false},
+  {"id": 2, "name": "l2", "pos": [0, 4, 0], "shape": "box", "dims": [16, 0.06, 0.012], "color": "#2d6fb5", "castShadow": false},
+  {"id": 3, "name": "l3", "pos": [-8, 0, 0], "shape": "box", "dims": [0.06, 8, 0.012], "color": "#2d6fb5", "castShadow": false},
+  {"id": 4, "name": "l4", "pos": [8, 0, 0], "shape": "box", "dims": [0.06, 8, 0.012], "color": "#2d6fb5", "castShadow": false}
+ ]
+}

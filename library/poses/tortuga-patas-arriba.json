@@ -1,0 +1,3 @@
+{"name": "Patas arriba", "rig": "tortuga", "group": "Quieto", "joints": [
+  {"joint": "cuerpo", "swing": [-180.0, 0]}, 
+  {"joint": "cuello", "swing": [20.0, 0]}]}

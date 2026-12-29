@@ -1,0 +1,6 @@
+{"name": "Cono de tráfico", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "cono"}, 
+  {"id": 2, "parent": 1, "name": "base", "pos": [0, 0, 0], "shape": "box", "dims": [0.38, 0.38, 0.04], "color": "#2a2b2d"}, 
+  {"id": 3, "parent": 1, "name": "cuerpo", "pos": [0, 0, 0.04], "shape": "cylinder", "dims": [0.15, 0.03, 0.66], "segments": 24, "color": "#ef6a22"}, 
+  {"id": 4, "parent": 1, "name": "franja", "pos": [0, 0, 0.3], "shape": "cylinder", "dims": [0.109, 0.077, 0.17], "segments": 24, "color": "#f3f3ee"}
+ ]}

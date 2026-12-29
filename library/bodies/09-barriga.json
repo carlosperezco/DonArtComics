@@ -1,0 +1,4 @@
+{
+ "name": "Con barriga",
+ "params": {"imc": 29, "musculo": 0.15, "hombros": 0.97, "cintura": 1.25}
+}

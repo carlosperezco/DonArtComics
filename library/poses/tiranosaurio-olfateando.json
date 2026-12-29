@@ -1,0 +1,15 @@
+{"name": "Olfateando el suelo", "rig": "tiranosaurio", "group": "Quieto", "joints": [
+  {"joint": "cuerpo", "swing": [28.0, 0]}, 
+  {"joint": "pecho", "swing": [10.0, 0]}, 
+  {"joint": "cuello", "swing": [66.0, 0]}, 
+  {"joint": "cabeza", "swing": [-26.0, 0]}, 
+  {"joint": "cola", "swing": [-18.0, 0]}, 
+  {"joint": "cola2", "swing": [-8.0, 0]}, 
+  {"joint": "muslo_izq", "swing": [-36.0, 0]}, 
+  {"joint": "muslo_der", "swing": [-20.0, 0]}, 
+  {"joint": "pierna_izq", "swing": [-4.86, 0]}, 
+  {"joint": "pierna_der", "swing": [3.22, 0]}, 
+  {"joint": "pata_izq", "swing": [-8.65, 0]}, 
+  {"joint": "pata_der", "swing": [-5.81, 0]}, 
+  {"joint": "dedos_izq", "swing": [21.51, 0]}, 
+  {"joint": "dedos_der", "swing": [-5.41, 0]}]}

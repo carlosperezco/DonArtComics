@@ -1,0 +1,33 @@
+{
+ "name": "Máquina de pilates (reformer)",
+ "kind": "object",
+ "group": "Gimnasio",
+ "nodes": [
+  {"id": 1, "name": "máquina de pilates"},
+  {"id": 2, "parent": 1, "name": "larguero -1", "pos": [-0.33, 0, 0.22], "shape": "box", "dims": [0.07, 2.35, 0.12], "color": "#c99a62", "pattern": "madera"},
+  {"id": 3, "parent": 1, "name": "pata -1 -1.1", "pos": [-0.33, -1.1, 0], "shape": "box", "dims": [0.07, 0.07, 0.22], "color": "#a87a48", "pattern": "madera"},
+  {"id": 4, "parent": 1, "name": "pata -1 1.1", "pos": [-0.33, 1.1, 0], "shape": "box", "dims": [0.07, 0.07, 0.22], "color": "#a87a48", "pattern": "madera"},
+  {"id": 5, "parent": 1, "name": "poste -1", "pos": [-0.3, 1.12, 0.34], "shape": "cylinder", "dims": [0.016, 0.016, 0.34], "color": "#c9ccd2", "shine": 0.6},
+  {"id": 6, "parent": 1, "name": "cuerda -1", "pos": [-0.3, 1.11, 0.66], "shape": "capsule", "dims": [0.005, 0.005, 0.62], "color": "#f0ece2", "euler": [118, 0, 0]},
+  {"id": 7, "parent": 1, "name": "asa -1", "pos": [-0.3, 0.55, 0.36], "shape": "torus", "dims": [0.05, 0.009, 0], "color": "#26262c"},
+  {"id": 8, "parent": 1, "name": "hombrera -1", "pos": [-0.13, 0.42, 0.43], "shape": "box", "dims": [0.09, 0.06, 0.16], "color": "#26262c"},
+  {"id": 9, "parent": 1, "name": "apoyo -1", "pos": [-0.3, -0.92, 0.3], "shape": "cylinder", "dims": [0.016, 0.016, 0.44], "color": "#c9ccd2", "euler": [14, 0, 0], "shine": 0.6},
+  {"id": 10, "parent": 1, "name": "larguero 1", "pos": [0.33, 0, 0.22], "shape": "box", "dims": [0.07, 2.35, 0.12], "color": "#c99a62", "pattern": "madera"},
+  {"id": 11, "parent": 1, "name": "pata 1 -1.1", "pos": [0.33, -1.1, 0], "shape": "box", "dims": [0.07, 0.07, 0.22], "color": "#a87a48", "pattern": "madera"},
+  {"id": 12, "parent": 1, "name": "pata 1 1.1", "pos": [0.33, 1.1, 0], "shape": "box", "dims": [0.07, 0.07, 0.22], "color": "#a87a48", "pattern": "madera"},
+  {"id": 13, "parent": 1, "name": "poste 1", "pos": [0.3, 1.12, 0.34], "shape": "cylinder", "dims": [0.016, 0.016, 0.34], "color": "#c9ccd2", "shine": 0.6},
+  {"id": 14, "parent": 1, "name": "cuerda 1", "pos": [0.3, 1.11, 0.66], "shape": "capsule", "dims": [0.005, 0.005, 0.62], "color": "#f0ece2", "euler": [118, 0, 0]},
+  {"id": 15, "parent": 1, "name": "asa 1", "pos": [0.3, 0.55, 0.36], "shape": "torus", "dims": [0.05, 0.009, 0], "color": "#26262c"},
+  {"id": 16, "parent": 1, "name": "hombrera 1", "pos": [0.13, 0.42, 0.43], "shape": "box", "dims": [0.09, 0.06, 0.16], "color": "#26262c"},
+  {"id": 17, "parent": 1, "name": "apoyo 1", "pos": [0.3, -0.92, 0.3], "shape": "cylinder", "dims": [0.016, 0.016, 0.44], "color": "#c9ccd2", "euler": [14, 0, 0], "shine": 0.6},
+  {"id": 18, "parent": 1, "name": "travesaño -1.14", "pos": [0, -1.14, 0.22], "shape": "box", "dims": [0.73, 0.07, 0.12], "color": "#c99a62", "pattern": "madera"},
+  {"id": 19, "parent": 1, "name": "travesaño 1.14", "pos": [0, 1.14, 0.22], "shape": "box", "dims": [0.73, 0.07, 0.12], "color": "#c99a62", "pattern": "madera"},
+  {"id": 20, "parent": 1, "name": "carro", "pos": [0, 0.1, 0.35], "shape": "box", "dims": [0.6, 0.95, 0.08], "color": "#2f6f7a"},
+  {"id": 21, "parent": 1, "name": "reposacabezas", "pos": [0, 0.46, 0.43], "shape": "box", "dims": [0.24, 0.22, 0.05], "color": "#26262c"},
+  {"id": 22, "parent": 1, "name": "barra de pies", "pos": [-0.31, -1.03, 0.73], "shape": "cylinder", "dims": [0.022, 0.022, 0.62], "color": "#26262c", "euler": [0, 90, 0]},
+  {"id": 23, "parent": 1, "name": "muelle 1", "pos": [-0.12, -1.08, 0.3], "shape": "cylinder", "dims": [0.012, 0.012, 0.72], "color": "#c8453b", "euler": [-90, 0, 0]},
+  {"id": 24, "parent": 1, "name": "muelle 2", "pos": [-0.039999999999999994, -1.08, 0.3], "shape": "cylinder", "dims": [0.012, 0.012, 0.72], "color": "#d9a441", "euler": [-90, 0, 0]},
+  {"id": 25, "parent": 1, "name": "muelle 3", "pos": [0.04000000000000001, -1.08, 0.3], "shape": "cylinder", "dims": [0.012, 0.012, 0.72], "color": "#3f78a8", "euler": [-90, 0, 0]},
+  {"id": 26, "parent": 1, "name": "muelle 4", "pos": [0.12, -1.08, 0.3], "shape": "cylinder", "dims": [0.012, 0.012, 0.72], "color": "#c8453b", "euler": [-90, 0, 0]}
+ ]
+}

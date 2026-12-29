@@ -1,0 +1,11 @@
+{
+ "name": "Linterna",
+ "kind": "object",
+ "group": "Cosas de casa y trabajo",
+ "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.017, 0.017, 0.15], "color": "#23262d", "shine": 0.5},
+  {"id": 2, "name": "cabeza", "pos": [0, 0, 0.15], "shape": "cylinder", "dims": [0.019, 0.029, 0.05], "color": "#23262d", "shine": 0.5},
+  {"id": 3, "name": "luz", "lamp": {"power": 3.5, "reach": 12, "cone": 42, "dir": [0, 0, 1], "color": "#fff0d0"}, "pos": [0, 0, 0.199], "shape": "cylinder", "dims": [0.026, 0.026, 0.002], "color": "#fff3b0", "pattern": "luz"},
+  {"id": 4, "name": "agarre", "pos": [0, 0, 0.07], "euler": [-90, 0, 0]}
+ ]
+}

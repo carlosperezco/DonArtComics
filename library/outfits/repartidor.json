@@ -1,0 +1,11 @@
+{
+ "name": "Repartidor", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/calcetines-altos", "color": "#4a2a18", "paint": []},
+  {"use": "clothes/pantalon-corto", "color": "#6b3a1c"},
+  {"use": "clothes/deportivas", "color": "#2a2624"},
+  {"use": "clothes/polo", "color": "#8a4a22"},
+  {"use": "clothes/bolso", "color": "#3a2418"},
+  {"use": "accessories/gorra", "color": "#8a4a22"}
+ ]
+}

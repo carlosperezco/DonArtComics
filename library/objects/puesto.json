@@ -1,0 +1,25 @@
+{
+ "name": "Puesto de mercado", "kind": "object", "group": "Calle y patio",
+ "nodes": [
+  {"id": 1, "name": "mesa", "pos": [0, 0, 0.85], "shape": "box", "dims": [2.6, 1.1, 0.08], "color": "#a9784a", "pattern": "madera"},
+  {"id": 2, "name": "pata-1-1", "pos": [-1.25, -0.5, 0], "shape": "box", "dims": [0.09, 0.09, 2.0], "color": "#6a4526"},
+  {"id": 3, "name": "pata-11", "pos": [-1.25, 0.5, 0], "shape": "box", "dims": [0.09, 0.09, 2.4], "color": "#6a4526"},
+  {"id": 4, "name": "pata1-1", "pos": [1.25, -0.5, 0], "shape": "box", "dims": [0.09, 0.09, 2.0], "color": "#6a4526"},
+  {"id": 5, "name": "pata11", "pos": [1.25, 0.5, 0], "shape": "box", "dims": [0.09, 0.09, 2.4], "color": "#6a4526"},
+  {"id": 6, "name": "toldo", "pos": [0, -0.05, 2.2], "euler": [14, 0, 0], "shape": "box", "dims": [3.0, 1.7, 0.05], "color": "#c9403a"},
+  {"id": 7, "parent": 6, "name": "franja0", "pos": [-1.05, 0, -0.004], "shape": "box", "dims": [0.36, 1.71, 0.06], "color": "#f2ead8", "joinOutline": true},
+  {"id": 8, "parent": 6, "name": "franja1", "pos": [-0.3500000000000001, 0, -0.004], "shape": "box", "dims": [0.36, 1.71, 0.06], "color": "#f2ead8", "joinOutline": true},
+  {"id": 9, "parent": 6, "name": "franja2", "pos": [0.34999999999999987, 0, -0.004], "shape": "box", "dims": [0.36, 1.71, 0.06], "color": "#f2ead8", "joinOutline": true},
+  {"id": 10, "parent": 6, "name": "franja3", "pos": [1.0499999999999996, 0, -0.004], "shape": "box", "dims": [0.36, 1.71, 0.06], "color": "#f2ead8", "joinOutline": true},
+  {"id": 11, "parent": 1, "name": "fruta0", "pos": [-1.05, -0.2, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#d9822b"},
+  {"id": 12, "parent": 1, "name": "fruta1", "pos": [-0.8200000000000001, -0.04000000000000001, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#c23b2e"},
+  {"id": 13, "parent": 1, "name": "fruta2", "pos": [-0.5900000000000001, 0.12, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#6f9a3c"},
+  {"id": 14, "parent": 1, "name": "fruta3", "pos": [-0.36, -0.2, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#d9822b"},
+  {"id": 15, "parent": 1, "name": "fruta4", "pos": [-0.13, -0.04000000000000001, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#c23b2e"},
+  {"id": 16, "parent": 1, "name": "fruta5", "pos": [0.10000000000000009, 0.12, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#6f9a3c"},
+  {"id": 17, "parent": 1, "name": "fruta6", "pos": [0.33000000000000007, -0.2, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#d9822b"},
+  {"id": 18, "parent": 1, "name": "fruta7", "pos": [0.56, -0.04000000000000001, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#c23b2e"},
+  {"id": 19, "parent": 1, "name": "fruta8", "pos": [0.79, 0.12, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#6f9a3c"},
+  {"id": 20, "parent": 1, "name": "fruta9", "pos": [1.0200000000000002, -0.2, 0.17], "shape": "sphere", "dims": [0.1, 0.1, 0.1], "color": "#d9822b"}
+ ]
+}

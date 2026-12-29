@@ -1,0 +1,18 @@
+{
+ "name": "Pantalón de chándal",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#30343f",
+ "pattern": "tela",
+ "thick": 0.0145,
+ "fold": 0.003,
+ "foldSize": 0.08,
+ "cover": [["cadera", -3, 0.2], ["torso", -3, 0.2], ["muslo", -1, 2], ["pantorrilla", -1, 0.95]],
+ "paint": [
+  {"bone": "muslo", "pos": [0.0, 0.0, 0.2], "dims": [0.009, 0.3, 0.5], "euler": [0, 0, 90], "color": "#f2f0ea"},
+  {"bone": "pantorrilla", "pos": [0.0, 0.0, 0.2], "dims": [0.009, 0.3, 0.5], "euler": [0, 0, 90], "color": "#f2f0ea"},
+  {"bone": "pantorrilla", "from": 0.89, "to": 0.96, "shade": 0.82},
+  {"bone": "cadera", "from": 0.15, "to": 0.21, "shade": 0.82}
+ ]
+}

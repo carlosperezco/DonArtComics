@@ -1,0 +1,7 @@
+{"name": "Mesa de comedor", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "tablero", "pos": [0, 0, 0.735], "shape": "sculpt", "dims": [1, 1, 1], "color": "#a5733f", "sculpt": {"cell": 0.014, "add": [{"shape": "box", "pos": [0, 0, 0], "dims": [0.85, 0.45, 0.02], "round": 0.4, "soft": 0.02}]}, "pattern": "madera"},
+  {"id": 2, "name": "faldón", "pos": [0, 0, 0.63], "shape": "box", "dims": [1.5, 0.7, 0.09], "color": "#6b4528", "pattern": "madera"},
+  {"id": 3, "name": "pata 1", "pos": [0.775, 0.375, 0], "shape": "box", "dims": [0.07, 0.07, 0.72], "color": "#6b4528", "pattern": "madera"},
+  {"id": 4, "name": "pata 2", "pos": [0.775, -0.375, 0], "shape": "box", "dims": [0.07, 0.07, 0.72], "color": "#6b4528", "pattern": "madera"},
+  {"id": 5, "name": "pata 3", "pos": [-0.775, 0.375, 0], "shape": "box", "dims": [0.07, 0.07, 0.72], "color": "#6b4528", "pattern": "madera"},
+  {"id": 6, "name": "pata 4", "pos": [-0.775, -0.375, 0], "shape": "box", "dims": [0.07, 0.07, 0.72], "color": "#6b4528", "pattern": "madera"}]}

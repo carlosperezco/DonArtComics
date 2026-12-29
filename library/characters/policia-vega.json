@@ -1,0 +1,44 @@
+{
+ "name": "Agente Vega",
+ "kind": "character",
+ "group": "Ciudad",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 184,
+   "edad": 38,
+   "sexo": 0,
+   "imc": 25,
+   "musculo": 0.55
+  },
+  "colors": {
+   "piel": "#c98f68",
+   "pelo": "#2a201c",
+   "ojos": "#4a3624"
+  },
+  "wear": [
+   "clothes/pelo-corto",
+   "clothes/bigote-cepillo",
+   {
+    "use": "clothes/pantalon-vestir",
+    "color": "#22304a"
+   },
+   {
+    "use": "clothes/botas-seguridad",
+    "color": "#1b1c20"
+   },
+   {
+    "use": "clothes/camisa-uniforme",
+    "color": "#8fb0cf"
+   },
+   {
+    "use": "clothes/corbata",
+    "color": "#1a2233"
+   },
+   "clothes/chaleco-policia",
+   "clothes/cinturon-policia",
+   "clothes/placa",
+   "clothes/gorra-policia"
+  ]
+ }
+}

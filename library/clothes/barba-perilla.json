@@ -1,0 +1,15 @@
+{
+ "name": "Perilla",
+ "group": "Barbas y bigotes",
+ "detail": 0.8,
+ "color": "pelo",
+ "flow": "barba", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "pos": [0, -0.345, -0.425], "dims": [0.062, 0.055, 0.06], "soft": 0.02},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, -0.36, -0.44], "to": [0, -0.385, -0.56], "dims": [0.05, 0.012, 0.01], "soft": 0.03}
+ ],
+ "cut": [
+  {"bone": "cabeza", "pos": [0, -0.4, -0.305], "dims": [0.085, 0.12, 0.03], "soft": 0.012}
+ ]
+}

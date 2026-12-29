@@ -1,0 +1,39 @@
+{
+ "name": "Camisa de uniforme",
+ "group": "Camisas y camisetas",
+ "slot": "torso",
+ "layer": 20,
+ "color": "#8fb0cf",
+ "pattern": "tela",
+ "thick": 0.0115,
+ "fold": 0.0015,
+ "foldSize": 0.07,
+ "cover": [["cadera", 0.145, 2], ["torso", 0.145, 1.03], ["cuello", -1, 0.42], ["brazo", -1, 0.62]],
+ "paint": [
+  {"bone": "torso", "pos": [0, -0.17, 0.14], "dims": [0.013, 0.17, 0.26], "line": true},
+  {"bone": "torso", "pos": [0, -0.17, 0.36], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "color": "#e8e4d8"},
+  {"bone": "torso", "pos": [0, -0.17, 0.28], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "color": "#e8e4d8"},
+  {"bone": "torso", "pos": [0, -0.17, 0.2], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "color": "#e8e4d8"},
+  {"bone": "torso", "pos": [0, -0.17, 0.12], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "color": "#e8e4d8"},
+  {"bone": "torso", "pos": [0, -0.17, 0.04], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "color": "#e8e4d8"},
+  {"bone": "torso", "pos": [0, -0.17, -0.04], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "color": "#e8e4d8"},
+  {
+   "bone": "torso",
+   "pos": [0, -0.17, 0],
+   "dims": [0.1, 0.17, 0.1],
+   "path": [0.006, 0.425, 0.034, 0.392, 0.074, 0.43, 0.088, 0.56, 0.006, 0.56],
+   "both": true,
+   "shade": 1.0
+  },
+  {"bone": "torso", "pos": [0.078, -0.17, 0.262], "dims": [0.034, 0.17, 0.04], "line": true, "both": true},
+  {
+   "bone": "torso",
+   "pos": [0.078, -0.17, 0.29],
+   "dims": [0.1, 0.17, 0.1],
+   "path": [-0.036, 0.018, 0.036, 0.018, 0.036, 0, 0, -0.014, -0.036, 0],
+   "both": true,
+   "shade": 0.91
+  },
+  {"bone": "brazo", "from": 0.55, "to": 0.63, "shade": 0.91}
+ ]
+}

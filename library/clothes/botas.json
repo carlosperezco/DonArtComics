@@ -1,0 +1,13 @@
+{
+ "name": "Botas de cuero",
+ "group": "Calzado",
+ "slot": "pies",
+ "layer": 12,
+ "area": "pies",
+ "color": "#5a3b26",
+ "pattern": "cuero",
+ "thick": 0.009,
+ "fold": 0.003,
+ "foldSize": 0.05,
+ "cover": [["pie", -3, 3], ["pantorrilla", 0.26, 2]]
+}

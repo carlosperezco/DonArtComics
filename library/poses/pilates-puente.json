@@ -1,0 +1,19 @@
+{
+ "name": "Pilates: puente",
+ "group": "Yoga y pilates",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [-116, 0, 0]},
+  {"joint": "torso", "swing": [4, 0]},
+  {"joint": "cuello", "swing": [20, 0]},
+  {"joint": "cabeza", "swing": [12, 0]},
+  {"joint": "muslo_izq", "swing": [4, 7]},
+  {"joint": "muslo_der", "swing": [4, -7]},
+  {"joint": "pantorrilla_izq", "swing": [92, 0]},
+  {"joint": "pantorrilla_der", "swing": [92, 0]},
+  {"joint": "pie_izq", "swing": [18, 0]},
+  {"joint": "pie_der", "swing": [18, 0]},
+  {"joint": "brazo_izq", "swing": [22, 14]},
+  {"joint": "brazo_der", "swing": [22, -14]}
+ ]
+}

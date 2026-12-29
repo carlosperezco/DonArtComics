@@ -1,0 +1,13 @@
+{
+ "name": "Bigote poblado",
+ "group": "Barbas y bigotes",
+ "detail": 0.6,
+ "color": "pelo",
+ "flow": "barba", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "shape": "cone", "pos": [0.02, -0.390, -0.255], "to": [0.115, -0.372, -0.285], "dims": [0.034, 0.03, 0.01], "soft": 0.014, "both": true},
+  {"bone": "cabeza", "shape": "cone", "pos": [0.115, -0.372, -0.285], "to": [0.135, -0.35, -0.325], "dims": [0.028, 0.014, 0.01], "soft": 0.014, "both": true}
+ ],
+ "cut": []
+}

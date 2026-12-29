@@ -1,0 +1,20 @@
+{
+ "name": "Salsa en pareja: ella",
+ "group": "Baile",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [0, -6, 0]},
+  {"joint": "torso", "swing": [-4, 14], "twist": 8},
+  {"joint": "cabeza", "swing": [-6, -8], "twist": -6},
+  {"joint": "brazo_der", "swing": [-52, -58], "twist": 20},
+  {"joint": "antebrazo_der", "swing": [-58, 0]},
+  {"joint": "brazo_izq", "swing": [-66, 38], "twist": -20},
+  {"joint": "antebrazo_izq", "swing": [-46, 0]},
+  {"joint": "muslo_der", "swing": [-30, -8], "twist": -8},
+  {"joint": "pantorrilla_der", "swing": [52, 0]},
+  {"joint": "pie_der", "swing": [30, 0]},
+  {"joint": "muslo_izq", "swing": [4, 4]},
+  {"joint": "pantorrilla_izq", "swing": [6, 0]},
+  {"joint": "pelo1", "swing": [-20, -24]}
+ ]
+}

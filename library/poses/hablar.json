@@ -1,0 +1,26 @@
+{
+ "name": "Hablar con una mano", "group": "De pie y gestos", "rig": "humano",
+ "joints": [
+  {"joint": "torso", "swing": [4, 0], "twist": 6},
+  {"joint": "cabeza", "swing": [2, -6], "twist": 8},
+  {"joint": "brazo_izq", "swing": [-34, 24], "twist": -36},
+  {"joint": "antebrazo_izq", "swing": [-88, 0], "twist": -40},
+  {"joint": "mano_izq", "swing": [0, 0]},
+  {"joint": "brazo_der", "swing": [2, -6]},
+  {"joint": "antebrazo_der", "swing": [-22, 0]},
+  {"joint": "muslo_izq", "swing": [-10, 8], "twist": 10},
+  {"joint": "pantorrilla_izq", "swing": [8, 0]},
+  {"joint": "muslo_der", "swing": [4, -4]},
+  {"joint": "pantorrilla_der", "swing": [2, 0]},
+  {"joint": "indice1_izq", "euler": [22, 0, 0]},
+  {"joint": "indice2_izq", "euler": [24, 0, 0]},
+  {"joint": "medio1_izq", "euler": [24, 0, 0]},
+  {"joint": "medio2_izq", "euler": [24, 0, 0]},
+  {"joint": "anular1_izq", "euler": [28, 0, 0]},
+  {"joint": "anular2_izq", "euler": [24, 0, 0]},
+  {"joint": "menique1_izq", "euler": [32, 0, 0]},
+  {"joint": "menique2_izq", "euler": [24, 0, 0]},
+  {"joint": "pulgar1_izq", "swing": [8, 8]},
+  {"joint": "pulgar2_izq", "swing": [0, 0]}
+ ]
+}

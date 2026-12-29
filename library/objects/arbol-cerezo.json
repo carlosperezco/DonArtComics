@@ -1,0 +1,19 @@
+{
+ "name": "Cerezo en flor",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 0,
+   "alto": 5.5,
+   "copa": 6,
+   "tronco": 0.36,
+   "copa_base": 0.34,
+   "estacion": 0,
+   "adorno": 1,
+   "variacion": 7,
+   "hojarasca": 1
+  }
+ }
+}

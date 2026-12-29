@@ -1,0 +1,5 @@
+{"name": "Lámpara de pie", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "base", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.15, 0.14, 0.025], "color": "#6b4528", "segments": 28},
+  {"id": 2, "name": "barra", "pos": [0, 0, 0.025], "shape": "cylinder", "dims": [0.012, 0.012, 1.4], "color": "#6b4528", "segments": 28},
+  {"id": 3, "name": "pantalla", "pos": [0, 0, 1.38], "shape": "cylinder", "dims": [0.2, 0.13, 0.26], "color": "#f3e2bd", "segments": 28},
+  {"id": 4, "name": "bombilla", "pos": [0, 0, 1.36], "shape": "sphere", "dims": [0.045, 0.045, 0.045], "color": "#fff4d6", "lamp": {"power": 2.6, "reach": 5.5, "color": "#ffdca0"}, "shine": 0.2}]}

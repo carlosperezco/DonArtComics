@@ -1,0 +1,10 @@
+{"name": "Mueble bajo con cajones", "kind": "object", "group": "Interiores / Cocina y comedor", "nodes": [
+  {"id": 1, "name": "zócalo", "pos": [0, 0.03, 0], "shape": "box", "dims": [0.6, 0.52, 0.09], "color": "#8a8d90"},
+  {"id": 2, "name": "cuerpo", "pos": [0, 0.01, 0.09], "shape": "box", "dims": [0.6, 0.56, 0.77], "color": "#f2f0ea"},
+  {"id": 3, "name": "encimera", "pos": [0, -0.01, 0.86], "shape": "box", "dims": [0.605, 0.62, 0.035], "color": "#6f665c", "shine": 0.35, "pattern": ""},
+  {"id": 4, "name": "cajón 1", "pos": [0, -0.28, 0.1], "shape": "box", "dims": [0.587, 0.02, 0.237], "color": "#dfe5e2"},
+  {"id": 5, "name": "cajón 1 · tirador", "pos": [0, -0.022, 0.1165], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 4, "shine": 0.7},
+  {"id": 6, "name": "cajón 2", "pos": [0, -0.28, 0.3475], "shape": "box", "dims": [0.587, 0.02, 0.237], "color": "#dfe5e2"},
+  {"id": 7, "name": "cajón 2 · tirador", "pos": [0, -0.022, 0.1165], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 6, "shine": 0.7},
+  {"id": 8, "name": "cajón 3", "pos": [0, -0.28, 0.595], "shape": "box", "dims": [0.587, 0.02, 0.237], "color": "#dfe5e2"},
+  {"id": 9, "name": "cajón 3 · tirador", "pos": [0, -0.022, 0.1165], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 8, "shine": 0.7}]}

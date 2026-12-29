@@ -1,0 +1,31 @@
+{
+ "name": "Placa",
+ "group": "Complementos",
+ "layer": 56,
+ "color": "#d8b04a",
+ "shine": 0.9,
+ "parts": [
+  {
+   "bone": "torso",
+   "shape": "cylinder",
+   "dims": [0.022, 0.022, 0.01],
+   "pos": [0.08, 0, 0.285],
+   "euler": [90, 0, 0],
+   "snap": [0, -1, 0],
+   "lift": 0.004,
+   "onClothes": true,
+   "segments": 6
+  },
+  {
+   "bone": "torso",
+   "shape": "sphere",
+   "dims": [0.01, 0.006, 0.01],
+   "pos": [0.08, 0, 0.285],
+   "euler": [0, 0, 0],
+   "snap": [0, -1, 0],
+   "lift": 0.01,
+   "onClothes": true,
+   "color": "#f0dc9a"
+  }
+ ]
+}

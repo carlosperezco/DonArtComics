@@ -1,0 +1,15 @@
+{
+ "name": "Acacia de copa plana",
+ "kind": "object",
+ "group": "Árboles y montañas",
+ "building": {
+  "kind": "arbol",
+  "params": {
+   "tipo": 1,
+   "alto": 7,
+   "copa": 10,
+   "tronco": 0.4,
+   "copa_base": 0.62
+  }
+ }
+}

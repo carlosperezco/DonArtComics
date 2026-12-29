@@ -1,0 +1,21 @@
+{
+ "name": "Yoga: perro boca abajo",
+ "group": "Yoga y pilates",
+ "rig": "humano",
+ "joints": [
+  {"joint": "cadera", "euler": [132, 0, 0]},
+  {"joint": "muslo_izq", "swing": [-104, 5]},
+  {"joint": "muslo_der", "swing": [-104, -5]},
+  {"joint": "pantorrilla_izq", "swing": [6, 0]},
+  {"joint": "pantorrilla_der", "swing": [6, 0]},
+  {"joint": "pie_izq", "swing": [-22, 0]},
+  {"joint": "pie_der", "swing": [-22, 0]},
+  {"joint": "brazo_izq", "swing": [-2, 170], "twist": -70},
+  {"joint": "brazo_der", "swing": [-2, -170], "twist": 70},
+  {"joint": "antebrazo_izq", "swing": [-4, 0]},
+  {"joint": "antebrazo_der", "swing": [-4, 0]},
+  {"joint": "mano_izq", "rot": [0.92388, -0.382683, 0.0, 0.0]},
+  {"joint": "mano_der", "rot": [0.92388, -0.382683, 0.0, 0.0]},
+  {"joint": "cabeza", "swing": [6, 0]}
+ ]
+}

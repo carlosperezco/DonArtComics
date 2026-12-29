@@ -1,0 +1,54 @@
+{
+ "name": "Estación de bomberos",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 18,
+   "fondo": 11,
+   "pisos": 2,
+   "alto_piso": 4.4,
+   "tejado": 0,
+   "alero": 0,
+   "pretil": 0.9,
+   "zocalo": 0.05,
+   "puerta": 0,
+   "puerta_ancho": 1.1,
+   "puerta_alto": 2.3,
+   "garajes": 3,
+   "garaje_ancho": 3.8,
+   "garaje_alto": 3.7,
+   "ventanas_frente": 0,
+   "ventanas_lados": 3,
+   "ventanas_atras": 4,
+   "ventana_ancho": 1.4,
+   "ventana_alto": 1.7,
+   "ventana_altura": 1.2,
+   "cruceta": 1,
+   "franja": 1,
+   "torre": 2,
+   "torre_ancho": 3.6,
+   "torre_alto": 15,
+   "torre_remate": 0,
+   "rotulo_alto": 0.75,
+   "rotulo_altura": 0.535,
+   "emblema": 0,
+   "mastil": 0
+  },
+  "colors": {
+   "muro": "#a9442f",
+   "detalle": "#efe6d4",
+   "porton": "#c8281f",
+   "rotulo": "#fdf3dc",
+   "tejado": "#6f6a66",
+   "marco": "#f3ecdd",
+   "puerta": "#c8281f"
+  },
+  "patterns": {
+   "muro": "ladrillo",
+   "tejado": "",
+   "puerta": ""
+  },
+  "sign": "BOMBEROS"
+ }
+}

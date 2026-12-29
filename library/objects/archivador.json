@@ -1,0 +1,10 @@
+{"name": "Archivador", "kind": "object", "group": "Interiores / Oficina, escuela y hospital", "nodes": [
+  {"id": 1, "name": "cuerpo", "pos": [0, 0, 0], "shape": "box", "dims": [0.46, 0.6, 1.32], "color": "#8d979f"},
+  {"id": 2, "name": "cajón 1", "pos": [0, -0.31, 0.02], "shape": "box", "dims": [0.432, 0.02, 0.307], "color": "#9ba5ad"},
+  {"id": 3, "name": "cajón 1 · tirador", "pos": [0, -0.022, 0.1515], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 2, "shine": 0.7},
+  {"id": 4, "name": "cajón 2", "pos": [0, -0.31, 0.34], "shape": "box", "dims": [0.432, 0.02, 0.307], "color": "#9ba5ad"},
+  {"id": 5, "name": "cajón 2 · tirador", "pos": [0, -0.022, 0.1515], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 4, "shine": 0.7},
+  {"id": 6, "name": "cajón 3", "pos": [0, -0.31, 0.66], "shape": "box", "dims": [0.432, 0.02, 0.307], "color": "#9ba5ad"},
+  {"id": 7, "name": "cajón 3 · tirador", "pos": [0, -0.022, 0.1515], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 6, "shine": 0.7},
+  {"id": 8, "name": "cajón 4", "pos": [0, -0.31, 0.98], "shape": "box", "dims": [0.432, 0.02, 0.307], "color": "#9ba5ad"},
+  {"id": 9, "name": "cajón 4 · tirador", "pos": [0, -0.022, 0.1515], "shape": "box", "dims": [0.14, 0.016, 0.012], "color": "#c4c9cf", "parent": 8, "shine": 0.7}]}

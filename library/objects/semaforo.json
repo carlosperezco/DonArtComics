@@ -1,0 +1,11 @@
+{"name": "Semáforo", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "semáforo"}, 
+  {"id": 2, "parent": 1, "name": "poste", "pos": [0, 0, 0], "shape": "cylinder", "dims": [0.07, 0.055, 2.6], "segments": 16, "color": "#3b4247"}, 
+  {"id": 3, "parent": 1, "name": "caja", "pos": [0, 0, 2.45], "shape": "box", "dims": [0.32, 0.24, 0.92], "color": "#22262a"}, 
+  {"id": 4, "parent": 3, "name": "verde", "pos": [0, -0.12, 0.17], "shape": "cylinder", "dims": [0.105, 0.105, 0.02], "segments": 24, "color": "#1f5c38", "euler": [90, 0, 0]}, 
+  {"id": 5, "parent": 3, "name": "visera verde", "pos": [0, -0.14, 0.25], "shape": "box", "dims": [0.25, 0.16, 0.02], "color": "#22262a"}, 
+  {"id": 6, "parent": 3, "name": "ámbar", "pos": [0, -0.12, 0.45999999999999996], "shape": "cylinder", "dims": [0.105, 0.105, 0.02], "segments": 24, "color": "#6b5316", "euler": [90, 0, 0]}, 
+  {"id": 7, "parent": 3, "name": "visera ámbar", "pos": [0, -0.14, 0.54], "shape": "box", "dims": [0.25, 0.16, 0.02], "color": "#22262a"}, 
+  {"id": 8, "parent": 3, "name": "rojo", "lamp": {"power": 0.5, "reach": 4, "cone": 120, "dir": [0, 0, 1], "color": "#ff4030"}, "pos": [0, -0.12, 0.75], "shape": "cylinder", "dims": [0.105, 0.105, 0.02], "segments": 24, "color": "#ff3b2e", "euler": [90, 0, 0], "pattern": "luz"}, 
+  {"id": 9, "parent": 3, "name": "visera rojo", "pos": [0, -0.14, 0.83], "shape": "box", "dims": [0.25, 0.16, 0.02], "color": "#22262a"}
+ ]}

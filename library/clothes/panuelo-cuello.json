@@ -1,0 +1,15 @@
+{
+ "name": "Pañuelo al cuello",
+ "group": "Complementos",
+ "slot": "cuello",
+ "layer": 42,
+ "color": "#c93a3a",
+ "pattern": "tela",
+ "thick": 0.022,
+ "detail": 0.8,
+ "cover": [["cuello", 0.0, 0.55]],
+ "add": [
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.085, 0.44], "to": [0, -0.14, 0.36], "dims": [0.045, 0.012, 0.01], "soft": 0.02},
+  {"bone": "torso", "pos": [0, -0.01, 0.455], "dims": [0.08, 0.085, 0.022], "soft": 0.015}
+ ]
+}

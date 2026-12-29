@@ -1,0 +1,21 @@
+{
+ "name": "Altavoz con música",
+ "kind": "object",
+ "group": "Gimnasio",
+ "nodes": [
+  {"id": 1, "name": "altavoz"},
+  {"id": 2, "parent": 1, "name": "caja", "pos": [0, 0, 0.05], "shape": "box", "dims": [0.42, 0.38, 1.02], "color": "#26262c"},
+  {"id": 3, "parent": 1, "name": "base", "pos": [0, 0, 0], "shape": "box", "dims": [0.36, 0.32, 0.05], "color": "#111114"},
+  {"id": 4, "parent": 1, "name": "aro grave", "pos": [0, -0.19, 0.36], "shape": "cylinder", "dims": [0.173, 0.173, 0.02], "color": "#8b8f98", "euler": [90, 0, 0], "shine": 0.5},
+  {"id": 5, "parent": 1, "name": "cono grave", "pos": [0, -0.209, 0.36], "shape": "cylinder", "dims": [0.155, 0.08525, 0.012], "color": "#3a3a42", "euler": [90, 0, 0]},
+  {"id": 6, "parent": 1, "name": "centro grave", "pos": [0, -0.212, 0.36], "shape": "cylinder", "dims": [0.0589, 0.0465, 0.02], "color": "#c9ccd2", "euler": [90, 0, 0], "shine": 0.6},
+  {"id": 7, "parent": 1, "name": "aro medio", "pos": [0, -0.19, 0.72], "shape": "cylinder", "dims": [0.133, 0.133, 0.02], "color": "#8b8f98", "euler": [90, 0, 0], "shine": 0.5},
+  {"id": 8, "parent": 1, "name": "cono medio", "pos": [0, -0.209, 0.72], "shape": "cylinder", "dims": [0.115, 0.06325000000000001, 0.012], "color": "#3a3a42", "euler": [90, 0, 0]},
+  {"id": 9, "parent": 1, "name": "centro medio", "pos": [0, -0.212, 0.72], "shape": "cylinder", "dims": [0.0437, 0.0345, 0.02], "color": "#c9ccd2", "euler": [90, 0, 0], "shine": 0.6},
+  {"id": 10, "parent": 1, "name": "aro agudo", "pos": [0, -0.19, 0.93], "shape": "cylinder", "dims": [0.068, 0.068, 0.02], "color": "#8b8f98", "euler": [90, 0, 0], "shine": 0.5},
+  {"id": 11, "parent": 1, "name": "cono agudo", "pos": [0, -0.209, 0.93], "shape": "cylinder", "dims": [0.05, 0.027500000000000004, 0.012], "color": "#3a3a42", "euler": [90, 0, 0]},
+  {"id": 12, "parent": 1, "name": "centro agudo", "pos": [0, -0.212, 0.93], "shape": "cylinder", "dims": [0.019000000000000003, 0.015, 0.02], "color": "#c9ccd2", "euler": [90, 0, 0], "shine": 0.6},
+  {"id": 13, "parent": 1, "name": "luz", "pos": [0, -0.19, 1.02], "shape": "box", "dims": [0.2, 0.012, 0.018], "color": "#ff3d7f", "pattern": "luz", "inked": false},
+  {"id": 14, "parent": 1, "name": "botón", "pos": [0.15, 0, 1.07], "shape": "cylinder", "dims": [0.022, 0.022, 0.012], "color": "#ff3d7f"}
+ ]
+}

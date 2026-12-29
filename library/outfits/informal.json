@@ -1,0 +1,9 @@
+{
+ "name": "Informal", "group": "Diario",
+ "wear": [
+  "clothes/vaqueros",
+  "clothes/deportivas",
+  {"use": "clothes/camiseta", "color": "#e8e4da"},
+  "clothes/chaqueta-vaquera"
+ ]
+}

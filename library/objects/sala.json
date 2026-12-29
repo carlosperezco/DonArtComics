@@ -1,0 +1,14 @@
+{"name": "Sala de estar", "kind": "object", "group": "Interiores / Habitaciones amuebladas", "building": {"kind": "habitacion", "params": {"ancho": 5.6, "fondo": 4.6, "ventanas_fondo": 1, "ventana_ancho": 1.8, "ventanas_derecha": 1, "puertas_izquierda": 1, "puerta_sitio": 1, "cortinas": 1, "moldura": 1}, "colors": {"pared": "#efe3c8", "pared_fondo": "#b9cfc6", "cortina": "#d9784f"}}, "instances": [
+  {"asset": "objects/sofa", "name": "Sofá de tres plazas", "pos": [0, 1.7, 0]},
+  {"asset": "objects/alfombra", "name": "Alfombra", "pos": [0, 0.35, 0]},
+  {"asset": "objects/mesa-centro", "name": "Mesa de centro", "pos": [0, 0.45, 0]},
+  {"asset": "objects/sillon", "name": "Sillón", "pos": [-1.75, 0.35, 0], "euler": [0, 0, 62]},
+  {"asset": "objects/lampara-pie", "name": "Lámpara de pie", "pos": [1.75, 1.95, 0]},
+  {"asset": "objects/planta-maceta", "name": "Planta en maceta", "pos": [-2.45, 1.95, 0]},
+  {"asset": "objects/estanteria", "name": "Estantería con libros", "pos": [2.63, 1.5, 0], "euler": [0, 0, -90]},
+  {"asset": "objects/cuadro-abstracto", "name": "Cuadro: formas", "pos": [1.2, -0.02, 0], "parent": "pared izquierda"},
+  {"asset": "objects/reloj-pared", "name": "Reloj de pared", "pos": [0.3, -0.02, 0], "parent": "pared izquierda"},
+  {"asset": "objects/cuadro-paisaje", "name": "Cuadro: paisaje", "pos": [-1.85, -0.02, 0], "parent": "pared fondo"},
+  {"asset": "objects/jarron-flores", "name": "Jarrón con flores", "pos": [0.25, 0.48, 0.425]},
+  {"asset": "objects/libro-cerrado", "name": "Libro cerrado", "pos": [-0.25, 0.4, 0.425], "euler": [0, 0, 20]},
+  {"asset": "objects/lampara-techo", "name": "Lámpara de techo", "pos": [0, 0.3, 0.0]}]}

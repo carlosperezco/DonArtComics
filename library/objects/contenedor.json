@@ -1,0 +1,11 @@
+{"name": "Contenedor", "kind": "object", "group": "Ciudad", "nodes": [
+  {"id": 1, "name": "contenedor"}, 
+  {"id": 2, "parent": 1, "name": "cuerpo", "pos": [0, 0, 0], "shape": "sculpt", "dims": [1, 1, 1], "color": "#3d6a4f", "sculpt": {"cell": 0.035, "add": [{"shape": "profile", "pos": [0, 0, 0], "path": [-0.52, 0.18, 0.52, 0.18, 0.62, 1.12, -0.62, 1.12], "dims": [0.9, 1, 1], "round": 0.04, "soft": 0.03}
+ ]}}, 
+  {"id": 3, "parent": 1, "name": "tapa", "pos": [0, 0, 1.12], "shape": "sculpt", "dims": [1, 1, 1], "color": "#2f5440", "sculpt": {"cell": 0.035, "add": [{"shape": "profile", "pos": [0, 0, 0], "path": [-0.66, 0, 0.66, 0, 0.66, 0.08, 0.1, 0.3, -0.1, 0.3, -0.66, 0.08], "dims": [0.95, 1, 1], "round": 0.03, "soft": 0.03}
+ ]}}, 
+  {"id": 4, "parent": 1, "name": "rueda 0.7 0.4", "pos": [0.6599999999999999, 0.4, 0.1], "shape": "cylinder", "dims": [0.1, 0.1, 0.08], "segments": 16, "color": "#1d1e20", "euler": [0, 90, 0]}, 
+  {"id": 5, "parent": 1, "name": "rueda 0.7 -0.4", "pos": [0.6599999999999999, -0.4, 0.1], "shape": "cylinder", "dims": [0.1, 0.1, 0.08], "segments": 16, "color": "#1d1e20", "euler": [0, 90, 0]}, 
+  {"id": 6, "parent": 1, "name": "rueda -0.7 0.4", "pos": [-0.74, 0.4, 0.1], "shape": "cylinder", "dims": [0.1, 0.1, 0.08], "segments": 16, "color": "#1d1e20", "euler": [0, 90, 0]}, 
+  {"id": 7, "parent": 1, "name": "rueda -0.7 -0.4", "pos": [-0.74, -0.4, 0.1], "shape": "cylinder", "dims": [0.1, 0.1, 0.08], "segments": 16, "color": "#1d1e20", "euler": [0, 90, 0]}
+ ]}

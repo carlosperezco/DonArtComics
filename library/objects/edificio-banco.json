@@ -1,0 +1,51 @@
+{
+ "name": "Banco",
+ "kind": "object",
+ "group": "Edificios configurables",
+ "building": {
+  "params": {
+   "ancho": 16,
+   "fondo": 12,
+   "pisos": 2,
+   "alto_piso": 4.6,
+   "tejado": 0,
+   "alero": 0,
+   "pretil": 1.1,
+   "zocalo": 0.75,
+   "puerta": 1,
+   "puerta_ancho": 2.2,
+   "puerta_alto": 3.2,
+   "ventanas_frente": 4,
+   "ventanas_lados": 3,
+   "ventanas_atras": 4,
+   "ventana_ancho": 1.3,
+   "ventana_alto": 2.6,
+   "ventana_altura": 0.9,
+   "cruceta": 1,
+   "rejas": 1,
+   "franja": 1,
+   "porche": 2,
+   "porche_ancho": 0.5,
+   "porche_fondo": 2.4,
+   "porche_alto": 4.4,
+   "columnas": 4,
+   "rotulo_alto": 0.8,
+   "rotulo_altura": 0.93
+  },
+  "colors": {
+   "muro": "#d9d1bf",
+   "columnas": "#ece5d4",
+   "detalle": "#c4b99f",
+   "puerta": "#5b3b26",
+   "rotulo": "#4a3a1e",
+   "tejado": "#8a857a",
+   "zocalo": "#a59d8c"
+  },
+  "patterns": {
+   "muro": "piedra",
+   "tejado": "",
+   "zocalo": "piedra"
+  },
+  "sign": "BANCO"
+ }
+}

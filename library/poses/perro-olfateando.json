@@ -1,0 +1,13 @@
+{
+ "name": "Olfateando", "rig": "cuadrupedo",
+ "joints": [
+  {"joint": "cuerpo", "euler": [10, 0, 0]},
+  {"joint": "cuello", "swing": [56, 0]},
+  {"joint": "cabeza", "swing": [30, 0]},
+  {"joint": "pata_del_izq", "swing": [-18, 0]},
+  {"joint": "pata_del_der", "swing": [-2, 0]},
+  {"joint": "pata_tra_izq", "swing": [-10, 0]},
+  {"joint": "pata_tra_der", "swing": [-10, 0]},
+  {"joint": "cola", "swing": [20, 0]}
+ ]
+}

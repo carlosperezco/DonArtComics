@@ -1,0 +1,28 @@
+{
+ "name": "Blusa de manga abullonada",
+ "group": "Camisas y camisetas",
+ "slot": "torso",
+ "layer": 20,
+ "color": "#e6c7cf",
+ "pattern": "tela",
+ "thick": 0.01,
+ "fold": 0.002,
+ "foldSize": 0.06,
+ "cover": [["cadera", 0.145, 2], ["torso", 0.145, 1.03], ["brazo", -1, 2], ["antebrazo", -1, 0.95]],
+ "add": [
+  {"bone": "brazo", "pos": [0, 0, 0.09], "dims": [0.082, 0.082, 0.095], "soft": 0.02},
+  {"bone": "antebrazo", "shape": "cone", "pos": [0, 0, 0.1], "to": [0, 0, 0.2], "dims": [0.052, 0.056, 0.01], "soft": 0.02}
+ ],
+ "cut": [
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.05, 0.52], "to": [0, -0.095, 0.42], "dims": [0.06, 0.0516, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.095, 0.42], "to": [0, -0.14, 0.31], "dims": [0.0516, 0.034, 0.01], "soft": 0.008},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.14, 0.31], "to": [0, -0.15, 0.36], "dims": [0.034, 0.008, 0.01], "soft": 0.008}
+ ],
+ "paint": [
+  {"bone": "torso", "pos": [0, -0.17, 0.33], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "shade": 1.2},
+  {"bone": "torso", "pos": [0, -0.17, 0.26], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "shade": 1.2},
+  {"bone": "torso", "pos": [0, -0.17, 0.19], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "shade": 1.2},
+  {"bone": "torso", "pos": [0, -0.17, 0.12], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "shade": 1.2},
+  {"bone": "torso", "pos": [0, -0.17, 0.05], "dims": [0.0062, 0.17, 0.0062], "shape": "ellipsoid", "shade": 1.2}
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "name": "Hebilla",
+ "group": "Complementos",
+ "layer": 49,
+ "color": "#c8a24a",
+ "shine": 0.95,
+ "detail": 0.6,
+ "add": [{"bone": "cadera", "shape": "box", "pos": [0, -0.15, 0.105], "dims": [0.038, 0.012, 0.03], "round": 0.35, "soft": 0.004}]
+}

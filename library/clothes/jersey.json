@@ -1,0 +1,18 @@
+{
+ "name": "Jersey de punto",
+ "group": "Camisas y camisetas",
+ "slot": "torso",
+ "layer": 22,
+ "color": "#a8503c",
+ "pattern": "punto",
+ "thick": 0.017,
+ "fold": 0.004,
+ "foldSize": 0.08,
+ "cover": [["cadera", -0.02, 2], ["torso", -0.02, 1.03], ["cuello", -1, 0.3], ["brazo", -1, 2], ["antebrazo", -1, 0.95]],
+ "paint": [
+  {"collar": 0.014, "shade": 0.88},
+  {"bone": "cadera", "from": -0.03, "to": 0.05, "shade": 0.84},
+  {"bone": "torso", "from": -0.03, "to": 0.05, "shade": 0.84},
+  {"bone": "antebrazo", "from": 0.86, "to": 0.96, "shade": 0.84}
+ ]
+}

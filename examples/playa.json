@@ -1,0 +1,1030 @@
+{
+ "title": "Punto de partido",
+ "author": "DonArt Comics Maker",
+ "style": "realista",
+ "scenes": [
+  {
+   "name": "Última tarde",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-rapado",
+     "name": "Dani",
+     "pos": [3.0, 0.6, 0],
+     "euler": [0, 0, -88],
+     "pose": "de-pie",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/voleibolista-mono",
+     "name": "Nora",
+     "pos": [4.6, -1.6, 0],
+     "euler": [0, 0, -70],
+     "pose": "brazos-en-jarras",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/voleibolista-coleta",
+     "name": "Lía",
+     "pos": [-2.6, -0.6, 0],
+     "euler": [0, 0, 88],
+     "pose": "brazos-en-jarras",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/voleibolista-rubio",
+     "name": "Teo",
+     "pos": [-4.4, 1.2, 0],
+     "euler": [0, 0, 78],
+     "pose": "saludando",
+     "face": "alegria",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/balon-voleibol", "name": "Balón", "pos": [3.0, -0.55, 1.0], "euler": [0, 0, 0], "dims": {"balon": [0.106, 0, 0]}}
+   ]
+  },
+  {
+   "name": "La apuesta",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-rapado",
+     "name": "Dani",
+     "pos": [2.2, -0.4, 0],
+     "euler": [0, 0, -34],
+     "pose": "relajado",
+     "face": "duda",
+     "hand_izq": "abierta",
+     "hand_der": "abierta",
+     "joints": [{"joint": "brazo_izq", "euler": [-42, 0, 0]}, {"joint": "antebrazo_izq", "euler": [-62, 0, 0]}]
+    },
+    {
+     "asset": "objects/balon-voleibol",
+     "name": "Balón",
+     "pos": [-0.1, 0.02, 0.09],
+     "euler": [0, -90, 0],
+     "dims": {"balon": [0.106, 0.12, 0]},
+     "parent": "Dani/mano_izq"
+    },
+    {
+     "asset": "characters/voleibolista-mono",
+     "name": "Nora",
+     "pos": [3.1, 0.3, 0],
+     "euler": [0, 0, -28],
+     "pose": "brazos-cruzados",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "Respuesta",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-coleta",
+     "name": "Lía",
+     "pos": [-2.2, -0.4, 0],
+     "euler": [0, 0, 30],
+     "pose": "brazos-en-jarras",
+     "face": "guino",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {
+     "asset": "characters/voleibolista-rubio",
+     "name": "Teo",
+     "pos": [-3.1, 0.35, 0],
+     "euler": [0, 0, 24],
+     "pose": "senalando",
+     "face": "alegria",
+     "hand_izq": "senalando",
+     "hand_der": "senalando"
+    }
+   ]
+  },
+  {
+   "name": "El saque",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-mono",
+     "name": "Nora",
+     "pos": [7.0, -0.6, 0],
+     "euler": [0, 0, -90],
+     "pose": "remate-golpe",
+     "face": "concentrado",
+     "hand_izq": "relajada",
+     "hand_der": "abierta"
+    },
+    {
+     "asset": "objects/balon-voleibol",
+     "name": "Balón",
+     "pos": [0.055, 0.0, 0.06],
+     "euler": [0, 90, 0],
+     "dims": {"balon": [0.106, 0.45, 0]},
+     "parent": "Nora/mano_der"
+    },
+    {"asset": "objects/salpicadura-arena", "name": "Arena", "pos": [7.0, -0.6, 0], "euler": [0, 0, 0]}
+   ]
+  },
+  {
+   "name": "Recepción",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-coleta",
+     "name": "Lía",
+     "pos": [-4.2, -0.6, 0],
+     "euler": [0, 0, 88],
+     "pose": "recepcion",
+     "face": "concentrado",
+     "hand_izq": "puno",
+     "hand_der": "puno"
+    },
+    {
+     "asset": "objects/balon-voleibol",
+     "name": "Balón",
+     "pos": [-0.07, 0.035, 0.17],
+     "euler": [-90, 0, 0],
+     "dims": {"balon": [0.106, 0.72, 0]},
+     "parent": "Lía/antebrazo_izq"
+    }
+   ],
+   "reach": [{"who": "Lía", "end": "mano_der", "node": "Lía/mano_izq", "at": [-0.05, 0, 0.02]}]
+  },
+  {
+   "name": "Colocación",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-rubio",
+     "name": "Teo",
+     "pos": [-1.3, 0.5, 0],
+     "euler": [0, 0, -58],
+     "pose": "colocacion",
+     "face": "concentrado",
+     "hand_izq": "separada",
+     "hand_der": "separada"
+    },
+    {
+     "asset": "objects/balon-voleibol",
+     "name": "Balón",
+     "pos": [0.02, -0.17, 0.5],
+     "euler": [0, 0, 0],
+     "dims": {"balon": [0.106, 0.22, 0]},
+     "parent": "Teo/cabeza"
+    },
+    {
+     "asset": "characters/voleibolista-coleta",
+     "name": "Lía",
+     "pos": [-3.6, -0.9, 0],
+     "euler": [0, 0, 80],
+     "pose": "corriendo",
+     "face": "alegria",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "El remate",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-coleta",
+     "name": "Lía",
+     "pos": [-0.72, -0.5, 0.12],
+     "euler": [0, 0, 90],
+     "pose": "remate-golpe",
+     "face": "gritando",
+     "hand_izq": "relajada",
+     "hand_der": "abierta"
+    },
+    {
+     "asset": "objects/balon-voleibol",
+     "name": "Balón",
+     "pos": [0.055, 0.0, 0.06],
+     "euler": [0, 90, 0],
+     "dims": {"balon": [0.106, 0.62, 0]},
+     "parent": "Lía/mano_der"
+    },
+    {
+     "asset": "characters/voleibolista-rapado",
+     "name": "Dani",
+     "pos": [0.62, -0.35, 0],
+     "euler": [0, 0, -90],
+     "pose": "bloqueo-red",
+     "face": "esfuerzo",
+     "hand_izq": "separada",
+     "hand_der": "separada"
+    },
+    {
+     "asset": "characters/voleibolista-rubio",
+     "name": "Teo",
+     "pos": [-2.6, 1.4, 0],
+     "euler": [0, 0, 70],
+     "pose": "agachado",
+     "face": "sorpresa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/salpicadura-arena", "name": "Arena", "pos": [-0.9, -0.5, 0], "euler": [0, 0, 0]}
+   ]
+  },
+  {
+   "name": "La plancha",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-mono",
+     "name": "Nora",
+     "pos": [4.9, 0.2, 0],
+     "euler": [0, 0, 72],
+     "pose": "plancha",
+     "face": "esfuerzo",
+     "hand_izq": "abierta",
+     "hand_der": "abierta"
+    },
+    {
+     "asset": "objects/balon-voleibol",
+     "name": "Balón",
+     "pos": [-0.035, 0.02, 0.09],
+     "euler": [0, -90, 0],
+     "dims": {"balon": [0.106, 0.5, 0]},
+     "parent": "Nora/mano_der"
+    },
+    {"asset": "objects/salpicadura-arena", "name": "Arena 1", "pos": [5.5, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/salpicadura-arena", "name": "Arena 2", "pos": [4.6, 0.5, 0], "euler": [0, 0, 90]},
+    {
+     "asset": "characters/voleibolista-rapado",
+     "name": "Dani",
+     "pos": [2.0, 1.6, 0],
+     "euler": [0, 0, 60],
+     "pose": "asustado",
+     "face": "sorpresa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "El segundo remate",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-rubio",
+     "name": "Teo",
+     "pos": [-0.7, 0.2, 0.16],
+     "euler": [0, 0, 88],
+     "pose": "remate-golpe",
+     "face": "rabia",
+     "hand_izq": "relajada",
+     "hand_der": "abierta"
+    },
+    {
+     "asset": "objects/balon-voleibol",
+     "name": "Balón",
+     "pos": [0.055, 0, 0.06],
+     "euler": [0, 90, 0],
+     "dims": {"balon": [0.106, 0.78, 0]},
+     "parent": "Teo/mano_der"
+    },
+    {
+     "asset": "characters/voleibolista-coleta",
+     "name": "Lía",
+     "pos": [-2.6, -1.0, 0],
+     "euler": [0, 0, 72],
+     "pose": "celebrar",
+     "face": "alegria",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/salpicadura-arena", "name": "Arena", "pos": [-0.8, 0.2, 0], "euler": [0, 0, 0]}
+   ]
+  },
+  {
+   "name": "En toda la cabeza",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-rapado",
+     "name": "Dani",
+     "pos": [3.0, -0.2, 0],
+     "euler": [0, 0, -76],
+     "pose": "despedido",
+     "face": "ojos-cerrados",
+     "hand_izq": "separada",
+     "hand_der": "separada"
+    },
+    {
+     "asset": "objects/balon-voleibol",
+     "name": "Balón",
+     "pos": [0, -0.085, 0.205],
+     "euler": [68, 0, 0],
+     "dims": {"balon": [0.106, 0.72, 0]},
+     "parent": "Dani/cabeza"
+    },
+    {"asset": "objects/salpicadura-arena", "name": "Arena", "pos": [3.0, -0.2, 0], "euler": [0, 0, 0]},
+    {
+     "asset": "characters/voleibolista-mono",
+     "name": "Nora",
+     "pos": [4.9, 1.0, 0],
+     "euler": [0, 0, -70],
+     "pose": "asustado",
+     "face": "sorpresa",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    }
+   ]
+  },
+  {
+   "name": "Punto",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-coleta",
+     "name": "Lía",
+     "pos": [-2.0, -0.7, 0],
+     "euler": [0, 0, 40],
+     "pose": "celebrar",
+     "face": "risa",
+     "hand_izq": "puno",
+     "hand_der": "puno"
+    },
+    {
+     "asset": "characters/voleibolista-rubio",
+     "name": "Teo",
+     "pos": [-3.05, -0.25, 0],
+     "euler": [0, 0, 20],
+     "pose": "brazos-arriba",
+     "face": "gritando",
+     "hand_izq": "puno",
+     "hand_der": "puno"
+    },
+    {"asset": "objects/salpicadura-arena", "name": "Arena", "pos": [-2.0, -0.7, 0], "euler": [0, 0, 0]}
+   ]
+  },
+  {
+   "name": "Los helados",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-rapado",
+     "name": "Dani",
+     "pos": [0.85, -6.0, 0],
+     "euler": [0, 0, -14],
+     "pose": "relajado",
+     "face": "sonrisa",
+     "hand_izq": "relajada",
+     "hand_der": "agarre",
+     "joints": [{"joint": "brazo_der", "euler": [-34, 0, 0]}, {"joint": "antebrazo_der", "euler": [-84, 0, 0]}]
+    },
+    {"asset": "objects/helado", "name": "Helado Dani", "parent": "Dani/mano_der", "pos": [0.035, 0.03, 0.085], "euler": [-90, 0, 0]},
+    {
+     "asset": "characters/voleibolista-coleta",
+     "name": "Lía",
+     "pos": [-0.95, -6.1, 0],
+     "euler": [0, 0, 16],
+     "pose": "relajado",
+     "face": "risa",
+     "hand_izq": "relajada",
+     "hand_der": "agarre",
+     "joints": [{"joint": "brazo_der", "euler": [-34, 0, 0]}, {"joint": "antebrazo_der", "euler": [-84, 0, 0]}]
+    },
+    {"asset": "objects/helado", "name": "Helado Lía", "parent": "Lía/mano_der", "pos": [0.035, 0.03, 0.085], "euler": [-90, 0, 0]},
+    {
+     "asset": "characters/voleibolista-rubio",
+     "name": "Teo",
+     "pos": [-0.1, -5.8, 0],
+     "euler": [0, 0, 6],
+     "pose": "relajado",
+     "face": "alegria",
+     "hand_izq": "relajada",
+     "hand_der": "agarre",
+     "joints": [{"joint": "brazo_der", "euler": [-34, 0, 0]}, {"joint": "antebrazo_der", "euler": [-84, 0, 0]}]
+    },
+    {"asset": "objects/helado", "name": "Helado Teo", "parent": "Teo/mano_der", "pos": [0.035, 0.03, 0.085], "euler": [-90, 0, 0]},
+    {
+     "asset": "characters/voleibolista-mono",
+     "name": "Nora",
+     "pos": [1.75, -6.2, 0],
+     "euler": [0, 0, -26],
+     "pose": "relajado",
+     "face": "risa",
+     "hand_izq": "relajada",
+     "hand_der": "agarre",
+     "joints": [{"joint": "brazo_der", "euler": [-34, 0, 0]}, {"joint": "antebrazo_der", "euler": [-84, 0, 0]}]
+    },
+    {"asset": "objects/helado", "name": "Helado Nora", "parent": "Nora/mano_der", "pos": [0.035, 0.03, 0.085], "euler": [-90, 0, 0]}
+   ]
+  },
+  {
+   "name": "Portada",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {
+     "asset": "characters/voleibolista-coleta",
+     "name": "Lía",
+     "pos": [-0.8, -0.5, 0.14],
+     "euler": [0, 0, 78],
+     "pose": "remate-golpe",
+     "face": "gritando",
+     "hand_izq": "relajada",
+     "hand_der": "abierta"
+    },
+    {
+     "asset": "objects/balon-voleibol",
+     "name": "Balón",
+     "pos": [0.055, 0.0, 0.06],
+     "euler": [0, 90, 0],
+     "dims": {"balon": [0.106, 0.62, 0]},
+     "parent": "Lía/mano_der"
+    },
+    {
+     "asset": "characters/voleibolista-rapado",
+     "name": "Dani",
+     "pos": [0.62, -0.25, 0],
+     "euler": [0, 0, -78],
+     "pose": "bloqueo-red",
+     "face": "esfuerzo",
+     "hand_izq": "separada",
+     "hand_der": "separada"
+    },
+    {
+     "asset": "characters/voleibolista-mono",
+     "name": "Nora",
+     "pos": [3.6, 1.2, 0],
+     "euler": [0, 0, -70],
+     "pose": "recepcion",
+     "face": "concentrado",
+     "hand_izq": "puno",
+     "hand_der": "puno"
+    },
+    {
+     "asset": "characters/voleibolista-rubio",
+     "name": "Teo",
+     "pos": [-3.2, 1.6, 0],
+     "euler": [0, 0, 70],
+     "pose": "corriendo",
+     "face": "alegria",
+     "hand_izq": "relajada",
+     "hand_der": "relajada"
+    },
+    {"asset": "objects/salpicadura-arena", "name": "Arena", "pos": [-0.9, -0.5, 0], "euler": [0, 0, 0]}
+   ]
+  },
+  {
+   "name": "Contraportada",
+   "skyTop": "#3f8fcf",
+   "skyBottom": "#dff0f4",
+   "lights": [{"name": "Sol", "toLight": [-0.55, -0.62, 0.72]}],
+   "instances": [
+    {"asset": "objects/playa", "name": "Playa", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/red-voleibol", "name": "Red", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/lineas-campo", "name": "Líneas", "pos": [0, 0, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 1", "pos": [-7.5, 8.5, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/palmera", "name": "Palmera 2", "pos": [9.5, 10, 0], "euler": [0, 0, 50]},
+    {"asset": "objects/palmera", "name": "Palmera 3", "pos": [11.5, 8, 0], "euler": [0, 0, 170]},
+    {"asset": "objects/palmera", "name": "Palmera 4", "pos": [-13, 11, 0], "euler": [0, 0, 100]},
+    {"asset": "objects/palmera", "name": "Palmera 5", "pos": [16, 13, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla", "pos": [5.2, 7.2, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/toalla", "name": "Toalla", "pos": [6.0, 6.6, 0], "euler": [0, 0, 20]},
+    {"asset": "objects/nevera", "name": "Nevera", "pos": [4.3, 6.6, 0], "euler": [0, 0, -15]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 2", "pos": [-4.6, 8.8, 0], "euler": [0, 0, 60]},
+    {"asset": "objects/toalla", "name": "Toalla 2", "pos": [-3.7, 8.2, 0], "euler": [0, 0, -10]},
+    {"asset": "objects/barca", "name": "Barca", "pos": [18, 70, 0], "euler": [0, 0, 0]},
+    {"asset": "objects/barca", "name": "Barca 2", "pos": [-30, 95, 0], "euler": [0, 0, 30]},
+    {"asset": "objects/sombrilla", "name": "Sombrilla 3", "pos": [13, 5.5, 0], "euler": [0, 0, 80]},
+    {"asset": "objects/toalla", "name": "Toalla 3", "pos": [13.8, 5, 0], "euler": [0, 0, 40]},
+    {"asset": "objects/balon-voleibol", "name": "Balón", "pos": [0, -7.4, 0], "euler": [0, 0, 0], "dims": {"balon": [0.106, 0.1, 0]}},
+    {"asset": "objects/toalla", "name": "Toalla 9", "pos": [0.9, -7.0, 0], "euler": [0, 0, 30]}
+   ]
+  }
+ ],
+ "cover": {
+  "panel": {
+   "scene": 12,
+   "fovDeg": 46,
+   "effect": {"type": "focus", "at": [0.42, 0.44], "clear": 1.0, "density": 0.35, "width": 0.55},
+   "eye": [-1.083, -5.97, 1.458],
+   "target": [-0.257, -0.461, 2.468]
+  },
+  "texts": [
+   {
+    "balloon": "none",
+    "text": "PUNTO DE",
+    "box": [12, 10, 144, 5],
+    "size": 58,
+    "font": "Bangers",
+    "color": "#ffffff",
+    "line": "#0f4f78",
+    "lineWidth": 1.8,
+    "angle": 3
+   },
+   {
+    "balloon": "none",
+    "text": "PARTIDO",
+    "box": [10, 32, 148, 5],
+    "size": 100,
+    "font": "Bangers",
+    "color": "#ffd21f",
+    "line": "#0f4f78",
+    "lineWidth": 2.2,
+    "angle": 3
+   }
+  ]
+ },
+ "back": {
+  "panel": {"scene": 13, "eye": [-0.9, -9.6, 0.75], "target": [0.35, -6.6, 0.55], "fovDeg": 38},
+  "texts": [
+   {
+    "balloon": "caption",
+    "text": "Cuatro amigos, una red y unos helados en juego. El balón, eso sí, lo va a pasar mal.",
+    "box": [24, 26, 120, 5],
+    "size": 14,
+    "align": 1
+   },
+   {"balloon": "caption", "text": "Cómic de ejemplo hecho con DonArt Comics Maker", "box": [44, 243, 80, 5], "size": 9, "align": 1}
+  ]
+ },
+ "pages": [
+  {
+   "rows": 3,
+   "cols": 1,
+   "panels": [
+    {
+     "scene": 0,
+     "fovDeg": 40,
+     "eye": [-2.129, -13.331, 4.484],
+     "target": [0.327, 0.065, 2.028],
+     "points": [10, 10.0, 158.28, 10.0, 158.28, 138.92, 10, 138.92]
+    },
+    {
+     "scene": 1,
+     "fovDeg": 34,
+     "eye": [1.137, -3.621, 1.525],
+     "target": [2.529, -0.0, 1.455],
+     "points": [10, 142.92, 88.9, 142.92, 78.9, 250.35, 10, 250.35]
+    },
+    {
+     "scene": 2,
+     "fovDeg": 34,
+     "eye": [-1.373, -3.257, 1.519],
+     "target": [-2.509, 0.026, 1.456],
+     "points": [92.9, 142.92, 158.28, 142.92, 158.28, 250.35, 82.9, 250.35]
+    }
+   ],
+   "texts": [
+    {"balloon": "caption", "text": "Playa del Faro. Última tarde del verano.", "box": [14, 14.0, 66, 5]},
+    {"balloon": "caption", "text": "Dos contra dos. Al mejor de un punto.", "box": [102, 116.0, 52, 5]},
+    {"balloon": "speech", "text": "¡Quien pierda paga los helados!", "box": [14, 146.92, 54, 5], "tail": [42.23, 174.46]},
+    {"balloon": "speech", "text": "Id eligiendo sabor.", "box": [102.9, 146.92, 44, 5], "tail": [127.18, 174.19]}
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 1,
+   "panels": [
+    {
+     "scene": 3,
+     "fovDeg": 40,
+     "effect": {"type": "focus", "at": [0.5, 0.3], "clear": 0.85, "density": 0.45, "width": 0.55},
+     "eye": [3.618, -3.33, 1.423],
+     "target": [7.015, -0.641, 1.919],
+     "points": [10, 10.0, 85.38, 10.0, 75.38, 85.91, 10, 89.44]
+    },
+    {
+     "scene": 4,
+     "fovDeg": 36,
+     "effect": {"type": "focus", "at": [0.68, 0.62], "clear": 0.8, "density": 0.45, "width": 0.55},
+     "eye": [-3.11, -2.524, 1.278],
+     "target": [-3.801, -0.529, 1.086],
+     "points": [89.38, 10.0, 158.28, 10.0, 158.28, 81.44, 79.38, 85.7]
+    },
+    {
+     "scene": 5,
+     "fovDeg": 36,
+     "eye": [-0.71, -4.914, 1.38],
+     "target": [-2.152, -0.107, 1.219],
+     "points": [10, 93.44, 158.28, 85.44, 158.28, 174.91, 10, 166.91]
+    },
+    {
+     "scene": 7,
+     "fovDeg": 36,
+     "effect": {"type": "speed", "at": [0.5, 0.5], "clear": 0.75, "angle": -6, "density": 0.5, "width": 0.7},
+     "eye": [3.054, -4.458, 2.074],
+     "target": [4.167, 0.735, 0.684],
+     "points": [10, 170.91, 158.28, 178.91, 158.28, 250.35, 10, 250.35]
+    }
+   ],
+   "texts": [
+    {
+     "balloon": "none",
+     "text": "¡TOC!",
+     "box": [14, 58.0, 40, 5],
+     "size": 42,
+     "color": "#ffd21f",
+     "line": "#1a1416",
+     "lineWidth": 1.1,
+     "angle": 8,
+     "font": "Bangers"
+    },
+    {
+     "balloon": "none",
+     "text": "¡PAF!",
+     "box": [117.38, 12.0, 38, 5],
+     "size": 40,
+     "color": "#ff7a1f",
+     "line": "#1a1416",
+     "lineWidth": 1.1,
+     "angle": -6,
+     "font": "Bangers"
+    },
+    {"balloon": "speech", "text": "¡Mía!", "box": [89.38, 15.0, 22, 5], "tail": [101.19, 24.38]},
+    {"balloon": "shout", "text": "¡Arriba, Lía!", "box": [62, 97.44, 44, 5], "tail": [98.7, 107.99]},
+    {"balloon": "whisper", "text": "Ya la veo…", "box": [14, 91.44, 34, 5], "tail": [37.25, 108.48]},
+    {"balloon": "shout", "text": "¡Llegoooo!", "box": [82, 175.91, 44, 5], "tail": [116.23, 207.46]},
+    {
+     "balloon": "none",
+     "text": "¡FLOP!",
+     "box": [16, 220.91, 40, 5],
+     "size": 38,
+     "color": "#ffffff",
+     "line": "#1f6f8f",
+     "lineWidth": 1.2,
+     "angle": 6,
+     "font": "Bangers"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 1,
+   "panels": [
+    {
+     "scene": 6,
+     "fovDeg": 46,
+     "effect": {"type": "focus", "at": [0.42, 0.24], "clear": 0.75, "density": 0.45, "width": 0.55},
+     "eye": [-0.688, -4.473, 1.34],
+     "target": [-0.218, -0.444, 2.173],
+     "points": [10, 10.0, 158.28, 10.0, 158.28, 148.66, 10, 158.66]
+    },
+    {
+     "scene": 8,
+     "fovDeg": 36,
+     "effect": {"type": "focus", "at": [0.62, 0.36], "clear": 0.75, "density": 0.45, "width": 0.55},
+     "eye": [0.368, -2.017, 2.572],
+     "target": [-0.275, 0.215, 2.786],
+     "points": [10, 162.66, 83.7, 157.69, 73.7, 250.35, 10, 250.35]
+    },
+    {
+     "scene": 9,
+     "fovDeg": 38,
+     "effect": {"type": "focus", "at": [0.5, 0.38], "clear": 0.7, "density": 0.45, "width": 0.55, "color": "#fff3c4"},
+     "eye": [0.23, -3.161, 1.757],
+     "target": [2.969, -0.161, 1.562],
+     "points": [87.7, 157.42, 158.28, 152.66, 158.28, 250.35, 77.7, 250.35]
+    }
+   ],
+   "texts": [
+    {
+     "balloon": "none",
+     "text": "¡BAAAM!",
+     "box": [84, 18.0, 72, 5],
+     "size": 66,
+     "color": "#ffd21f",
+     "line": "#a3201c",
+     "lineWidth": 1.6,
+     "angle": -6,
+     "font": "Bangers"
+    },
+    {
+     "balloon": "none",
+     "text": "¡ZAS!",
+     "box": [14, 223.69, 40, 5],
+     "size": 44,
+     "color": "#ffd21f",
+     "line": "#1a1416",
+     "lineWidth": 1.1,
+     "angle": 8,
+     "font": "Bangers"
+    },
+    {
+     "balloon": "none",
+     "text": "¡POING!",
+     "box": [89.7, 156.66, 58, 5],
+     "size": 46,
+     "color": "#ff7a1f",
+     "line": "#1a1416",
+     "lineWidth": 1.1,
+     "angle": -5,
+     "font": "Bangers"
+    }
+   ]
+  },
+  {
+   "rows": 2,
+   "cols": 1,
+   "panels": [
+    {
+     "scene": 10,
+     "fovDeg": 40,
+     "effect": {"type": "focus", "at": [0.5, 0.45], "clear": 1.0, "density": 0.45, "width": 0.55, "color": "#fff3c4"},
+     "eye": [-0.905, -4.642, 1.181],
+     "target": [-2.361, -0.434, 1.586],
+     "points": [10, 10.0, 158.28, 10.0, 158.28, 124.63, 10, 116.63]
+    },
+    {
+     "scene": 11,
+     "fovDeg": 36,
+     "eye": [0.507, -11.035, 1.896],
+     "target": [0.425, -6.084, 1.698],
+     "points": [10, 120.63, 158.28, 128.63, 158.28, 250.35, 10, 250.35]
+    }
+   ],
+   "texts": [
+    {
+     "balloon": "none",
+     "text": "¡PUNTO!",
+     "box": [14, 18.0, 56, 5],
+     "size": 48,
+     "color": "#ffd21f",
+     "line": "#a3201c",
+     "lineWidth": 1.4,
+     "angle": 8,
+     "font": "Bangers"
+    },
+    {"balloon": "shout", "text": "¡Partido!", "box": [118, 20.0, 36, 5], "tail": [104.12, 46.45]},
+    {"balloon": "speech", "text": "¿Revancha mañana?", "box": [26, 128.63, 42, 5], "tail": [30.05, 181.04]},
+    {"balloon": "speech", "text": "Sí. Pero me traigo un casco.", "box": [94, 126.63, 46, 5], "tail": [103.4, 176.73]},
+    {
+     "balloon": "none",
+     "text": "FIN",
+     "box": [134, 226.63, 24, 5],
+     "size": 30,
+     "color": "#ffffff",
+     "line": "#1f6f8f",
+     "lineWidth": 1.0,
+     "angle": 0,
+     "font": "Bangers"
+    }
+   ]
+  }
+ ]
+}

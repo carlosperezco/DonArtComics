@@ -1,0 +1,9 @@
+{
+ "name": "Traje con falda", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/falda-tubo", "color": "#3a3f4c"},
+  {"use": "clothes/mocasines", "color": "#1f1b1c"},
+  {"use": "clothes/blusa", "color": "#f1f0ea"},
+  {"use": "clothes/americana", "color": "#3a3f4c"}
+ ]
+}

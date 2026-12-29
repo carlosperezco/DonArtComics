@@ -1,0 +1,13 @@
+{
+ "name": "Policía", "group": "Oficios",
+ "wear": [
+  {"use": "clothes/pantalon-vestir", "color": "#22304a"},
+  {"use": "clothes/botas-seguridad", "color": "#1b1c20"},
+  {"use": "clothes/camisa-uniforme", "color": "#8fb0cf"},
+  {"use": "clothes/corbata", "color": "#1a2233"},
+  "clothes/chaleco-policia",
+  "clothes/cinturon-policia",
+  "clothes/placa",
+  "clothes/gorra-policia"
+ ]
+}

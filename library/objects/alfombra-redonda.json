@@ -1,0 +1,5 @@
+{"name": "Alfombra redonda", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "aro 1", "pos": [0, 0, 0.0], "shape": "cylinder", "dims": [0.95, 0.95, 0.009], "color": "#f2b632", "segments": 48, "inked": true},
+  {"id": 2, "name": "aro 2", "pos": [0, 0, 0.003], "shape": "cylinder", "dims": [0.78, 0.78, 0.009], "color": "#e2574c", "segments": 48, "inked": false},
+  {"id": 3, "name": "aro 3", "pos": [0, 0, 0.006], "shape": "cylinder", "dims": [0.58, 0.58, 0.009], "color": "#f7f1e2", "segments": 48, "inked": false},
+  {"id": 4, "name": "aro 4", "pos": [0, 0, 0.009], "shape": "cylinder", "dims": [0.36, 0.36, 0.009], "color": "#4f9ad8", "segments": 48, "inked": false}]}

@@ -1,0 +1,10 @@
+{
+ "name": "Bikini, parte de abajo",
+ "group": "Pantalones y faldas",
+ "slot": "piernas",
+ "layer": 10,
+ "color": "#e2483d",
+ "thick": 0.004,
+ "shine": 0.1,
+ "cover": [["cadera", -0.055, 0.115], ["torso", -0.055, 0.115]]
+}

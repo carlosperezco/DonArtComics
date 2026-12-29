@@ -1,0 +1,11 @@
+{
+ "name": "Bombero", "group": "Oficios",
+ "wear": [
+  "clothes/botas-bombero",
+  "clothes/pantalon-bombero",
+  {"use": "clothes/camiseta", "color": "#8e2430"},
+  "clothes/chaqueta-bombero",
+  "clothes/guantes-trabajo",
+  "clothes/casco-bombero"
+ ]
+}

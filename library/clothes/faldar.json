@@ -1,0 +1,10 @@
+{
+ "name": "Faldar de láminas",
+ "group": "Armadura y guerreros",
+ "layer": 42,
+ "thick": 0.022,
+ "color": "#aeb6c2",
+ "shine": 0.93,
+ "cover": [["cadera", 0.1, 0.31], ["torso", 0.1, 0.31]],
+ "skirt": {"from": -0.14, "to": 0.17, "flare": 1.12}
+}

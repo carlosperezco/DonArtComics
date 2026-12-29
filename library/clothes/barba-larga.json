@@ -1,0 +1,30 @@
+{
+ "name": "Barba larga",
+ "group": "Barbas y bigotes",
+ "color": "pelo",
+ "flow": "barba", "pattern": "pelo",
+ "area": "cabeza",
+ "add": [
+  {"bone": "cabeza", "pos": [0, -0.2, -0.42], "dims": [0.235, 0.205, 0.2], "soft": 0.05},
+  {"bone": "cabeza", "shape": "cone", "pos": [0, -0.29, -0.45], "to": [0, -0.31, -0.78], "dims": [0.15, 0.045, 0.01], "soft": 0.07},
+  {
+   "bone": "cabeza",
+   "shape": "cone",
+   "pos": [0.02, -0.390, -0.246],
+   "to": [0.135, -0.345, -0.3],
+   "dims": [0.021, 0.016, 0.01],
+   "soft": 0.015,
+   "both": true
+  },
+  {
+   "bone": "cabeza",
+   "shape": "cone",
+   "pos": [0.262, -0.03, -0.12],
+   "to": [0.225, -0.13, -0.36],
+   "dims": [0.045, 0.08, 0.01],
+   "soft": 0.05,
+   "both": true
+  }
+ ],
+ "cut": [{"bone": "cabeza", "shape": "ellipsoid", "pos": [0, -0.44, -0.325], "dims": [0.098, 0.1, 0.058], "soft": 0.015}]
+}

@@ -1,0 +1,5 @@
+{"name": "Lámpara de techo (cuelga a 2,7 m)", "kind": "object", "group": "Interiores / Lámparas y decoración", "nodes": [
+  {"id": 1, "name": "florón", "pos": [0, 0, 2.67], "shape": "cylinder", "dims": [0.03, 0.06, 0.03], "color": "#f2f0ea", "segments": 28},
+  {"id": 2, "name": "cable", "pos": [0, 0, 2.12], "shape": "cylinder", "dims": [0.004, 0.004, 0.55], "color": "#26282d", "segments": 8},
+  {"id": 3, "name": "pantalla", "pos": [0, 0, 1.96], "shape": "cylinder", "dims": [0.24, 0.07, 0.17], "color": "#d9704a", "segments": 28, "shine": 0.3},
+  {"id": 4, "name": "bombilla", "pos": [0, 0, 1.965], "shape": "sphere", "dims": [0.06, 0.06, 0.06], "color": "#fff4d6", "lamp": {"power": 3.6, "reach": 7, "color": "#ffdca0"}, "shine": 0.2}]}

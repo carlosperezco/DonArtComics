@@ -1,0 +1,45 @@
+{
+ "name": "Demonio",
+ "kind": "character",
+ "group": "Fantasía",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "altura": 196,
+   "edad": 38,
+   "sexo": 0,
+   "imc": 26,
+   "musculo": 0.95,
+   "hombros": 1.12,
+   "mandibula": 1.25,
+   "cejas": 1.5,
+   "cejas_forma": 3
+  },
+  "colors": {
+   "piel": "#a83a30",
+   "pelo": "#171214",
+   "ojos": "#f0c020"
+  },
+  "wear": [
+   "clothes/pelo-atras",
+   "clothes/barba-perilla",
+   "accessories/cuernos-diablo",
+   "accessories/alas-murcielago",
+   "accessories/cola-diablo",
+   "accessories/orejas-elfo",
+   "accessories/garras",
+   {
+    "use": "clothes/pantalon",
+    "color": "#221c22"
+   },
+   {
+    "use": "clothes/botas-altas",
+    "color": "#171316"
+   },
+   {
+    "use": "clothes/cinturon",
+    "color": "#5b3a22"
+   }
+  ]
+ }
+}

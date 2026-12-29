@@ -1,0 +1,53 @@
+{
+ "name": "Estetoscopio",
+ "group": "Complementos",
+ "layer": 56,
+ "color": "#2a2d33",
+ "shine": 0.4,
+ "detail": 0.6,
+ "add": [
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.066, 0.045, 0.47],
+   "to": [0.074, -0.075, 0.415],
+   "dims": [0.007, 0.007, 0.01],
+   "soft": 0.004,
+   "both": true
+  },
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.074, -0.075, 0.415],
+   "to": [0.052, -0.158, 0.3],
+   "dims": [0.007, 0.007, 0.01],
+   "soft": 0.004,
+   "both": true
+  },
+  {
+   "bone": "torso",
+   "shape": "cone",
+   "pos": [0.052, -0.158, 0.3],
+   "to": [0.0, -0.172, 0.215],
+   "dims": [0.007, 0.007, 0.01],
+   "soft": 0.004,
+   "both": true
+  },
+  {"bone": "torso", "shape": "cone", "pos": [0.066, 0.045, 0.47], "to": [0, 0.085, 0.462], "dims": [0.007, 0.007, 0.01], "soft": 0.004, "both": true},
+  {"bone": "torso", "shape": "cone", "pos": [0, -0.172, 0.215], "to": [0.045, -0.172, 0.13], "dims": [0.007, 0.007, 0.01], "soft": 0.004}
+ ],
+ "parts": [
+  {
+   "bone": "torso",
+   "shape": "cylinder",
+   "dims": [0.022, 0.022, 0.012],
+   "pos": [0.047, -0.13, 0.12],
+   "euler": [90, 0, 0],
+   "snap": [0, -1, 0],
+   "lift": 0.006,
+   "onClothes": true,
+   "color": "#c9d1da",
+   "shine": 0.9
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "name": "Mia (infantil)",
+ "kind": "character",
+ "group": "Estilo infantil",
+ "rig": "humano",
+ "body": {
+  "params": {
+   "ojos": 1.35,
+   "ojos_forma": 5,
+   "nariz": 0.6,
+   "nariz_ancho": 0.75,
+   "nariz_forma": 3,
+   "labios": 0.7,
+   "boca_ancho": 0.9,
+   "mandibula": 0.9,
+   "menton": 1,
+   "cara": 1.15,
+   "cejas": 0.8,
+   "altura": 110,
+   "edad": 7,
+   "sexo": 0.5,
+   "imc": 18,
+   "musculo": 0.05,
+   "cm_cabeza": 36,
+   "cm_cuello": 22,
+   "pestanas": 1.6
+  },
+  "colors": {
+   "piel": "#c98f63",
+   "pelo": "#2a1c18",
+   "ojos": "#4a2f1c"
+  },
+  "wear": [
+   "clothes/pelo-dos-coletas",
+   {
+    "use": "clothes/vestido",
+    "color": "#f2b632"
+   },
+   {
+    "use": "clothes/calcetines-altos",
+    "color": "#ffffff"
+   },
+   {
+    "use": "clothes/zapatos",
+    "color": "#c9473f"
+   }
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "name": "Arco tensado",
+ "kind": "object",
+ "group": "Armas",
+ "nodes": [
+  {
+   "id": 1,
+   "name": "pala0",
+   "pos": [0, 0.165, 0.0],
+   "euler": [27.98, 0, 0],
+   "shape": "capsule",
+   "dims": [0.006, 0.006, 0.1812],
+   "color": "#8a5a34",
+   "shine": 0.3
+  },
+  {
+   "id": 2,
+   "name": "pala1",
+   "pos": [0, 0.08, 0.16],
+   "euler": [16.46, 0, 0],
+   "shape": "capsule",
+   "dims": [0.008, 0.008, 0.2294],
+   "color": "#8a5a34",
+   "shine": 0.3
+  },
+  {
+   "id": 3,
+   "name": "pala2",
+   "pos": [0, 0.015, 0.38],
+   "euler": [5.04, 0, 0],
+   "shape": "capsule",
+   "dims": [0.01, 0.01, 0.1707],
+   "color": "#8a5a34",
+   "shine": 0.3
+  },
+  {
+   "id": 4,
+   "name": "pala3",
+   "pos": [0, 0.0, 0.55],
+   "euler": [0.0, 0, 0],
+   "shape": "capsule",
+   "dims": [0.017, 0.017, 0.14],
+   "color": "#5a3620",
+   "shine": 0.3
+  },
+  {
+   "id": 5,
+   "name": "pala4",
+   "pos": [0, 0.0, 0.69],
+   "euler": [-5.04, 0, 0],
+   "shape": "capsule",
+   "dims": [0.01, 0.01, 0.1707],
+   "color": "#8a5a34",
+   "shine": 0.3
+  },
+  {
+   "id": 6,
+   "name": "pala5",
+   "pos": [0, 0.015, 0.86],
+   "euler": [-16.46, 0, 0],
+   "shape": "capsule",
+   "dims": [0.008, 0.008, 0.2294],
+   "color": "#8a5a34",
+   "shine": 0.3
+  },
+  {
+   "id": 7,
+   "name": "pala6",
+   "pos": [0, 0.08, 1.08],
+   "euler": [-27.98, 0, 0],
+   "shape": "capsule",
+   "dims": [0.006, 0.006, 0.1812],
+   "color": "#8a5a34",
+   "shine": 0.3
+  },
+  {
+   "id": 8,
+   "name": "cuerda_a",
+   "pos": [0, 0.165, 0.0],
+   "euler": [-42.09, 0, 0],
+   "shape": "capsule",
+   "dims": [0.0022, 0.0022, 0.834],
+   "color": "#efe9d8"
+  },
+  {
+   "id": 9,
+   "name": "cuerda_b",
+   "pos": [0, 0.725, 0.62],
+   "euler": [42.09, 0, 0],
+   "shape": "capsule",
+   "dims": [0.0022, 0.0022, 0.834],
+   "color": "#efe9d8"
+  },
+  {"id": 10, "name": "flecha", "pos": [0, 0.725, 0.635], "euler": [90, 0, 0], "shape": "cylinder", "dims": [0.0045, 0.0045, 0.8], "color": "#d9c08a"},
+  {
+   "id": 11,
+   "name": "punta",
+   "pos": [0, -0.075, 0.635],
+   "euler": [90, 0, 0],
+   "shape": "cylinder",
+   "dims": [0.011, 0, 0.045],
+   "color": "#8f949c",
+   "shine": 0.8
+  },
+  {"id": 12, "name": "pluma", "pos": [0, 0.66, 0.622], "shape": "box", "dims": [0.0015, 0.1, 0.03], "color": "#c9403a"},
+  {"id": 13, "name": "recto", "pos": [0, 0.0, 0.6], "euler": [0, 0, 0]}
+ ]
+}

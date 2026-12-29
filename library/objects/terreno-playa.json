@@ -1,0 +1,7 @@
+{
+ "name": "Playa cercana", "kind": "object", "group": "Terrenos que se editan", "section": "terreno",
+ "building": {"kind": "terreno", "land": {"base": "arena", "items": [
+  {"kind": "hasta", "name": "Mar", "material": "agua", "points": [-42, 14, -20, 11, -2, 13, 16, 11, 40, 13], "curved": true, "edge": 2.2, "edgeMaterial": "arena_mojada"},
+  {"kind": "hasta", "name": "Dunas", "material": "pradera", "points": [40, -16, 12, -12, -14, -15, -40, -12], "curved": true}
+ ]}}
+}

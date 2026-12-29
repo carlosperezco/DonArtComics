@@ -1,0 +1,9 @@
+{"name": "Cola de diablo", "group": "Fantasía", "layer": 68, "color": "#8f2430", "parts": [
+  {"bone": "cadera", "shape": "capsule", "dims": [0.024, 0.022, 0.14142], "pos": [0, 0.1, 0.02], "euler": [-45.0, 180.0, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.022, 0.02, 0.18547], "pos": [0, 0.2, -0.08], "euler": [-40.31554, 171.8699, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.02, 0.018, 0.16401], "pos": [0.02, 0.32, -0.22], "euler": [-47.02514, 153.43495, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.018, 0.016, 0.13601], "pos": [0.07, 0.44, -0.32], "euler": [-53.97263, 90.0, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.016, 0.014, 0.14071], "pos": [0.15, 0.55, -0.32], "euler": [-29.83265, 34.99202, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.014, 0.012, 0.14457], "pos": [0.22, 0.62, -0.22], "euler": [-7.95197, 12.09476, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "capsule", "dims": [0.012, 0.01, 0.12207], "pos": [0.25, 0.64, -0.08], "euler": [4.69912, -9.46232, 0], "segments": 16}, 
+  {"bone": "cadera", "shape": "slab", "pos": [0.23, 0.63, 0.03], "euler": [0, -8, 0], "dims": [1, 0.018, 1], "outline": [-0.018, 0, -0.062, -0.01, 0, 0.13, 0.062, -0.01, 0.018, 0]}]}

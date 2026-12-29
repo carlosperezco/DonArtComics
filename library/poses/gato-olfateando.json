@@ -1,0 +1,15 @@
+{"name": "Olfateando", "rig": "gato", "group": "Quieto", "joints": [
+  {"joint": "pecho", "swing": [5.0, 0]}, 
+  {"joint": "cuello", "swing": [92.0, 0]}, 
+  {"joint": "cabeza", "swing": [-34.0, 0]}, 
+  {"joint": "brazo_izq", "swing": [-5.0, 0]}, 
+  {"joint": "brazo_der", "swing": [-5.0, 0]}, 
+  {"joint": "antebrazo_izq", "swing": [-1.63, 0]}, 
+  {"joint": "antebrazo_der", "swing": [23.04, 0]}, 
+  {"joint": "pata_del_izq", "swing": [-27.15, 0]}, 
+  {"joint": "pata_del_der", "swing": [-49.77, 0]}, 
+  {"joint": "dedos_del_izq", "swing": [28.78, 0]}, 
+  {"joint": "dedos_del_der", "swing": [26.73, 0]}, 
+  {"joint": "pierna_der", "swing": [1.77, 0]}, 
+  {"joint": "pata_tra_der", "swing": [18.34, 0]}, 
+  {"joint": "dedos_tra_der", "swing": [-20.12, 0]}]}
