@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Crea el instalador de Windows en dist/. Se ejecuta en la terminal UCRT64 de MSYS2.
-#   bash scripts/instalador-windows.sh
+#   bash scripts/instalador-windows.sh                 (con --sin-pruebas no repite las pruebas)
 # Reúne el programa, la biblioteca y las DLL que necesita: quien lo instale no necesita MSYS2.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -11,7 +11,7 @@ VERSION=$(sed -nE 's/^project\(donart-comics-maker VERSION ([0-9.]+).*/\1/p' CMa
 B=build-instalador D=dist/programa U=/ucrt64
 cmake -S . -B "$B" -DCMAKE_BUILD_TYPE=Release
 cmake --build "$B" --parallel
-ctest --test-dir "$B" --output-on-failure
+[[ "${1:-}" == --sin-pruebas ]] || ctest --test-dir "$B" --output-on-failure
 rm -rf dist/programa; mkdir -p "$D"
 cp "$B"/donart-comics-maker.exe "$B"/donart-cli.exe "$D"/
 strip "$D"/*.exe
@@ -34,8 +34,21 @@ for i in hicolor/index.theme Adwaita/index.theme Adwaita/symbolic Adwaita/scalab
 done
 
 # Las DLL: las que usa el programa y las que usan esos módulos.
-{ ldd "$D"/*.exe; find "$D/lib" -name '*.dll' -exec ldd {} + 2>/dev/null || true; } |
-  sed -nE 's#.*=> (/ucrt64/bin/[^ ]+\.dll).*#\1#p' | sort -u > dist/dll.txt
+# Se leen con objdump, que viene con el compilador: ldd no está en todas las instalaciones de MSYS2.
+declare -A visto=()
+pendientes=("$D"/*.exe)
+if [[ -d $D/lib ]]; then while IFS= read -r f; do pendientes+=("$f"); done < <(find "$D/lib" -name '*.dll'); fi
+: > dist/dll.txt
+while ((${#pendientes[@]})); do
+  f=${pendientes[0]}; pendientes=("${pendientes[@]:1}")
+  while IFS= read -r n; do
+    n=${n%$'\r'}
+    [[ -z ${visto[${n,,}]:-} ]] || continue
+    visto[${n,,}]=1
+    if [[ -f $U/bin/$n ]]; then echo "$U/bin/$n" >> dist/dll.txt; pendientes+=("$U/bin/$n"); fi      # las demás son de Windows
+  done < <(objdump -p "$f" | sed -n 's/^.*DLL Name: //p')
+done
+sort -u -o dist/dll.txt dist/dll.txt
 [[ -s dist/dll.txt ]] || { echo "No se ha encontrado ninguna DLL: ¿se ha compilado con UCRT64?" >&2; exit 1; }
 xargs -d '\n' cp -t "$D" < dist/dll.txt
 # Las licencias de esas bibliotecas van con ellas.
